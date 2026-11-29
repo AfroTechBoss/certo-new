@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { products } from "@/data/products";
 import { formatNaira, site } from "@/data/site";
+import { signOut } from "../invoice-login/actions";
 
 type Line = { id: string; description: string; qty: number; price: number };
 type Doc = {
@@ -102,7 +103,10 @@ export function InvoiceGenerator() {
       <div className="no-print mb-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h1 className="font-display text-3xl font-semibold">Invoice generator</h1>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
+            <button type="button" onClick={() => signOut()} className="rounded-full px-4 py-2 text-sm text-muted hover:text-foreground">
+              Sign out
+            </button>
             <button type="button" onClick={startNew} className="rounded-full border border-line px-4 py-2 text-sm hover:border-foreground">
               New invoice
             </button>
