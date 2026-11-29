@@ -11,7 +11,6 @@ const mapEmbed =
   "https://www.google.com/maps?output=embed&q=" +
   encodeURIComponent("Chekwas Plaza, 29 Otigba St, Computer Village, Ikeja, Lagos");
 
-// TODO(owner): add opening hours once confirmed.
 export default function ContactPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-16 md:py-24">
@@ -27,6 +26,7 @@ export default function ContactPage() {
             <p className="font-mono text-xs uppercase tracking-widest text-muted">WhatsApp</p>
             <p className="mt-3 font-display text-2xl font-semibold">{site.whatsappDisplay}</p>
             <p className="mt-1 text-sm text-muted">Stock, prices, orders and after-sales help.</p>
+            <p className="mt-3 text-sm">Open {site.onlineHours}</p>
             <a
               href={whatsappLink("Hi Certo, I'd like to make an enquiry.")}
               target="_blank"
@@ -39,6 +39,7 @@ export default function ContactPage() {
           <div className="rounded-3xl border border-line bg-surface p-6">
             <p className="font-mono text-xs uppercase tracking-widest text-muted">Store</p>
             <p className="mt-3 text-lg">{site.address}</p>
+            <p className="mt-2 text-sm">Open {site.storeHours}. Closed Sundays.</p>
             <a
               href={site.mapsUrl}
               target="_blank"

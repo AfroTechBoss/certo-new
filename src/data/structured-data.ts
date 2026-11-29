@@ -32,6 +32,12 @@ export function storeJsonLd() {
           addressCountry: "NG",
         },
         hasMap: site.mapsUrl,
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          opens: "10:00",
+          closes: "17:00",
+        },
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "sales",
@@ -39,6 +45,12 @@ export function storeJsonLd() {
           url: `https://wa.me/${site.whatsapp}`,
           areaServed: "NG",
           availableLanguage: "English",
+          hoursAvailable: {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            opens: "00:00",
+            closes: "23:59",
+          },
         },
       },
       {

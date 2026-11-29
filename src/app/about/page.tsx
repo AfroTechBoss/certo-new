@@ -13,6 +13,8 @@ const facts = [
   { label: "Business number", value: site.businessNumber },
   { label: "Registered in", value: "Nigeria" },
   { label: "Store", value: site.address },
+  { label: "Store hours", value: site.storeHours },
+  { label: "Online orders", value: "24/7" },
 ];
 
 export default function AboutPage() {
