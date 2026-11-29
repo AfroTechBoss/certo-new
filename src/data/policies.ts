@@ -66,7 +66,7 @@ export const policies: Policy[] = [
       {
         heading: "Items you can return",
         body: [
-          "You can return an item within 7 days of delivery if it is faulty, damaged on arrival, or not what you ordered.",
+          "You can return an item within 24 hours of delivery if it is faulty, damaged on arrival, or not what you ordered.",
           "Items must come back in their original packaging with all accessories, manuals and free gifts.",
         ],
       },
