@@ -103,7 +103,7 @@ export const policies: Policy[] = [
       {
         heading: "Manufacturer warranty",
         body: [
-          "Many products also carry a manufacturer warranty. After the 7-day return window, we will help you make a warranty claim with the brand.",
+          "Many products also carry a manufacturer warranty. After the 24-hour return window, we will help you make a warranty claim with the brand.",
         ],
       },
     ],
