@@ -3,6 +3,7 @@ export type NavLink = { href: string; label: string };
 // Product categories, in the order they appear on /products and in the Shop menu.
 // `name` must match Product["category"].
 export const productCategories = [
+  { id: "cameras", name: "Cameras", title: "Cameras", blurb: "Mirrorless cameras for photo and video." },
   { id: "drones", name: "Drones", title: "Drones", blurb: "Camera drones from first flights to pro aerial work." },
   { id: "camcorders", name: "Camcorders", title: "Camcorders", blurb: "Handheld and pro camcorders for events and broadcast." },
   { id: "gimbals", name: "Gimbals", title: "Gimbals and pocket cameras", blurb: "Stabilisers for cameras and phones, and pocket gimbal cameras." },

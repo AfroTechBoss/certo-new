@@ -19034,6 +19034,2320 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "canon-eos-r100",
+    brand: "Canon",
+    name: "Canon EOS R100",
+    category: "Cameras",
+    tagline: "Small, simple first mirrorless camera",
+    headline: "The easiest way into Canon mirrorless.",
+    summary: "The EOS R100 is Canon's smallest and most affordable RF-mount camera. It has a 24.1MP APS-C sensor, eye-detection autofocus, a viewfinder and a pop-up flash, and records 4K video. A good first camera for photos and simple video.",
+    image: "/products/canon-eos-r100/main.jpg",
+    hero: "/products/canon-eos-r100/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r100/main.jpg",
+        alt: "Canon EOS R100 with RF-S 18-45mm lens, front view",
+      },
+      {
+        src: "/products/canon-eos-r100/g1.jpg",
+        alt: "Canon EOS R100, rear view with LCD and controls",
+      },
+      {
+        src: "/products/canon-eos-r100/g2.jpg",
+        alt: "Canon EOS R100, top view with mode dial and hot shoe",
+      },
+      {
+        src: "/products/canon-eos-r100/g3.jpg",
+        alt: "Canon EOS R100 with the built-in flash raised",
+      },
+    ],
+    stats: [
+      {
+        value: "24.1MP",
+        label: "APS-C sensor",
+      },
+      {
+        value: "4K",
+        label: "25p video",
+      },
+      {
+        value: "6.5 fps",
+        label: "burst shooting",
+      },
+      {
+        value: "356g",
+        label: "body with battery",
+      },
+    ],
+    highlights: [
+      {
+        title: "Small and light",
+        body: "Easy to carry all day.",
+        image: "/products/canon-eos-r100/h1.jpg",
+      },
+      {
+        title: "Sharp focus on eyes",
+        body: "Dual Pixel autofocus finds and tracks eyes.",
+        image: "/products/canon-eos-r100/h2.jpg",
+      },
+      {
+        title: "Real viewfinder",
+        body: "Frame your shot clearly in bright sun.",
+        image: "/products/canon-eos-r100/h3.jpg",
+      },
+      {
+        title: "Built-in flash",
+        body: "Pop it up for indoor and night shots.",
+        image: "/products/canon-eos-r100/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "First camera",
+        body: "Simple controls and a helpful guided menu.",
+      },
+      {
+        title: "Students",
+        body: "Learn photography on a real interchangeable-lens camera.",
+      },
+      {
+        title: "Family and events",
+        body: "Sharp photos with blurry backgrounds.",
+      },
+      {
+        title: "Small businesses",
+        body: "Clean product photos for Instagram and WhatsApp.",
+      },
+    ],
+    notFor: "The R100's screen is fixed and not a touch screen, so you can't flip it to see yourself. 4K is cropped. For vlogging, look at the EOS R50 or R50 V.",
+    specs: [
+      {
+        label: "Sensor",
+        value: "24.1MP APS-C CMOS, DIGIC 8",
+      },
+      {
+        label: "Autofocus",
+        value: "Dual Pixel CMOS AF with eye detection",
+      },
+      {
+        label: "Video",
+        value: "4K 25p (cropped), Full HD up to 60p, HD 120p",
+      },
+      {
+        label: "Burst",
+        value: "Up to 6.5 fps",
+      },
+      {
+        label: "Screen",
+        value: "3.0\" fixed LCD (not touch)",
+      },
+      {
+        label: "Viewfinder",
+        value: "2.36M-dot OLED EVF",
+      },
+      {
+        label: "Audio",
+        value: "3.5mm mic input",
+      },
+      {
+        label: "Flash",
+        value: "Built-in pop-up flash, hot shoe",
+      },
+      {
+        label: "Connectivity",
+        value: "Wi-Fi, Bluetooth",
+      },
+      {
+        label: "Media",
+        value: "1× SD card slot",
+      },
+      {
+        label: "Battery",
+        value: "Canon LP-E17",
+      },
+      {
+        label: "Mount",
+        value: "Canon RF (RF and RF-S lenses)",
+      },
+      {
+        label: "Weight",
+        value: "About 356g with battery and card",
+      },
+    ],
+    specsNote: "Specifications are Canon's. Frame rates depend on region (PAL/NTSC). Travel Kit contents can vary by batch. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "The 18-45mm kit is the basic set. The Travel Kit adds a bag and memory card. The double lens kit adds a 55-210mm zoom for sports, wildlife and far-away subjects.",
+      },
+      {
+        q: "Can I vlog with it?",
+        a: "You can record yourself, but the screen doesn't flip, so you can't see your framing. For vlogging, the EOS R50 is a better pick.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "It uses the Canon LP-E17 (₦121,400).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-18-45",
+        name: "Canon EOS R100 18-45mm STM",
+        price: 801_500,
+        includes: ["Canon EOS R100 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
+      },
+      {
+        id: "travel-kit",
+        name: "Canon EOS R100 Travel Kit",
+        price: 1_000_900,
+        includes: ["Canon EOS R100 with RF-S 18-45mm lens", "Camera bag and memory card (kit contents confirmed when you order)"],
+      },
+      {
+        id: "double-lens",
+        name: "Canon EOS R100 with double lens",
+        price: 1_175_500,
+        badge: "Two lenses",
+        includes: ["Canon EOS R100 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "RF-S 55-210mm f/5-7.1 IS STM zoom lens", "Battery, charger and strap (confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r50",
+    brand: "Canon",
+    name: "Canon EOS R50",
+    category: "Cameras",
+    tagline: "Compact 4K camera for creators",
+    headline: "Small camera, big results for creators.",
+    summary: "The EOS R50 is a light 24.2MP mirrorless camera with a flip-out touch screen and sharp 4K video taken from 6K. Its autofocus tracks people, animals and vehicles. A great all-rounder for vlogging, content and photos.",
+    image: "/products/canon-eos-r50/main.jpg",
+    hero: "/products/canon-eos-r50/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r50/main.jpg",
+        alt: "Canon EOS R50 with RF-S 18-45mm lens, front view",
+      },
+      {
+        src: "/products/canon-eos-r50/g1.jpg",
+        alt: "Canon EOS R50, rear view with touch screen",
+      },
+      {
+        src: "/products/canon-eos-r50/g2.jpg",
+        alt: "Canon EOS R50 with the vari-angle screen flipped out",
+      },
+      {
+        src: "/products/canon-eos-r50/g3.jpg",
+        alt: "Canon EOS R50 in white with RF-S 18-45mm lens",
+      },
+    ],
+    stats: [
+      {
+        value: "24.2MP",
+        label: "APS-C sensor",
+      },
+      {
+        value: "4K 30p",
+        label: "from 6K, no crop",
+      },
+      {
+        value: "15 fps",
+        label: "burst shooting",
+      },
+      {
+        value: "375g",
+        label: "body with battery",
+      },
+    ],
+    highlights: [
+      {
+        title: "Made for vlogging",
+        body: "Flip the screen and see yourself as you record.",
+        image: "/products/canon-eos-r50/h1.jpg",
+      },
+      {
+        title: "Vari-angle touch screen",
+        body: "Shoot high, low or facing you.",
+        image: "/products/canon-eos-r50/h2.jpg",
+      },
+      {
+        title: "Smart autofocus",
+        body: "Tracks people, pets and vehicles.",
+        image: "/products/canon-eos-r50/h3.jpg",
+      },
+      {
+        title: "Vertical video",
+        body: "Records upright clips for Reels and TikTok.",
+        image: "/products/canon-eos-r50/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Vloggers",
+        body: "Flip screen, mic input and strong autofocus.",
+      },
+      {
+        title: "Content creators",
+        body: "Clean 4K for YouTube, Reels and TikTok.",
+      },
+      {
+        title: "Small businesses",
+        body: "Product photos and short ads.",
+      },
+      {
+        title: "Upgrading from a phone",
+        body: "Better photos with simple controls.",
+      },
+    ],
+    notFor: "The R50 has no headphone jack and no in-body stabilisation. For live streaming and more video tools, look at the EOS R50 V. For faster action and more controls, look at the EOS R10.",
+    specs: [
+      {
+        label: "Sensor",
+        value: "24.2MP APS-C CMOS, DIGIC X",
+      },
+      {
+        label: "Autofocus",
+        value: "Dual Pixel CMOS AF II with people, animal and vehicle detection",
+      },
+      {
+        label: "Video",
+        value: "4K 30p oversampled from 6K (no crop), Full HD up to 120p",
+      },
+      {
+        label: "Burst",
+        value: "12 fps mechanical, 15 fps electronic",
+      },
+      {
+        label: "Screen",
+        value: "3.0\" vari-angle touch screen",
+      },
+      {
+        label: "Viewfinder",
+        value: "2.36M-dot OLED EVF",
+      },
+      {
+        label: "Audio",
+        value: "3.5mm mic input. No headphone jack",
+      },
+      {
+        label: "Flash",
+        value: "Built-in flash, multi-function shoe",
+      },
+      {
+        label: "Connectivity",
+        value: "Wi-Fi, Bluetooth, USB-C (works as a webcam), micro HDMI",
+      },
+      {
+        label: "Media",
+        value: "1× SD card slot",
+      },
+      {
+        label: "Battery",
+        value: "Canon LP-E17",
+      },
+      {
+        label: "Mount",
+        value: "Canon RF (RF and RF-S lenses)",
+      },
+      {
+        label: "Weight",
+        value: "About 375g with battery and card",
+      },
+    ],
+    specsNote: "Specifications are Canon's. Frame rates depend on region (PAL/NTSC). Travel Kit contents can vary by batch. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is in the Content Creator Kit?",
+        a: "The R50 with the 18-45mm lens, plus Canon's DM-E100 microphone and HG-100TBR tripod grip with wireless remote. It's ready for vlogging out of the box.",
+      },
+      {
+        q: "R50 or R50 V?",
+        a: "The R50 has a viewfinder and flash, so it's better for photos too. The R50 V drops the viewfinder but adds a headphone jack, tally lights, live streaming over USB-C and 4K 60p.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "It uses the Canon LP-E17 (₦121,400). For long shoots, carry at least one spare.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "travel-kit",
+        name: "Canon EOS R50 Travel Kit",
+        price: 1_160_000,
+        includes: ["Canon EOS R50 with RF-S 18-45mm lens", "Camera bag and memory card (kit contents confirmed when you order)"],
+      },
+      {
+        id: "content-creator-kit",
+        name: "Canon EOS R50 Content Creator Kit",
+        price: 1_269_000,
+        badge: "For vloggers",
+        includes: ["Canon EOS R50 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "Canon DM-E100 stereo microphone", "Canon HG-100TBR tripod grip with wireless remote", "LP-E17 battery, charger and strap"],
+      },
+      {
+        id: "kit-18-45",
+        name: "Canon EOS R50 18-45mm STM",
+        price: 1_400_000,
+        includes: ["Canon EOS R50 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r50-v",
+    brand: "Canon",
+    name: "Canon EOS R50 V",
+    category: "Cameras",
+    tagline: "Video-first camera for vloggers and streamers",
+    headline: "Built for video, vlogs and live streams.",
+    summary: "The EOS R50 V is a video-first version of the R50. It drops the viewfinder and adds tally lights, a headphone jack, a vertical tripod socket and live streaming over USB-C. It records 4K 60p and 10-bit C-Log 3, and comes with a power zoom lens.",
+    image: "/products/canon-eos-r50-v/main.jpg",
+    hero: "/products/canon-eos-r50-v/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r50-v/main.jpg",
+        alt: "Canon EOS R50 V with RF-S 14-30mm power zoom lens",
+      },
+      {
+        src: "/products/canon-eos-r50-v/g1.jpg",
+        alt: "Canon EOS R50 V, rear view with touch screen",
+      },
+      {
+        src: "/products/canon-eos-r50-v/g2.jpg",
+        alt: "Canon EOS R50 V, top view with zoom lever and record button",
+      },
+      {
+        src: "/products/canon-eos-r50-v/g3.jpg",
+        alt: "Canon EOS R50 V in white with RF-S 14-30mm lens",
+      },
+    ],
+    stats: [
+      {
+        value: "4K 60p",
+        label: "10-bit C-Log 3",
+      },
+      {
+        value: "24.2MP",
+        label: "APS-C sensor",
+      },
+      {
+        value: "USB-C",
+        label: "live streaming",
+      },
+      {
+        value: "14-30mm",
+        label: "power zoom lens",
+      },
+    ],
+    highlights: [
+      {
+        title: "Tally lights",
+        body: "Front and back lights show when you're recording.",
+        image: "/products/canon-eos-r50-v/h1.jpg",
+      },
+      {
+        title: "Stream over USB-C",
+        body: "Plug into a laptop and go live in up to 4K.",
+        image: "/products/canon-eos-r50-v/h2.jpg",
+      },
+      {
+        title: "Shoot vertical",
+        body: "A second tripod socket for upright video.",
+        image: "/products/canon-eos-r50-v/h3.jpg",
+      },
+      {
+        title: "Better sound",
+        body: "Mic input, headphone jack and a built-in stereo mic.",
+        image: "/products/canon-eos-r50-v/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Vloggers",
+        body: "Wide power zoom and a flip screen for selfie shots.",
+      },
+      {
+        title: "Live streamers",
+        body: "Church, events and online classes over USB-C.",
+      },
+      {
+        title: "TikTok and Reels",
+        body: "True vertical shooting without rotating your rig.",
+      },
+      {
+        title: "Content teams",
+        body: "C-Log 3 footage that matches Canon cinema cameras.",
+      },
+    ],
+    notFor: "There is no viewfinder and no flash, so it's less suited to photography. For photos and video together, look at the EOS R50 or R10. 4K 60p is cropped.",
+    specs: [
+      {
+        label: "Sensor",
+        value: "24.2MP APS-C CMOS, DIGIC X",
+      },
+      {
+        label: "Autofocus",
+        value: "Dual Pixel CMOS AF II with people, animal and vehicle detection",
+      },
+      {
+        label: "Video",
+        value: "4K 60p (1.56x crop), 4K 30p oversampled from 6K, Full HD up to 120p",
+      },
+      {
+        label: "Colour",
+        value: "10-bit C-Log 3 and HDR PQ",
+      },
+      {
+        label: "Burst",
+        value: "Up to 15 fps",
+      },
+      {
+        label: "Screen",
+        value: "3.0\" vari-angle touch screen. No viewfinder",
+      },
+      {
+        label: "Audio",
+        value: "3.5mm mic input, 3.5mm headphone jack",
+      },
+      {
+        label: "Controls",
+        value: "Front record button, zoom lever, live-stream button, front and rear tally lamps",
+      },
+      {
+        label: "Connectivity",
+        value: "USB-C (UVC/UAC streaming up to 4K 60p), micro HDMI, Wi-Fi, Bluetooth",
+      },
+      {
+        label: "Tripod",
+        value: "Standard and vertical tripod sockets",
+      },
+      {
+        label: "Battery",
+        value: "Canon LP-E17",
+      },
+      {
+        label: "Lens",
+        value: "RF-S 14-30mm f/4-6.3 IS STM PZ power zoom",
+      },
+    ],
+    specsNote: "Specifications are Canon's. Frame rates depend on region (PAL/NTSC). Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What lens comes in the kit?",
+        a: "The RF-S 14-30mm f/4-6.3 IS STM PZ. It is wide enough for selfie vlogs and has a smooth power zoom.",
+      },
+      {
+        q: "Can I live stream without a capture card?",
+        a: "Yes. Connect it to your computer with a USB-C cable and it works as a webcam, up to 4K 60p.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "It uses the Canon LP-E17 (₦121,400). Streaming and long shoots drain it fast, so carry a spare.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-14-30",
+        name: "Canon EOS R50 V Kit",
+        price: 1_200_300,
+        includes: ["Canon EOS R50 V body", "RF-S 14-30mm f/4-6.3 IS STM PZ lens", "LP-E17 battery, charger and strap (standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r10",
+    brand: "Canon",
+    name: "Canon EOS R10",
+    category: "Cameras",
+    tagline: "Fast APS-C camera for action and video",
+    headline: "Speed and control in a small body.",
+    summary: "The EOS R10 shoots up to 23 frames per second with smart subject tracking, and records 4K from 6K. It adds a joystick, two dials and a faster card slot over the R50, so it suits sports, wildlife and creators who want more control.",
+    image: "/products/canon-eos-r10/main.jpg",
+    hero: "/products/canon-eos-r10/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r10/main.jpg",
+        alt: "Canon EOS R10 with RF-S 18-45mm lens, front view",
+      },
+      {
+        src: "/products/canon-eos-r10/g1.jpg",
+        alt: "Canon EOS R10 with RF-S 18-150mm lens",
+      },
+      {
+        src: "/products/canon-eos-r10/g2.jpg",
+        alt: "Canon EOS R10, rear view with joystick and touch screen",
+      },
+      {
+        src: "/products/canon-eos-r10/g3.jpg",
+        alt: "Canon EOS R10, top view with two dials",
+      },
+    ],
+    stats: [
+      {
+        value: "23 fps",
+        label: "electronic shutter",
+      },
+      {
+        value: "24.2MP",
+        label: "APS-C sensor",
+      },
+      {
+        value: "4K 30p",
+        label: "from 6K",
+      },
+      {
+        value: "429g",
+        label: "body with battery",
+      },
+    ],
+    highlights: [
+      {
+        title: "Vari-angle touch screen",
+        body: "Flip it out for vlogs and tricky angles.",
+        image: "/products/canon-eos-r10/h1.jpg",
+      },
+      {
+        title: "Up to 23 fps",
+        body: "Catch fast action without missing the moment.",
+        image: "/products/canon-eos-r10/h2.jpg",
+      },
+      {
+        title: "Detail from 6K",
+        body: "Sharp 4K video and clean 24MP photos.",
+        image: "/products/canon-eos-r10/h3.jpg",
+      },
+      {
+        title: "Clear viewfinder",
+        body: "Track subjects easily in bright light.",
+        image: "/products/canon-eos-r10/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Sports and action",
+        body: "Fast burst and strong tracking autofocus.",
+      },
+      {
+        title: "Wildlife and travel",
+        body: "Pair with the 18-150mm for one-lens travel.",
+      },
+      {
+        title: "Event shooters",
+        body: "Quick controls for weddings and parties.",
+      },
+      {
+        title: "Hybrid creators",
+        body: "Photos and 4K video from one camera.",
+      },
+    ],
+    notFor: "The R10 has no in-body stabilisation and no headphone jack. It's bigger than the R50. If you mostly vlog, the R50 or R50 V is simpler.",
+    specs: [
+      {
+        label: "Sensor",
+        value: "24.2MP APS-C CMOS, DIGIC X",
+      },
+      {
+        label: "Autofocus",
+        value: "Dual Pixel CMOS AF II with people, animal and vehicle detection",
+      },
+      {
+        label: "Burst",
+        value: "15 fps mechanical, 23 fps electronic",
+      },
+      {
+        label: "Video",
+        value: "4K 30p oversampled from 6K, 4K 60p (cropped), Full HD up to 120p",
+      },
+      {
+        label: "Colour",
+        value: "10-bit HDR PQ",
+      },
+      {
+        label: "Screen",
+        value: "3.0\" vari-angle touch screen",
+      },
+      {
+        label: "Viewfinder",
+        value: "2.36M-dot OLED EVF",
+      },
+      {
+        label: "Controls",
+        value: "AF joystick, front and rear dials",
+      },
+      {
+        label: "Audio",
+        value: "3.5mm mic input",
+      },
+      {
+        label: "Flash",
+        value: "Built-in flash, multi-function shoe",
+      },
+      {
+        label: "Connectivity",
+        value: "USB-C, micro HDMI, Wi-Fi, Bluetooth",
+      },
+      {
+        label: "Media",
+        value: "1× SD card slot (UHS-II)",
+      },
+      {
+        label: "Battery",
+        value: "Canon LP-E17",
+      },
+      {
+        label: "Weight",
+        value: "About 429g with battery and card",
+      },
+    ],
+    specsNote: "Specifications are Canon's. Frame rates depend on region (PAL/NTSC). Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Body only or a kit?",
+        a: "If you already have RF or RF-S lenses, get the body. The 18-45mm kit is light and compact. The 18-150mm kit covers wide to zoom in one lens, good for events and travel.",
+      },
+      {
+        q: "R10 or R50?",
+        a: "The R10 is faster, has more buttons and dials, and a faster card slot. The R50 is smaller and simpler.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "It uses the Canon LP-E17 (₦121,400).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-18-45",
+        name: "Canon EOS R10 18-45mm STM kit",
+        price: 1_300_000,
+        includes: ["Canon EOS R10 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
+      },
+      {
+        id: "body",
+        name: "Canon EOS R10 body",
+        price: 1_320_000,
+        includes: ["Canon EOS R10 body", "LP-E17 battery, charger and strap (standard Canon box contents)"],
+      },
+      {
+        id: "kit-18-150",
+        name: "Canon EOS R10 18-150mm kit",
+        price: 1_805_000,
+        badge: "All-in-one zoom",
+        includes: ["Canon EOS R10 body", "RF-S 18-150mm f/3.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-m100",
+    brand: "Canon",
+    name: "Canon EOS M100",
+    category: "Cameras",
+    tagline: "Tiny, budget camera with a selfie screen",
+    headline: "A pocket-friendly step up from your phone.",
+    summary: "The EOS M100 is a small, light 24.2MP camera with a touch screen that flips up for selfies. Dual Pixel autofocus keeps faces sharp. It records Full HD video and is a simple, low-cost way to get better photos than a phone.",
+    image: "/products/canon-eos-m100/main.jpg",
+    hero: "/products/canon-eos-m100/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-m100/main.jpg",
+        alt: "Canon EOS M100 with EF-M 15-45mm lens",
+      },
+      {
+        src: "/products/canon-eos-m100/g1.jpg",
+        alt: "Canon EOS M100 with the screen flipped up for selfies",
+      },
+      {
+        src: "/products/canon-eos-m100/g2.jpg",
+        alt: "Canon EOS M100 with a prime lens",
+      },
+      {
+        src: "/products/canon-eos-m100/g3.jpg",
+        alt: "Canon EOS M100 in white with the flash raised",
+      },
+    ],
+    stats: [
+      {
+        value: "24.2MP",
+        label: "APS-C sensor",
+      },
+      {
+        value: "180°",
+        label: "flip-up screen",
+      },
+      {
+        value: "Full HD",
+        label: "60p video",
+      },
+      {
+        value: "302g",
+        label: "body with battery",
+      },
+    ],
+    highlights: [
+      {
+        title: "Selfie screen",
+        body: "Flip it up to see yourself.",
+        image: "/products/canon-eos-m100/h1.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "Fits in a handbag or jacket pocket.",
+        image: "/products/canon-eos-m100/h2.jpg",
+      },
+      {
+        title: "Big sensor",
+        body: "APS-C sensor for blurry backgrounds and low light.",
+        image: "/products/canon-eos-m100/h3.jpg",
+      },
+      {
+        title: "Change lenses",
+        body: "Works with EF-M lenses, and EF lenses with an adapter.",
+        image: "/products/canon-eos-m100/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Beginners",
+        body: "Touch to focus and shoot, like a phone.",
+      },
+      {
+        title: "Selfies and lifestyle",
+        body: "Flip screen and sharp face focus.",
+      },
+      {
+        title: "Travel",
+        body: "Small enough to take everywhere.",
+      },
+      {
+        title: "Tight budgets",
+        body: "A real camera sensor for less.",
+      },
+    ],
+    notFor: "The M100 is an older model. It has no 4K, no viewfinder and no mic input, and Canon no longer makes new EF-M lenses. For video or long-term growth, the EOS R100 or R50 on the RF mount is a better buy.",
+    specs: [
+      {
+        label: "Sensor",
+        value: "24.2MP APS-C CMOS, DIGIC 7",
+      },
+      {
+        label: "Autofocus",
+        value: "Dual Pixel CMOS AF with face detection",
+      },
+      {
+        label: "Video",
+        value: "Full HD up to 60p. No 4K",
+      },
+      {
+        label: "Burst",
+        value: "Up to 6.1 fps",
+      },
+      {
+        label: "Screen",
+        value: "3.0\" touch screen, flips up 180°",
+      },
+      {
+        label: "Viewfinder",
+        value: "None",
+      },
+      {
+        label: "Audio",
+        value: "Built-in stereo mic. No mic input",
+      },
+      {
+        label: "Flash",
+        value: "Built-in flash",
+      },
+      {
+        label: "Connectivity",
+        value: "Wi-Fi, NFC, Bluetooth",
+      },
+      {
+        label: "Battery",
+        value: "Canon LP-E12",
+      },
+      {
+        label: "Mount",
+        value: "Canon EF-M",
+      },
+      {
+        label: "Weight",
+        value: "About 302g with battery and card",
+      },
+    ],
+    specsNote: "Specifications are Canon's. Photos: Marcel Rogge and GodeNehler, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is it good for YouTube?",
+        a: "For simple talking videos, yes. But it has no mic input and no 4K. For serious YouTube work, look at the EOS R50.",
+      },
+      {
+        q: "Can I use my Canon DSLR lenses?",
+        a: "Yes, with a Canon EF-M mount adapter (₦180,000). Autofocus works with Canon EF and EF-S lenses.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-15-45",
+        name: "Canon EOS M100 15-45mm STM kit",
+        price: 871_700,
+        includes: ["Canon EOS M100 body", "EF-M 15-45mm f/3.5-6.3 IS STM lens", "LP-E12 battery, charger and strap (standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-m6-mark-ii",
+    brand: "Canon",
+    name: "Canon EOS M6 Mark II",
+    category: "Cameras",
+    tagline: "32.5MP compact camera with fast burst",
+    headline: "High resolution in a small body.",
+    summary: "The EOS M6 Mark II packs a 32.5MP sensor, 14 fps burst and uncropped 4K video into a compact body. It has a tilting touch screen, a mic input and USB-C. An optional clip-on viewfinder makes it a strong travel and street camera.",
+    image: "/products/canon-eos-m6-mark-ii/main.jpg",
+    hero: "/products/canon-eos-m6-mark-ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-m6-mark-ii/main.jpg",
+        alt: "Canon EOS M6 Mark II with EF-M 15-45mm lens",
+      },
+      {
+        src: "/products/canon-eos-m6-mark-ii/g1.jpg",
+        alt: "Canon EOS M6 Mark II on a tripod with the EVF-DC2 viewfinder fitted",
+      },
+      {
+        src: "/products/canon-eos-m6-mark-ii/g2.jpg",
+        alt: "Canon EOS M6 Mark II with a shotgun microphone",
+      },
+      {
+        src: "/products/canon-eos-m6-mark-ii/g3.jpg",
+        alt: "Canon EOS M6 Mark II with EF-M 22mm lens and EVF-DC2 viewfinder",
+      },
+    ],
+    stats: [
+      {
+        value: "32.5MP",
+        label: "APS-C sensor",
+      },
+      {
+        value: "14 fps",
+        label: "burst shooting",
+      },
+      {
+        value: "4K 30p",
+        label: "no crop",
+      },
+      {
+        value: "408g",
+        label: "body with battery",
+      },
+    ],
+    highlights: [
+      {
+        title: "Mic input",
+        body: "Add an external mic for clean sound.",
+        image: "/products/canon-eos-m6-mark-ii/h1.jpg",
+      },
+      {
+        title: "Optional viewfinder",
+        body: "Clip on the EVF-DC2 for bright sun.",
+        image: "/products/canon-eos-m6-mark-ii/h2.jpg",
+      },
+      {
+        title: "Tilting touch screen",
+        body: "Flip it up for selfies and vlogs.",
+        image: "/products/canon-eos-m6-mark-ii/h3.jpg",
+      },
+      {
+        title: "Small and sharp",
+        body: "32.5MP for big prints and cropping.",
+        image: "/products/canon-eos-m6-mark-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Travel and street",
+        body: "Small body with high resolution.",
+      },
+      {
+        title: "Fast action",
+        body: "14 fps burst for kids, sports and pets.",
+      },
+      {
+        title: "Product and portrait photos",
+        body: "Lots of detail for cropping.",
+      },
+      {
+        title: "Light video work",
+        body: "Uncropped 4K with a mic input.",
+      },
+    ],
+    notFor: "The M6 Mark II has been discontinued and uses the EF-M mount, which Canon no longer develops. There is no built-in viewfinder. For a camera with a future lens path, look at the EOS R10 or R50.",
+    specs: [
+      {
+        label: "Sensor",
+        value: "32.5MP APS-C CMOS, DIGIC 8",
+      },
+      {
+        label: "Autofocus",
+        value: "Dual Pixel CMOS AF with eye detection",
+      },
+      {
+        label: "Burst",
+        value: "14 fps, 30 fps RAW burst mode",
+      },
+      {
+        label: "Video",
+        value: "4K 30p (no crop), Full HD up to 120p",
+      },
+      {
+        label: "Screen",
+        value: "3.0\" tilting touch screen",
+      },
+      {
+        label: "Viewfinder",
+        value: "None built in. Optional EVF-DC2",
+      },
+      {
+        label: "Audio",
+        value: "3.5mm mic input",
+      },
+      {
+        label: "Flash",
+        value: "Built-in flash, hot shoe",
+      },
+      {
+        label: "Connectivity",
+        value: "USB-C, micro HDMI, Wi-Fi, Bluetooth",
+      },
+      {
+        label: "Battery",
+        value: "Canon LP-E17",
+      },
+      {
+        label: "Mount",
+        value: "Canon EF-M",
+      },
+      {
+        label: "Weight",
+        value: "About 408g with battery and card",
+      },
+    ],
+    specsNote: "Specifications are Canon's. Photos: Dinkun Chen, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is the M6 Mark II still made?",
+        a: "Canon has discontinued it, so stock is limited. Message us to confirm we have one before you pay.",
+      },
+      {
+        q: "Can I use my Canon DSLR lenses?",
+        a: "Yes, with a Canon EF-M mount adapter (₦180,000). Autofocus works with Canon EF and EF-S lenses.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "It uses the Canon LP-E17 (₦121,400).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-15-45",
+        name: "Canon EOS M6 Mark II 15-45mm STM kit",
+        price: 1_580_800,
+        includes: ["Canon EOS M6 Mark II body", "EF-M 15-45mm f/3.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r8",
+    brand: "Canon",
+    name: "Canon EOS R8",
+    category: "Cameras",
+    tagline: "Light full-frame camera for photos and 4K video",
+    headline: "Full-frame quality in a small, light body.",
+    summary:
+      "The EOS R8 is Canon's lightest full-frame mirrorless camera. It has the same 24.2MP sensor and autofocus as the more expensive EOS R6 Mark II, so you get clean low-light photos, sharp 4K video at up to 60p and autofocus that follows faces, eyes, animals and vehicles. It's a strong first full-frame camera for content creators, wedding shooters and YouTubers who want a big step up from a phone or crop camera.",
+    image: "/products/canon-eos-r8/main.jpg",
+    hero: "/products/canon-eos-r8/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r8/main.jpg",
+        alt: "Canon EOS R8 with the RF 24-50mm kit lens, front three-quarter view",
+      },
+      {
+        src: "/products/canon-eos-r8/g1.jpg",
+        alt: "Front of the Canon EOS R8 with the RF 24-50mm lens",
+      },
+      {
+        src: "/products/canon-eos-r8/g2.jpg",
+        alt: "Back of the Canon EOS R8 showing the touch screen and controls",
+      },
+      {
+        src: "/products/canon-eos-r8/g3.jpg",
+        alt: "Top of the Canon EOS R8 with the mode dial and RF 24-50mm lens",
+      },
+    ],
+    stats: [
+      { value: "24.2MP", label: "Full-frame sensor" },
+      { value: "4K 60p", label: "Uncropped, from 6K" },
+      { value: "40fps", label: "Electronic shutter" },
+      { value: "461g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Full-frame sensor",
+        body: "The 24.2MP full-frame sensor gives clean images in dim halls and at night, with soft, blurred backgrounds.",
+        image: "/products/canon-eos-r8/h1.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The 3-inch touch screen turns to face you, so you can frame yourself for vlogs and selfies.",
+        image: "/products/canon-eos-r8/h2.jpg",
+      },
+      {
+        title: "Smart autofocus",
+        body: "Dual Pixel CMOS AF II finds and follows eyes, faces, animals and vehicles in photos and video.",
+        image: "/products/canon-eos-r8/h3.jpg",
+      },
+      {
+        title: "Easy to carry",
+        body: "At about 461g it's light enough to take everywhere, all day.",
+        image: "/products/canon-eos-r8/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "YouTubers and vloggers",
+        body: "Sharp 4K, a flip screen, and mic and headphone jacks.",
+      },
+      {
+        title: "Weddings and events",
+        body: "Clean low-light photos and reliable eye autofocus.",
+      },
+      {
+        title: "First full-frame camera",
+        body: "A big step up from a phone or crop-sensor camera.",
+      },
+      {
+        title: "Travel and portraits",
+        body: "Light body with full-frame background blur.",
+      },
+    ],
+    notFor:
+      "The R8 has no in-body stabiliser and a single card slot. If you need stabilisation for handheld video, look at the EOS R7. Its small LP-E17 battery also runs down faster than bigger cameras, so plan to carry a spare.",
+    specs: [
+      { label: "Sensor", value: "24.2MP full-frame CMOS" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon RF" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II with eye, face, animal and vehicle detection" },
+      { label: "Video", value: "4K up to 60p, uncropped and oversampled from 6K; Full HD up to 180p" },
+      { label: "Log and HDR", value: "10-bit Canon Log 3 and HDR PQ" },
+      { label: "Burst", value: "Up to 40fps electronic shutter, 6fps electronic first curtain" },
+      { label: "ISO", value: "100 to 102,400" },
+      { label: "Stabilisation", value: "No in-body stabiliser; uses lens IS and digital IS for video" },
+      { label: "Viewfinder", value: "0.39-inch 2.36M-dot OLED" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slot", value: "1 x SD (UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Canon LP-E17" },
+      { label: "Weight", value: "About 461g with battery and card" },
+    ],
+    specsNote:
+      "Photos: 昼落ち, Henry Söderlund, TurnOnTheNight, Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "The 24-50mm kit is the smallest and cheapest way to start. The 24-105mm kit gives you more zoom for events and portraits. Buy the body only if you already have RF lenses, or EF lenses with an adapter.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes, with a Canon EF-EOS R mount adapter. Autofocus works as normal.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The R8 uses the Canon LP-E17 (₦121,400). It's a small battery, so a spare is a good idea for long shoots.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS R8 body",
+        price: 1_200_000,
+        includes: [
+          "Canon EOS R8 body",
+          "LP-E17 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-50",
+        name: "Canon EOS R8 24-50mm STM kit",
+        price: 1_920_000,
+        includes: [
+          "Canon EOS R8 body",
+          "Canon RF 24-50mm f/4.5-6.3 IS STM lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-105",
+        name: "Canon EOS R8 24-105mm STM kit",
+        price: 2_150_000,
+        includes: [
+          "Canon EOS R8 body",
+          "Canon RF 24-105mm f/4-7.1 IS STM lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-rp",
+    brand: "Canon",
+    name: "Canon EOS RP",
+    category: "Cameras",
+    tagline: "Affordable full-frame camera for photos",
+    headline: "The easiest way into full-frame.",
+    summary:
+      "The EOS RP is Canon's most affordable full-frame mirrorless camera. Its 26.2MP sensor gives rich colour, clean low-light photos and soft backgrounds, and Dual Pixel autofocus locks on to faces and eyes. It's small, light and simple to use, which makes it a great choice for portraits, events and travel photos. It shoots 4K too, but it's best for photographers and Full HD video.",
+    image: "/products/canon-eos-rp/main.jpg",
+    hero: "/products/canon-eos-rp/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-rp/main.jpg",
+        alt: "Canon EOS RP held in one hand with an RF 35mm lens",
+      },
+      {
+        src: "/products/canon-eos-rp/g1.jpg",
+        alt: "Front of the Canon EOS RP body showing the RF mount and full-frame sensor",
+      },
+      {
+        src: "/products/canon-eos-rp/g2.jpg",
+        alt: "Back of the Canon EOS RP showing the touch screen and controls",
+      },
+      {
+        src: "/products/canon-eos-rp/g3.jpg",
+        alt: "Canon EOS RP with an RF 35mm lens on a store display",
+      },
+    ],
+    stats: [
+      { value: "26.2MP", label: "Full-frame sensor" },
+      { value: "485g", label: "With battery and card" },
+      { value: "Eye AF", label: "Dual Pixel autofocus" },
+      { value: "Flip", label: "Vari-angle touch screen" },
+    ],
+    highlights: [
+      {
+        title: "Full-frame for less",
+        body: "A 26.2MP full-frame sensor for rich colour, clean low-light shots and soft backgrounds.",
+        image: "/products/canon-eos-rp/h1.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The 3-inch touch screen turns to face you or tilts for high and low angles.",
+        image: "/products/canon-eos-rp/h2.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "At about 485g, it's one of the lightest full-frame cameras you can buy.",
+        image: "/products/canon-eos-rp/h3.jpg",
+      },
+      {
+        title: "Simple controls",
+        body: "A clear mode dial and guided menus make it easy to learn.",
+        image: "/products/canon-eos-rp/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Portrait photographers",
+        body: "Full-frame look with soft backgrounds and eye AF.",
+      },
+      {
+        title: "Events and church photos",
+        body: "Clean images in dim halls.",
+      },
+      {
+        title: "First full-frame camera",
+        body: "The lowest-priced way into Canon full-frame.",
+      },
+      {
+        title: "Travel",
+        body: "Small and light enough to carry all day.",
+      },
+    ],
+    notFor:
+      "The RP's 4K is cropped and limited to 24/25p, and it has no in-body stabiliser. For serious video, look at the EOS R8 or EOS R7. For fast sport and wildlife, its 5fps burst is slow; the EOS R7 is a better choice.",
+    specs: [
+      { label: "Sensor", value: "26.2MP full-frame CMOS" },
+      { label: "Processor", value: "DIGIC 8" },
+      { label: "Lens mount", value: "Canon RF" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF with face and eye detection" },
+      { label: "Video", value: "4K up to 25p (cropped); Full HD up to 60p" },
+      { label: "Burst", value: "Up to 5fps" },
+      { label: "ISO", value: "100 to 40,000" },
+      { label: "Stabilisation", value: "No in-body stabiliser; uses lens IS" },
+      { label: "Viewfinder", value: "0.39-inch 2.36M-dot OLED" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Canon LP-E17" },
+      { label: "Weight", value: "About 485g with battery and card" },
+    ],
+    specsNote:
+      "Photos: 昼落ち, James Scantlebury, Putsari, CNEcija12345, Matthias Süßen, Islander61, Wikimedia Commons, CC BY-SA 4.0 / CC BY-SA 2.0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What's the difference between the two 24-105mm kits?",
+        a: "The STM kit comes with the RF 24-105mm f/4-7.1, which is small, light and good value. The F4L kit comes with the RF 24-105mm f/4L, a pro L-series lens that's brighter at the long end, weather-sealed and built to last.",
+      },
+      {
+        q: "Is the RP good for video?",
+        a: "It's fine for Full HD video and casual 4K. If video is your main work, the EOS R8 shoots much better 4K.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The RP uses the Canon LP-E17 (₦121,400). It's a small battery, so a spare is a good idea for long shoots.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS RP body",
+        price: 1_104_400,
+        includes: [
+          "Canon EOS RP body",
+          "LP-E17 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-105-stm",
+        name: "Canon EOS RP 24-105mm STM kit",
+        price: 1_500_000,
+        includes: [
+          "Canon EOS RP body",
+          "Canon RF 24-105mm f/4-7.1 IS STM lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-105-f4l",
+        name: "Canon EOS RP 24-105mm F4L USM kit",
+        price: 2_550_000,
+        includes: [
+          "Canon EOS RP body",
+          "Canon RF 24-105mm f/4L IS USM lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r7",
+    brand: "Canon",
+    name: "Canon EOS R7",
+    category: "Cameras",
+    tagline: "Fast APS-C camera with in-body stabilisation",
+    headline: "Speed, reach and steady shots.",
+    summary:
+      "The EOS R7 is a fast, weather-resistant APS-C camera built for action. Its 32.5MP sensor and 1.6x crop give extra reach for sport, wildlife and stage events, and it shoots up to 15fps with the mechanical shutter. In-body stabilisation keeps handheld photos and video steady, and it records sharp 4K up to 60p with 10-bit Canon Log 3. Two card slots give you a backup for paid jobs.",
+    image: "/products/canon-eos-r7/main.jpg",
+    hero: "/products/canon-eos-r7/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r7/main.jpg",
+        alt: "Canon EOS R7 with the RF-S 18-150mm kit lens on a table",
+      },
+      {
+        src: "/products/canon-eos-r7/g1.jpg",
+        alt: "Front of the Canon EOS R7 with the RF-S 18-150mm lens",
+      },
+      {
+        src: "/products/canon-eos-r7/g2.jpg",
+        alt: "Back of the Canon EOS R7 showing the touch screen, joystick and controls",
+      },
+      {
+        src: "/products/canon-eos-r7/g3.jpg",
+        alt: "Front of the Canon EOS R7 body showing the RF mount and APS-C sensor",
+      },
+    ],
+    stats: [
+      { value: "32.5MP", label: "APS-C sensor" },
+      { value: "15fps", label: "Mechanical shutter" },
+      { value: "8 stops", label: "In-body stabilisation*" },
+      { value: "2 slots", label: "SD UHS-II" },
+    ],
+    highlights: [
+      {
+        title: "Built for action",
+        body: "15fps with the mechanical shutter, or 30fps electronic, with autofocus that tracks people, animals and vehicles.",
+        image: "/products/canon-eos-r7/h1.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The vari-angle touch screen turns to face you for vlogs, or tilts for low and high angles.",
+        image: "/products/canon-eos-r7/h2.jpg",
+      },
+      {
+        title: "Steady handheld shots",
+        body: "In-body stabilisation gives up to 7 stops, or 8 with some RF lenses, for steady photos and video.",
+        image: "/products/canon-eos-r7/h3.jpg",
+      },
+      {
+        title: "Ready for events",
+        body: "Two card slots and a weather-resistant body for long paid jobs.",
+        image: "/products/canon-eos-r7/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Sport and wildlife",
+        body: "Fast burst and 1.6x crop for extra reach.",
+      },
+      {
+        title: "Event shooters",
+        body: "Dual card slots and steady handheld shots.",
+      },
+      {
+        title: "Hybrid creators",
+        body: "4K 60p, Canon Log 3 and in-body stabilisation.",
+      },
+      {
+        title: "Upgrading from a DSLR",
+        body: "Takes the same LP-E6 family batteries as Canon's mid-range DSLRs.",
+      },
+    ],
+    notFor:
+      "The R7 has an APS-C sensor, not full-frame. If you want the full-frame look for portraits and low light, look at the EOS R8 or EOS RP.",
+    specs: [
+      { label: "Sensor", value: "32.5MP APS-C CMOS (1.6x crop)" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (takes RF and RF-S lenses)" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II with eye, face, animal and vehicle detection" },
+      { label: "Video", value: "4K up to 60p, with a Fine mode oversampled from 7K; Full HD up to 120p" },
+      { label: "Log and HDR", value: "10-bit Canon Log 3 and HDR PQ" },
+      { label: "Burst", value: "Up to 15fps mechanical, 30fps electronic" },
+      { label: "Stabilisation", value: "In-body, up to 7 stops (8 with coordinated RF lenses)*" },
+      { label: "Viewfinder", value: "0.39-inch 2.36M-dot OLED" },
+      { label: "Screen", value: "2.95-inch vari-angle touch screen" },
+      { label: "Card slots", value: "2 x SD (UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Canon LP-E6NH" },
+      { label: "Weight", value: "About 612g with battery and card" },
+    ],
+    specsNote:
+      "Photos: 昼落ち, Dinkun Chen, Henry Söderlund, TurnOnTheNight, Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0. *Stabilisation measured by Canon to CIPA standards; results depend on lens and shooting. Specifications are Canon's. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is the 18-150mm kit lens good?",
+        a: "Yes. It covers wide shots to close-ups in one lens, which makes it a handy all-round lens for events, travel and everyday shooting.",
+      },
+      {
+        q: "Can I use full-frame RF and EF lenses?",
+        a: "Yes. RF lenses fit directly, and EF lenses work with a Canon EF-EOS R mount adapter. The 1.6x crop makes them reach further.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The R7 uses the Canon LP-E6NH (₦221,500). Older LP-E6N and LP-E6 batteries fit too.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS R7 body",
+        price: 1_756_700,
+        includes: [
+          "Canon EOS R7 body",
+          "LP-E6NH battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-18-150",
+        name: "Canon EOS R7 18-150mm STM kit",
+        price: 2_500_000,
+        includes: [
+          "Canon EOS R7 body",
+          "Canon RF-S 18-150mm f/3.5-6.3 IS STM lens",
+          "LP-E6NH battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r",
+    brand: "Canon",
+    name: "Canon EOS R",
+    category: "Cameras",
+    tagline: "30MP full-frame camera for photographers",
+    headline: "High-resolution full-frame with pro handling.",
+    summary:
+      "The EOS R was Canon's first full-frame RF-mount camera, and it's still a great photo camera. Its 30.3MP sensor gives detailed, colourful images with clean low-light results, and Dual Pixel autofocus is quick and accurate. A sharp 3.69M-dot viewfinder, top info screen and big grip make it feel like a pro camera. It suits portrait, wedding and studio photographers who want more resolution.",
+    image: "/products/canon-eos-r/main.jpg",
+    hero: "/products/canon-eos-r/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-r/main.jpg",
+        alt: "Canon EOS R with an RF 35mm lens, front view",
+      },
+      {
+        src: "/products/canon-eos-r/g1.jpg",
+        alt: "Canon EOS R body with body cap on a white background",
+      },
+      {
+        src: "/products/canon-eos-r/g2.jpg",
+        alt: "Back of the Canon EOS R showing the screen and controls",
+      },
+      {
+        src: "/products/canon-eos-r/g3.jpg",
+        alt: "Canon EOS R with an RF 35mm lens, three-quarter view from above",
+      },
+    ],
+    stats: [
+      { value: "30.3MP", label: "Full-frame sensor" },
+      { value: "3.69M", label: "Dot OLED viewfinder" },
+      { value: "4K 30p", label: "Cropped video" },
+      { value: "660g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Top info screen",
+        body: "A small screen on top shows your settings at a glance, like on Canon's pro cameras.",
+        image: "/products/canon-eos-r/h1.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The 3.15-inch touch screen turns to face you or tilts for high and low angles.",
+        image: "/products/canon-eos-r/h2.jpg",
+      },
+      {
+        title: "Add a battery grip",
+        body: "The optional BG-E22 grip holds two batteries for long wedding and event days.",
+        image: "/products/canon-eos-r/h3.jpg",
+      },
+      {
+        title: "30.3MP detail",
+        body: "High resolution for big prints and room to crop.",
+        image: "/products/canon-eos-r/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Wedding photographers",
+        body: "Detailed full-frame photos and eye autofocus.",
+      },
+      {
+        title: "Portrait and studio work",
+        body: "30.3MP for big prints and crops.",
+      },
+      {
+        title: "Upgrading from a Canon DSLR",
+        body: "Uses LP-E6 batteries and EF lenses with an adapter.",
+      },
+      {
+        title: "Landscape and travel",
+        body: "Rich detail and a sharp viewfinder.",
+      },
+    ],
+    notFor:
+      "The EOS R has no in-body stabiliser, and its 4K is cropped and limited to 30p. If video is your main work, the EOS R8 is a better choice. For fast sport, look at the EOS R7.",
+    specs: [
+      { label: "Sensor", value: "30.3MP full-frame CMOS" },
+      { label: "Processor", value: "DIGIC 8" },
+      { label: "Lens mount", value: "Canon RF" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF with face and eye detection" },
+      { label: "Video", value: "4K up to 30p (1.74x crop); Full HD up to 60p; HD up to 120p" },
+      { label: "Log", value: "Canon Log; 10-bit 4:2:2 over HDMI" },
+      { label: "Burst", value: "Up to 8fps (5fps with tracking AF)" },
+      { label: "ISO", value: "100 to 40,000" },
+      { label: "Stabilisation", value: "No in-body stabiliser; uses lens IS" },
+      { label: "Viewfinder", value: "0.5-inch 3.69M-dot OLED" },
+      { label: "Screen", value: "3.15-inch vari-angle touch screen, plus top info screen" },
+      { label: "Card slot", value: "1 x SD (UHS-II)" },
+      { label: "Battery", value: "Canon LP-E6N (LP-E6NH also fits)" },
+      { label: "Weight", value: "About 660g with battery and card" },
+    ],
+    specsNote:
+      "Photos: 昼落ち, Bobulous, Tycho, Wikimedia Commons, CC BY-SA 4.0 / CC0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No, this is the body only. Message us on WhatsApp and we'll help you pick an RF lens, or an adapter for your EF lenses.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes, with a Canon EF-EOS R mount adapter. Autofocus works as normal.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The EOS R takes the Canon LP-E6NH (₦221,500), which gives more shots than the LP-E6N it ships with.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS R body",
+        price: 2_600_000,
+        includes: [
+          "Canon EOS R body",
+          "LP-E6N battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r6-mark-ii",
+    brand: "Canon",
+    name: "Canon EOS R6 Mark II",
+    category: "Cameras",
+    tagline: "A full-frame all-rounder for photos and video.",
+    headline:
+      "Canon's 24.2 MP full-frame mirrorless camera for hybrid creators. 40 fps bursts, 4K 60p oversampled from 6K, up to 8 stops of in-body stabilisation, people, animal and vehicle tracking, and no 30-minute video limit.",
+    summary:
+      "The EOS R6 Mark II is a full-frame camera that is just as good at video as it is at photos. Its 24.2 MP sensor gives clean images in dim halls and at night, and 4K 60p video is oversampled from 6K for sharp detail. Autofocus finds people, eyes, animals and vehicles and stays on them, while in-body stabilisation keeps handheld shots steady. It records long takes with no 30-minute limit, and works as a webcam over USB. It's a strong pick for weddings, events, content creation and everyday photography.",
+    image: "/products/canon-eos-r6-mark-ii/main.jpg",
+    hero: "/products/canon-eos-r6-mark-ii/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r6-mark-ii/main.jpg", alt: "Canon EOS R6 Mark II full-frame mirrorless camera, front three-quarter view" },
+      { src: "/products/canon-eos-r6-mark-ii/g1.jpg", alt: "Back of the Canon EOS R6 Mark II with its vari-angle touch screen and controls" },
+      { src: "/products/canon-eos-r6-mark-ii/g2.jpg", alt: "Top of the Canon EOS R6 Mark II with its mode dial and photo/video switch" },
+      { src: "/products/canon-eos-r6-mark-ii/g3.jpg", alt: "Canon EOS R6 Mark II with the RF 24-105mm F4L IS USM kit lens" },
+    ],
+    stats: [
+      { value: "24.2 MP", label: "Full-frame sensor" },
+      { value: "40 fps", label: "Electronic shutter bursts" },
+      { value: "4K 60p", label: "Oversampled from 6K" },
+      { value: "8 stops", label: "In-body stabilisation" },
+    ],
+    highlights: [
+      {
+        title: "Video that's ready to grade",
+        body: "Shoot 4K at up to 60p, oversampled from 6K for extra detail, or Full HD at up to 180p for slow motion. Canon Log 3 keeps more detail in bright skies and dark suits so you can colour-grade later, and there's no 30-minute recording limit. You can also send 6K 60p RAW over HDMI to an external recorder.",
+        image: "/products/canon-eos-r6-mark-ii/h1.jpg",
+      },
+      {
+        title: "Steady shots without a gimbal",
+        body: "In-body image stabilisation gives up to 8 stops of shake correction with supported lenses. That means sharp handheld photos at slow shutter speeds in dim venues, and smoother walking video for vlogs and event coverage.",
+        image: "/products/canon-eos-r6-mark-ii/h2.jpg",
+      },
+      {
+        title: "Autofocus that sticks to your subject",
+        body: "Dual Pixel CMOS AF II tracks eyes, faces and bodies of people, animals and vehicles across almost the whole frame, and works in light as low as EV -6.5. With 40 fps on the electronic shutter (12 fps mechanical), you won't miss the first kiss, the goal or the dance move.",
+        image: "/products/canon-eos-r6-mark-ii/h3.jpg",
+      },
+      {
+        title: "Built for creators and streamers",
+        body: "The vari-angle screen flips to face you for vlogs. Plug it into a computer with USB-C and it works as a high-quality webcam for live streams and video calls, with no extra software. A photo/video switch, mic and headphone jacks and dual SD card slots round it out.",
+        image: "/products/canon-eos-r6-mark-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and event shooters", body: "Clean low-light photos and long video takes in one body." },
+      { title: "Content creators and vloggers", body: "Flip screen, sharp 4K and webcam streaming over USB." },
+      { title: "Photographers moving to full frame", body: "Easy to use, with autofocus that does the hard work." },
+      { title: "Sports and wildlife beginners", body: "40 fps bursts and subject tracking for fast action." },
+    ],
+    notFor:
+      "If you need very high resolution for big prints or heavy cropping, look at the EOS R5 or R5 Mark II. If you shoot fully professional cinema with internal RAW, look at the EOS R6 Mark III or Canon's cinema cameras. The body-only option has no lens. Spare batteries: the Canon LP-E6NH (₦221,500) fits, and the LP-E6P (₦257,050) also works.",
+    specs: [
+      { label: "Sensor", value: "35mm full-frame CMOS, about 24.2 MP effective" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Continuous shooting", value: "Up to 40 fps (electronic shutter), up to 12 fps (mechanical shutter)" },
+      { label: "Shutter speed", value: "Mechanical up to 1/8000 sec; electronic up to 1/16000 sec" },
+      { label: "Video", value: "4K up to 60p (oversampled from 6K); Full HD up to 180p; 6K 60p RAW out over HDMI to an external recorder" },
+      { label: "Log and video tools", value: "Canon Log 3, HDR PQ, False Colour, Zebra, focus breathing correction, pre-recording" },
+      { label: "ISO", value: "100–102,400 (expandable to 204,800)" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II, 1053 zones; people, animal and vehicle detection plus Auto; works down to EV -6.5" },
+      { label: "Stabilisation", value: "In-body, up to 8 stops (with supported lenses)" },
+      { label: "Viewfinder", value: "0.5-inch OLED, about 3.69 million dots, up to 120 fps" },
+      { label: "Screen", value: "3.0-inch vari-angle touch screen, about 1.62 million dots" },
+      { label: "Recording media", value: "2 × SD (UHS-II)" },
+      { label: "Connections", value: "USB-C (USB 3.2 Gen 2), micro HDMI, 3.5 mm mic, 3.5 mm headphone, Wi-Fi, Bluetooth; UVC/UAC webcam over USB" },
+      { label: "Battery", value: "Canon LP-E6NH" },
+      { label: "Dimensions", value: "About 138.4 × 98.4 × 88.4 mm" },
+      { label: "Weight", value: "About 670 g (body with battery and card)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates and stabilisation depend on settings and lens. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which package should I choose?",
+        a: "Pick the body if you already own RF lenses (or EF lenses with an adapter). The RF 24-105mm STM kit is a light, budget-friendly zoom that covers most everyday shoots. The RF 24-105mm F4L kit adds a sharper, weather-sealed L-series lens with a constant f/4 aperture, which is better for paid work.",
+      },
+      {
+        q: "Is there a recording time limit?",
+        a: "Canon removed the old 30-minute limit, so you can record long takes such as church services and ceremonies. In very hot conditions the camera may stop to cool down, so keep it out of direct sun when filming for a long time.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "It uses two SD card slots. For 4K 60p and high frame rates, use fast UHS-II V60 or V90 cards. The second slot can record a backup copy at the same time.",
+      },
+      {
+        q: "Can I use it as a webcam for live streaming?",
+        a: "Yes. Connect it to a computer with a USB-C cable and it shows up as a webcam (UVC/UAC), with no extra software needed. For longer streams, use a mains power adapter instead of the battery.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "It comes with the Canon LP-E6NH. The newer LP-E6P also fits. We sell the LP-E6NH (₦221,500) and LP-E6P (₦257,050).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R6 Mark II body",
+        price: 2_400_000,
+        includes: [
+          "1 × Canon EOS R6 Mark II body",
+          "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-stm",
+        name: "EOS R6 Mark II + RF 24-105mm STM kit",
+        price: 2_900_000,
+        badge: "Popular",
+        includes: [
+          "1 × Canon EOS R6 Mark II body",
+          "1 × Canon RF 24-105mm F4-7.1 IS STM lens",
+          "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-f4l",
+        name: "EOS R6 Mark II + RF 24-105mm F4L USM kit",
+        price: 3_950_000,
+        includes: [
+          "1 × Canon EOS R6 Mark II body",
+          "1 × Canon RF 24-105mm F4L IS USM lens",
+          "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r6-mark-iii",
+    brand: "Canon",
+    name: "Canon EOS R6 Mark III",
+    category: "Cameras",
+    tagline: "Full-frame photos and 7K cinema video in one body.",
+    headline:
+      "Canon's 32.5 MP full-frame hybrid camera. Internal 7K RAW, 4K 120p, Canon Log 2, 40 fps bursts with pre-shooting, up to 8.5 stops of stabilisation, and CFexpress plus SD card slots.",
+    summary:
+      "The EOS R6 Mark III takes everything people loved about the R6 Mark II and pushes it further. A new 32.5 MP full-frame sensor gives more detail for cropping, and video jumps to 7K RAW recorded inside the camera, plus 4K at up to 120p for slow motion. Canon Log 2 and 3 give you more room to grade, and pro tools like a tally lamp, waveform and proxy recording make it feel like a small cinema camera. Pre-shooting saves the moment before you press the button. It's built for wedding filmmakers, content creators and photographers who want one camera for every job.",
+    image: "/products/canon-eos-r6-mark-iii/main.jpg",
+    hero: "/products/canon-eos-r6-mark-iii/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r6-mark-iii/main.jpg", alt: "Canon EOS R6 Mark III full-frame mirrorless camera, front three-quarter view" },
+      { src: "/products/canon-eos-r6-mark-iii/g1.jpg", alt: "Back of the Canon EOS R6 Mark III with its vari-angle touch screen" },
+      { src: "/products/canon-eos-r6-mark-iii/g2.jpg", alt: "Top of the Canon EOS R6 Mark III with its dials and record button" },
+      { src: "/products/canon-eos-r6-mark-iii/g3.jpg", alt: "Canon EOS R6 Mark III with the RF 24-105mm F4L IS USM kit lens" },
+    ],
+    stats: [
+      { value: "32.5 MP", label: "Full-frame sensor" },
+      { value: "7K RAW", label: "Recorded inside the camera" },
+      { value: "4K 120p", label: "Slow motion" },
+      { value: "8.5 stops", label: "In-body stabilisation" },
+    ],
+    highlights: [
+      {
+        title: "Cinema video, recorded inside",
+        body: "Record 7K RAW internally at up to 60p (RAW Light), or open-gate 7K for reframing to vertical and widescreen from one clip. 4K is oversampled for detail at up to 60p, and 4K 120p gives smooth slow motion. Canon Log 2 and Log 3 hold over 15 stops of dynamic range, with 3D LUTs, waveform and false colour to help you expose right.",
+        image: "/products/canon-eos-r6-mark-iii/h1.jpg",
+      },
+      {
+        title: "Autofocus that knows who matters",
+        body: "Dual Pixel CMOS AF II tracks people, animals and vehicles. Register People Priority lets you save faces, such as the bride and groom or the lead singer, so the camera focuses on them first even in a crowd.",
+        image: "/products/canon-eos-r6-mark-iii/h2.jpg",
+      },
+      {
+        title: "Catch the moment before you press",
+        body: "Shoot up to 40 fps on the electronic shutter or 12 fps mechanical. Pre-shooting records up to 20 frames from before you fully press the shutter, so a bird taking off or a dancer's jump is never missed.",
+        image: "/products/canon-eos-r6-mark-iii/h3.jpg",
+      },
+      {
+        title: "Pro tools for paid work",
+        body: "One CFexpress Type B slot for 7K RAW and high-bit-rate video, plus an SD UHS-II slot for backups or proxies. A full-size HDMI port, front tally lamp, 4-channel 24-bit audio and 4K webcam streaming over USB-C make it ready for weddings, studios and live shows.",
+        image: "/products/canon-eos-r6-mark-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and event filmmakers", body: "7K RAW, Log and long takes in a light body." },
+      { title: "Hybrid photo and video creators", body: "32.5 MP stills and cinema video from one camera." },
+      { title: "Music video and commercial shooters", body: "Open-gate 7K for every crop and aspect ratio." },
+      { title: "Studios and live streamers", body: "Tally lamp, full HDMI and 4K USB streaming." },
+    ],
+    notFor:
+      "If you shoot mostly photos and want the most detail for big prints, the 45 MP EOS R5 Mark II is a better fit. If your budget is tighter and you don't need internal RAW, the EOS R6 Mark II costs less. You'll need a CFexpress Type B card for 7K RAW. Spare batteries: the Canon LP-E6P (₦257,050); the LP-E6NH (₦221,500) also fits with some limits on top video modes.",
+    specs: [
+      { label: "Sensor", value: "35mm full-frame CMOS, about 32.5 MP effective" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Continuous shooting", value: "Up to 40 fps (electronic shutter), up to 12 fps (mechanical shutter); pre-shooting up to 20 frames" },
+      { label: "Video", value: "7K up to 60p RAW Light (internal); 7K 30p open gate; 4K up to 60p oversampled, 4K 120p; 2K/Full HD up to 180p" },
+      { label: "Log and video tools", value: "Canon Log 2 and Log 3 (15+ stops), 3D LUTs, waveform, false colour, zebra, tally lamp, proxy recording" },
+      { label: "Audio", value: "4-channel 24-bit (with a compatible shoe microphone or adapter)" },
+      { label: "ISO", value: "100–64,000 (stills)" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II; people, animal and vehicle detection; Register People Priority" },
+      { label: "Stabilisation", value: "In-body, up to 8.5 stops (with supported lenses)" },
+      { label: "Viewfinder", value: "OLED, about 3.69 million dots, up to 120 fps" },
+      { label: "Screen", value: "3.0-inch vari-angle touch screen, about 1.62 million dots" },
+      { label: "Recording media", value: "1 × CFexpress Type B, 1 × SD (UHS-II)" },
+      { label: "Connections", value: "USB-C (USB 3.2 Gen 2), full-size HDMI, 3.5 mm mic, 3.5 mm headphone, Wi-Fi, Bluetooth; 4K UVC webcam streaming" },
+      { label: "Shutter durability", value: "Rated for about 500,000 cycles" },
+      { label: "Battery", value: "Canon LP-E6P" },
+      { label: "Weight", value: "About 699 g (body with battery and card)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates, crop and recording time depend on format, card and temperature. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What's the difference between the Mark II and Mark III?",
+        a: "The Mark III has a higher-resolution 32.5 MP sensor (up from 24.2 MP), records 7K RAW inside the camera, adds 4K 120p, Canon Log 2, a CFexpress slot, full-size HDMI and a tally lamp. If you mainly shoot video for clients, the Mark III is the bigger step up.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "For 7K RAW and the highest-quality 4K, use a CFexpress Type B card. The SD slot takes fast UHS-II cards and can record a backup copy or lighter proxy files at the same time.",
+      },
+      {
+        q: "Which kit lens comes with the kit?",
+        a: "The kit comes with the Canon RF 24-105mm F4L IS USM, a weather-sealed L-series zoom with a constant f/4 aperture. It covers wide shots to close portraits, so it's a great first lens for events.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "It comes with the Canon LP-E6P. The older LP-E6NH also fits, but some high-power video modes need the LP-E6P. We sell the LP-E6P (₦257,050) and LP-E6NH (₦221,500).",
+      },
+      {
+        q: "Can I use it for live streaming?",
+        a: "Yes. Plug it into a computer with USB-C and it works as a 4K webcam. You can also send clean video out of the full-size HDMI port to a switcher or capture card.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R6 Mark III body",
+        price: 3_400_000,
+        includes: [
+          "1 × Canon EOS R6 Mark III body",
+          "Canon LP-E6P battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit",
+        name: "EOS R6 Mark III + RF 24-105mm F4L USM kit",
+        price: 4_800_000,
+        badge: "Popular",
+        includes: [
+          "1 × Canon EOS R6 Mark III body",
+          "1 × Canon RF 24-105mm F4L IS USM lens",
+          "Canon LP-E6P battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r5",
+    brand: "Canon",
+    name: "Canon EOS R5",
+    category: "Cameras",
+    tagline: "45 MP detail and 8K video in a weather-sealed body.",
+    headline:
+      "Canon's 45 MP full-frame mirrorless camera. 8K RAW video, 4K 120p, 20 fps bursts, up to 8 stops of in-body stabilisation, eye and animal autofocus, and CFexpress plus SD card slots.",
+    summary:
+      "The EOS R5 is a high-resolution full-frame camera that gives you 45 MP photos with fine detail for big prints, heavy cropping and commercial work. It also records 8K RAW video and 4K at up to 120p, and you can pull 35 MP still frames from 8K footage. Autofocus finds and follows eyes, faces and animals, and in-body stabilisation helps you shoot sharp handheld photos in low light. The weather-sealed magnesium body is built for daily professional use. It's a strong pick for portrait, fashion, landscape and wedding photographers who also shoot video.",
+    image: "/products/canon-eos-r5/main.jpg",
+    hero: "/products/canon-eos-r5/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r5/main.jpg", alt: "Canon EOS R5 full-frame mirrorless camera with the RF 24-105mm F4L kit lens" },
+      { src: "/products/canon-eos-r5/g1.jpg", alt: "Front of the Canon EOS R5 showing the RF mount and full-frame sensor" },
+      { src: "/products/canon-eos-r5/g2.jpg", alt: "Back of the Canon EOS R5 with its touch screen and controls" },
+      { src: "/products/canon-eos-r5/g3.jpg", alt: "Top of the Canon EOS R5 with its top LCD panel" },
+    ],
+    stats: [
+      { value: "45 MP", label: "Full-frame sensor" },
+      { value: "8K RAW", label: "Video, recorded inside" },
+      { value: "20 fps", label: "Electronic shutter bursts" },
+      { value: "8 stops", label: "In-body stabilisation" },
+    ],
+    highlights: [
+      {
+        title: "Flip-out screen and a big, clear viewfinder",
+        body: "The 3.2-inch vari-angle touch screen turns to face you or folds out for high and low angles. The 5.76-million-dot viewfinder runs at up to 120 fps, so you see fine detail and fast action clearly before you press the shutter.",
+        image: "/products/canon-eos-r5/h1.jpg",
+      },
+      {
+        title: "45 MP detail for big prints",
+        body: "The 45 MP full-frame sensor captures fine texture in skin, fabric and landscapes, with room to crop. HDR PQ and a wide ISO range (100–51,200) help keep highlights and shadows in check, from bright outdoor shoots to indoor receptions.",
+        image: "/products/canon-eos-r5/h2.jpg",
+      },
+      {
+        title: "Eye autofocus for people and animals",
+        body: "Dual Pixel CMOS AF II detects and tracks eyes, faces and heads of people, and eyes and bodies of dogs, cats and birds. Shoot up to 20 fps on the electronic shutter or 12 fps mechanical to catch the peak moment.",
+        image: "/products/canon-eos-r5/h3.jpg",
+      },
+      {
+        title: "Sharp handheld in low light",
+        body: "In-body stabilisation gives up to 8 stops of shake correction with supported lenses, so you can shoot handheld at slower shutter speeds in dim rooms and at night. It also smooths handheld video, including 8K and 4K 120p.",
+        image: "/products/canon-eos-r5/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portrait and fashion photographers", body: "45 MP detail for skin, fabric and big prints." },
+      { title: "Wedding photographers", body: "Eye AF, low-light stabilisation and dual card slots." },
+      { title: "Landscape and product shooters", body: "High resolution and room to crop." },
+      { title: "Photographers who also film", body: "8K RAW and 4K 120p when clients want video too." },
+    ],
+    notFor:
+      "8K and 4K 120p recording is limited by heat, so for long video takes such as full church services, the EOS R6 Mark II or a cinema camera is a better choice. If you mostly shoot fast sports, the EOS R5 Mark II or R3 tracks action better. Spare batteries: the Canon LP-E6NH (₦221,500) fits, and the LP-E6P (₦257,050) also works.",
+    specs: [
+      { label: "Sensor", value: "35mm full-frame CMOS, about 45 MP effective" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Continuous shooting", value: "Up to 20 fps (electronic shutter), up to 12 fps (mechanical shutter)" },
+      { label: "Video", value: "8K RAW up to 30p (internal); 8K and 4K up to 30p; 4K up to 120p; 35.4 MP 8K frame grab" },
+      { label: "Log and HDR", value: "Canon Log, HDR PQ" },
+      { label: "Recording time", value: "About 20 minutes in 8K and about 35 minutes in 4K 60p at 23°C (limited by heat)" },
+      { label: "ISO", value: "100–51,200 (expandable to 102,400)" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II; eye, face and head detection for people; dogs, cats and birds" },
+      { label: "Stabilisation", value: "In-body, up to 8 stops (with supported lenses)" },
+      { label: "Viewfinder", value: "OLED, about 5.76 million dots, up to 120 fps" },
+      { label: "Screen", value: "3.2-inch vari-angle touch screen, about 2.1 million dots" },
+      { label: "Recording media", value: "1 × CFexpress Type B, 1 × SD (UHS-II)" },
+      { label: "Connections", value: "USB-C, micro HDMI, 3.5 mm mic, 3.5 mm headphone, 5 GHz Wi-Fi, Bluetooth" },
+      { label: "Battery", value: "Canon LP-E6NH (works with the BG-R10 battery grip)" },
+      { label: "Dimensions", value: "About 138.5 × 97.5 × 88.0 mm" },
+      { label: "Weight", value: "About 738 g (body with battery and card)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Recording times depend on temperature and settings. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Body or kit?",
+        a: "Choose the body if you already own RF lenses (or EF lenses with an adapter). The kit adds the Canon RF 24-105mm F4L IS USM, a sharp, weather-sealed zoom that covers wide shots to close portraits.",
+      },
+      {
+        q: "Can it record long videos?",
+        a: "It can, but 8K and 4K 120p are limited by heat. Canon rates about 20 minutes in 8K and about 35 minutes in 4K 60p at room temperature. Lower modes such as 4K 30p last longer. In Nigerian heat, keep it in the shade and give it breaks.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "For 8K and 4K 120p you need a CFexpress Type B card. The SD slot takes UHS-II cards and is fine for photos and lighter video modes, or as a backup.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "It comes with the Canon LP-E6NH. The newer LP-E6P also fits. We sell the LP-E6NH (₦221,500) and LP-E6P (₦257,050).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R5 body",
+        price: 3_685_100,
+        includes: [
+          "1 × Canon EOS R5 body",
+          "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit",
+        name: "EOS R5 + RF 24-105mm F4L USM kit",
+        price: 5_128_000,
+        badge: "Popular",
+        includes: [
+          "1 × Canon EOS R5 body",
+          "1 × Canon RF 24-105mm F4L IS USM lens",
+          "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r5-mark-ii",
+    brand: "Canon",
+    name: "Canon EOS R5 Mark II",
+    category: "Cameras",
+    tagline: "45 MP stacked speed with 8K 60p RAW video.",
+    headline:
+      "Canon's 45 MP stacked full-frame flagship for hybrid pros. Internal 8K 60p RAW, 4K 120p, 30 fps blackout-free bursts with pre-shooting, Eye Control AF, up to 8.5 stops of stabilisation, and CFexpress plus SD card slots.",
+    summary:
+      "The EOS R5 Mark II is Canon's top all-round camera for people who shoot both photos and video for clients. A fast 45 MP stacked sensor gives high detail with very little distortion when things move fast, and 30 fps bursts with pre-shooting help you catch the exact moment. Video goes up to 8K 60p RAW recorded inside the camera, with Canon Log 2, proxy files and 4K 120p slow motion. Autofocus can follow your eye in the viewfinder, and Action Priority spots the key moment in sports. It's built for wedding, commercial, sports and wildlife pros who need one camera that does it all.",
+    image: "/products/canon-eos-r5-mark-ii/main.jpg",
+    hero: "/products/canon-eos-r5-mark-ii/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r5-mark-ii/main.jpg", alt: "Canon EOS R5 Mark II full-frame mirrorless camera, front three-quarter view" },
+      { src: "/products/canon-eos-r5-mark-ii/g1.jpg", alt: "Back of the Canon EOS R5 Mark II with its vari-angle touch screen" },
+      { src: "/products/canon-eos-r5-mark-ii/g2.jpg", alt: "Top of the Canon EOS R5 Mark II with its top LCD panel and dials" },
+      { src: "/products/canon-eos-r5-mark-ii/g3.jpg", alt: "Canon EOS R5 Mark II with the RF 24-105mm F4L IS USM kit lens" },
+    ],
+    stats: [
+      { value: "45 MP", label: "Stacked full-frame sensor" },
+      { value: "8K 60p", label: "RAW, recorded inside" },
+      { value: "30 fps", label: "Blackout-free bursts" },
+      { value: "8.5 stops", label: "In-body stabilisation" },
+    ],
+    highlights: [
+      {
+        title: "8K 60p RAW and Canon Log 2",
+        body: "Record 8K at up to 60p in RAW inside the camera, 4K at up to 120p, and 2K at up to 240p. Canon Log 2 and Log 3 give wide dynamic range for grading, and proxy recording, waveform, false colour and a tally lamp make it ready for professional sets.",
+        image: "/products/canon-eos-r5-mark-ii/h1.jpg",
+      },
+      {
+        title: "Autofocus that reads the action",
+        body: "Dual Pixel Intelligent AF tracks people, animals and vehicles. Action Priority recognises moments such as shooting, kicking or passing in football, basketball and volleyball and moves focus to the player with the ball. Eye Control AF lets you pick your subject just by looking at it in the viewfinder.",
+        image: "/products/canon-eos-r5-mark-ii/h2.jpg",
+      },
+      {
+        title: "Longer takes with the cooling grip",
+        body: "Add the optional CF-R20EP cooling fan grip for continuous 8K recording of over two hours, plus a wired Ethernet port for fast file transfer. The optional BG-R20 battery grip doubles your shooting time.",
+        image: "/products/canon-eos-r5-mark-ii/h3.jpg",
+      },
+      {
+        title: "Photos and video at the same time",
+        body: "Dual shooting lets you take 33 MP stills while recording Full HD video, so you get both from one moment. Shoot 30 fps blackout-free with up to 15 frames of pre-shooting, and use in-camera upscaling to 179 MP or Neural Network Noise Reduction for cleaner low-light files.",
+        image: "/products/canon-eos-r5-mark-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and event pros", body: "45 MP photos and 8K video for clients from one body." },
+      { title: "Sports and wildlife shooters", body: "30 fps, pre-shooting and Action Priority AF." },
+      { title: "Commercial and fashion studios", body: "High resolution, upscaling and tethering over Wi-Fi 6." },
+      { title: "Filmmakers", body: "Internal 8K RAW, Log 2 and long takes with the fan grip." },
+    ],
+    notFor:
+      "If you don't need 45 MP or 8K, the EOS R6 Mark III gives you 7K RAW video and fast autofocus for less. For high-end sports with a built-in vertical grip, look at the EOS R1. You'll need a CFexpress Type B card for 8K and high-speed bursts. Spare batteries: the Canon LP-E6P (₦257,050); the LP-E6NH (₦221,500) also fits with some limits on top modes.",
+    specs: [
+      { label: "Sensor", value: "35mm full-frame back-illuminated stacked CMOS, about 45 MP effective" },
+      { label: "Processor", value: "DIGIC Accelerator + DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Continuous shooting", value: "Up to 30 fps (electronic shutter, blackout-free), up to 12 fps (mechanical shutter); pre-shooting up to 15 frames" },
+      { label: "Shutter speed", value: "Electronic up to 1/32,000 sec" },
+      { label: "Video", value: "8K up to 60p RAW (internal); 4K up to 120p; 2K up to 240p; proxy recording" },
+      { label: "Log and video tools", value: "Canon Log 2 and Log 3, waveform, false colour, tally lamp, 4-channel audio, dual shooting" },
+      { label: "Image processing", value: "In-camera upscaling (up to about 179 MP), Neural Network Noise Reduction" },
+      { label: "ISO", value: "100–51,200 (expandable to 102,400)" },
+      { label: "Autofocus", value: "Dual Pixel Intelligent AF; people, animal and vehicle detection; Action Priority; Register People Priority; Eye Control AF" },
+      { label: "Stabilisation", value: "In-body, up to 8.5 stops (with supported lenses)" },
+      { label: "Viewfinder", value: "OLED, about 5.76 million dots, up to 120 fps" },
+      { label: "Screen", value: "3.2-inch vari-angle touch screen, about 2.1 million dots" },
+      { label: "Recording media", value: "1 × CFexpress Type B, 1 × SD (UHS-II)" },
+      { label: "Connections", value: "USB-C (USB 3.2 Gen 2), full-size HDMI, 3.5 mm mic, 3.5 mm headphone, Wi-Fi 6, Bluetooth; Ethernet with the CF-R20EP grip" },
+      { label: "Battery", value: "Canon LP-E6P (LP-E6NH also fits)" },
+      { label: "Dimensions", value: "About 138.5 × 101.2 × 93.5 mm" },
+      { label: "Weight", value: "About 746 g (body with battery and card)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates and recording time depend on format, card, battery and temperature. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "How is it different from the original EOS R5?",
+        a: "The Mark II has a faster stacked sensor (less distortion with moving subjects), 30 fps blackout-free bursts, 8K 60p RAW instead of 30p, Canon Log 2, Eye Control AF, Action Priority AF, a full-size HDMI port and better heat handling. Both have 45 MP.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "For 8K RAW and fast bursts, use a fast CFexpress Type B card. The SD UHS-II slot can record a backup, proxy files or lighter video modes.",
+      },
+      {
+        q: "Which kit lens comes with the kit?",
+        a: "The kit comes with the Canon RF 24-105mm F4L IS USM, a weather-sealed L-series zoom with a constant f/4 aperture that covers wide shots to close portraits.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "It comes with the Canon LP-E6P. The LP-E6NH also fits, but some top-speed and high-power video modes need the LP-E6P. We sell the LP-E6P (₦257,050) and LP-E6NH (₦221,500).",
+      },
+      {
+        q: "Will it overheat when filming?",
+        a: "It handles heat better than the original R5, but 8K is still demanding. For long 8K takes, add Canon's CF-R20EP cooling fan grip (sold separately). Message us if you'd like it quoted.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R5 Mark II body",
+        price: 4_700_000,
+        includes: [
+          "1 × Canon EOS R5 Mark II body",
+          "Canon LP-E6P battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit",
+        name: "EOS R5 Mark II + RF 24-105mm F4L USM kit",
+        price: 5_820_000,
+        badge: "Popular",
+        includes: [
+          "1 × Canon EOS R5 Mark II body",
+          "1 × Canon RF 24-105mm F4L IS USM lens",
+          "Canon LP-E6P battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r3",
+    brand: "Canon",
+    name: "Canon EOS R3 (Body)",
+    category: "Cameras",
+    tagline: "Pro sports speed with a built-in vertical grip.",
+    headline:
+      "Canon's 24.1 MP stacked full-frame camera for sports, wildlife and news. 30 fps blackout-free bursts, Eye Control AF, autofocus down to EV -7.5, internal 6K 60p RAW, a built-in vertical grip and Gigabit Ethernet.",
+    summary:
+      "The EOS R3 is a professional camera built for speed. Its fast stacked sensor shoots up to 30 fps with no blackout, so you can follow a sprinter, a striker or a bird in flight without losing sight of them. Eye Control AF lets you choose your subject by looking at it, and tracking works on people, animals and vehicles, even with helmets, masks or goggles. The built-in vertical grip gives a solid hold in portrait orientation and lasts all day on one battery. It also records 6K 60p RAW video inside the camera. It's made for sports, wildlife and press photographers who need a camera that never misses.",
+    image: "/products/canon-eos-r3/main.jpg",
+    hero: "/products/canon-eos-r3/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r3/main.jpg", alt: "Canon EOS R3 full-frame mirrorless camera with a telephoto lens, front three-quarter view" },
+      { src: "/products/canon-eos-r3/g1.jpg", alt: "Front of the Canon EOS R3 showing the RF mount and built-in vertical grip" },
+      { src: "/products/canon-eos-r3/g2.jpg", alt: "Back of the Canon EOS R3 with its touch screen and controls" },
+      { src: "/products/canon-eos-r3/g3.jpg", alt: "Canon EOS R3 with its vari-angle screen flipped out" },
+    ],
+    stats: [
+      { value: "30 fps", label: "Blackout-free bursts" },
+      { value: "24.1 MP", label: "Stacked full-frame sensor" },
+      { value: "EV -7.5", label: "Autofocus in low light" },
+      { value: "6K 60p", label: "RAW video, recorded inside" },
+    ],
+    highlights: [
+      {
+        title: "Built for split-second action",
+        body: "The 24.1 MP back-illuminated stacked sensor reads out so fast that 30 fps bursts have no blackout and very little distortion. Electronic shutter speeds go up to 1/64,000 sec, and the 12 fps mechanical shutter is rated for 500,000 cycles.",
+        image: "/products/canon-eos-r3/h1.jpg",
+      },
+      {
+        title: "Focus where you look",
+        body: "Eye Control AF tracks your eye in the viewfinder so the camera focuses on what you're looking at. Dual Pixel CMOS AF II finds eyes, heads and bodies of people, animals and vehicles, including through masks, goggles and helmets, and works down to EV -7.5.",
+        image: "/products/canon-eos-r3/h2.jpg",
+      },
+      {
+        title: "6K RAW video inside",
+        body: "Record 6K at up to 60p RAW internally, 4K at up to 120p with no crop, or 4K 60p oversampled from 6K. Canon Log 3 and HDR PQ help you match it with cinema cameras on bigger productions.",
+        image: "/products/canon-eos-r3/h3.jpg",
+      },
+      {
+        title: "A pro body with a built-in grip",
+        body: "The magnesium-alloy, weather-sealed body has a built-in vertical grip with a second set of controls for portrait shooting. Built-in Gigabit Ethernet, 5 GHz Wi-Fi and FTP let news and sports teams send photos to the desk straight from the venue.",
+        image: "/products/canon-eos-r3/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Sports photographers", body: "30 fps, no blackout and tracking that holds on." },
+      { title: "Wildlife and bird shooters", body: "Fast autofocus and long battery life in the field." },
+      { title: "Press and news teams", body: "Ethernet and FTP to send images to the desk fast." },
+      { title: "Event shooters who also film", body: "6K RAW and 4K 120p from the same body." },
+    ],
+    notFor:
+      "This is the body only, so you'll need RF lenses (or EF lenses with Canon's EF-EOS R adapter). At 24 MP it's built for speed, not maximum detail, so landscape and studio shooters may prefer the 45 MP EOS R5 Mark II. It's also bigger and heavier than the R5 and R6 cameras. It uses the Canon LP-E19 battery, not LP-E6 batteries, so message us for spare battery pricing.",
+    specs: [
+      { label: "Sensor", value: "35mm full-frame back-illuminated stacked CMOS, about 24.1 MP effective" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Continuous shooting", value: "Up to 30 fps (electronic shutter, blackout-free), up to 12 fps (mechanical shutter)" },
+      { label: "Shutter speed", value: "Electronic up to 1/64,000 sec; mechanical rated for about 500,000 cycles" },
+      { label: "Video", value: "6K up to 60p RAW (internal); 4K up to 120p (no crop); 4K 60p oversampled from 6K" },
+      { label: "Log and HDR", value: "Canon Log 3, HDR PQ" },
+      { label: "ISO", value: "100–102,400 (expandable to 204,800)" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II, 1,053 zones; people, animal and vehicle detection; Eye Control AF; works down to EV -7.5" },
+      { label: "Stabilisation", value: "In-body, up to 8 stops (with supported lenses)" },
+      { label: "Viewfinder", value: "OLED, about 5.76 million dots" },
+      { label: "Screen", value: "3.2-inch vari-angle touch screen, about 4.15 million dots" },
+      { label: "Recording media", value: "1 × CFexpress Type B, 1 × SD (UHS-II)" },
+      { label: "Connections", value: "USB-C, micro HDMI, Gigabit Ethernet (RJ-45), PC terminal, 3.5 mm mic, 3.5 mm headphone, 5 GHz Wi-Fi, Bluetooth, Multi-Function Shoe" },
+      { label: "Battery", value: "Canon LP-E19" },
+      { label: "Dimensions", value: "About 150.0 × 142.6 × 87.2 mm" },
+      { label: "Weight", value: "About 1,015 g (with battery and card); about 822 g body only" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates depend on lens, settings and card. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No. This is the body only. It takes Canon RF lenses, and EF lenses fit with Canon's EF-EOS R adapter. Message us if you'd like a lens quoted with it.",
+      },
+      {
+        q: "How does Eye Control AF work?",
+        a: "Small sensors inside the viewfinder follow where your eye is looking, and the camera moves the focus point there. You can calibrate it for your eye, and it works with most glasses. You can turn it off any time.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "For 6K RAW and long high-speed bursts, use a fast CFexpress Type B card. The SD UHS-II slot works for photos, lighter video and backups.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "The Canon LP-E19, the same battery as Canon's 1D X series. LP-E6 batteries do not fit. One battery lasts a long day of shooting. Message us for spare battery pricing.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R3 body",
+        price: 5_950_000,
+        includes: [
+          "1 × Canon EOS R3 body",
+          "Canon LP-E19 battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r1",
+    brand: "Canon",
+    name: "Canon EOS R1 (Body)",
+    category: "Cameras",
+    tagline: "Canon's flagship for sports, news and pro work.",
+    headline:
+      "Canon's flagship full-frame mirrorless camera. 24.2 MP stacked sensor, 40 fps with pre-shooting, Dual Pixel Intelligent AF with Action Priority and Eye Control, a 9.44-million-dot viewfinder, 6K 60p RAW, dual CFexpress slots and 2.5G Ethernet.",
+    summary:
+      "The EOS R1 is Canon's top professional camera, built for the photographers who cover the biggest sports, news and events. Its 24.2 MP stacked sensor shoots up to 40 fps, and pre-shooting saves up to 20 frames from before you press the button. Autofocus spots key moments in sports and moves to the player with the ball, and Eye Control lets you pick a subject with your eye. Two processors add in-camera noise reduction and upscaling to 96 MP. The tough, weather-sealed body has a built-in vertical grip, two CFexpress slots and fast networking for sending images straight to the desk.",
+    image: "/products/canon-eos-r1/main.jpg",
+    hero: "/products/canon-eos-r1/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r1/main.jpg", alt: "Canon EOS R1 flagship mirrorless camera, front three-quarter view" },
+      { src: "/products/canon-eos-r1/g1.jpg", alt: "Front of the Canon EOS R1 showing the RF mount and built-in vertical grip" },
+      { src: "/products/canon-eos-r1/g2.jpg", alt: "Back of the Canon EOS R1 with its touch screen and controls" },
+      { src: "/products/canon-eos-r1/g3.jpg", alt: "Top of the Canon EOS R1 with its top LCD panel" },
+    ],
+    stats: [
+      { value: "40 fps", label: "With 20-frame pre-shooting" },
+      { value: "24.2 MP", label: "Stacked full-frame sensor" },
+      { value: "9.44M dots", label: "Electronic viewfinder" },
+      { value: "6K 60p", label: "RAW video, recorded inside" },
+    ],
+    highlights: [
+      {
+        title: "Focus where you look",
+        body: "Eye Control AF follows your eye in the viewfinder and moves focus to what you're looking at. The 0.64-inch, 9.44-million-dot viewfinder is bright and clear at up to 120 fps, and new cross-type AF points lock on to low-contrast subjects down to EV -7.5.",
+        image: "/products/canon-eos-r1/h1.jpg",
+      },
+      {
+        title: "Autofocus that reads the game",
+        body: "Dual Pixel Intelligent AF tracks people, animals and vehicles. Action Priority recognises shooting, kicking and passing in football, basketball and volleyball and switches to the player making the play. Register People Priority puts your chosen athletes or guests first.",
+        image: "/products/canon-eos-r1/h2.jpg",
+      },
+      {
+        title: "Built to keep going",
+        body: "A graphite heat-dissipation structure carries heat away from the sensor and card slots, so it keeps shooting and filming in hot venues. The magnesium-alloy body is weather sealed, and the 12 fps mechanical shutter is rated for 500,000 cycles.",
+        image: "/products/canon-eos-r1/h3.jpg",
+      },
+      {
+        title: "Fast cards and fast networking",
+        body: "Two CFexpress Type B slots keep up with 40 fps bursts and 6K 60p RAW video, with backup recording to both. Built-in 2.5GBASE-T Ethernet, Wi-Fi 6 and FTP send images to editors in seconds, straight from the stadium or event.",
+        image: "/products/canon-eos-r1/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Pro sports photographers", body: "40 fps, pre-shooting and Action Priority AF." },
+      { title: "News and press agencies", body: "2.5G Ethernet and FTP for fast delivery." },
+      { title: "Wildlife photographers", body: "Low-light AF and a big, clear viewfinder." },
+      { title: "High-end event coverage", body: "A tough body with dual CFexpress backup." },
+    ],
+    notFor:
+      "This is the body only, so you'll need RF lenses (or EF lenses with Canon's EF-EOS R adapter). At 24 MP it's built for speed, so studio, landscape and commercial shooters may prefer the 45 MP EOS R5 Mark II, which costs less. It's large and heavy for travel and vlogging. It uses the Canon LP-E19 battery, not LP-E6 batteries, so message us for spare battery pricing.",
+    specs: [
+      { label: "Sensor", value: "35mm full-frame back-illuminated stacked CMOS, about 24.2 MP effective" },
+      { label: "Processor", value: "DIGIC Accelerator + DIGIC X" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Continuous shooting", value: "Up to 40 fps (electronic shutter), up to 12 fps (mechanical shutter); pre-shooting up to 20 frames" },
+      { label: "Shutter speed", value: "Electronic up to 1/64,000 sec; mechanical rated for about 500,000 cycles" },
+      { label: "Video", value: "6K up to 60p RAW (internal); 4K up to 120p; 2K up to 240p; proxy recording" },
+      { label: "Log and video tools", value: "Canon Log 2 and Log 3, false colour, zebra, 4-channel audio, dual shooting" },
+      { label: "Image processing", value: "In-camera upscaling (up to about 96 MP), Neural Network Noise Reduction" },
+      { label: "ISO", value: "100–102,400 (expandable to 409,600)" },
+      { label: "Autofocus", value: "Dual Pixel Intelligent AF with cross-type AF; Action Priority; Register People Priority; Eye Control AF; works down to EV -7.5" },
+      { label: "Stabilisation", value: "In-body, up to 8.5 stops (with supported lenses)" },
+      { label: "Viewfinder", value: "0.64-inch OLED, about 9.44 million dots, up to 120 fps" },
+      { label: "Screen", value: "3.2-inch vari-angle touch screen, about 2.1 million dots" },
+      { label: "Recording media", value: "2 × CFexpress Type B" },
+      { label: "Connections", value: "USB-C (USB 3.2 Gen 2), full-size HDMI, 2.5GBASE-T Ethernet (RJ-45), 3.5 mm mic, 3.5 mm headphone, Wi-Fi 6, Bluetooth" },
+      { label: "Battery", value: "Canon LP-E19" },
+      { label: "Dimensions", value: "About 157.6 × 149.5 × 87.3 mm" },
+      { label: "Weight", value: "About 1,115 g (with battery and card)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates depend on lens, settings and card. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No. This is the body only. It takes Canon RF lenses, and EF lenses fit with Canon's EF-EOS R adapter. Message us if you'd like a lens quoted with it.",
+      },
+      {
+        q: "R1 or R3?",
+        a: "Both are pro sports cameras with built-in grips. The R1 adds 40 fps (up from 30), pre-shooting, Action Priority AF, a sharper 9.44-million-dot viewfinder, two CFexpress slots, Canon Log 2, faster 2.5G Ethernet and better heat handling. The R3 costs less and is still very fast.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "Two CFexpress Type B cards. It has no SD slot. Use fast cards to keep up with 40 fps bursts and 6K RAW video.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "The Canon LP-E19, the same battery as the EOS R3 and 1D X series. LP-E6 batteries do not fit. Message us for spare battery pricing.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R1 body",
+        price: 7_500_000,
+        includes: [
+          "1 × Canon EOS R1 body",
+          "Canon LP-E19 battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
