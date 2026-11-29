@@ -146,6 +146,7 @@ export default async function ProductPage(props: PageProps<"/products/[slug]">) 
           <p className="mt-3 text-center text-sm text-muted">
             Send us a DM on WhatsApp to secure your order. We reply fast.
           </p>
+          <p className="mt-2 text-center text-xs text-muted">{site.priceNote}</p>
 
           <ul className="mt-8 grid grid-cols-2 gap-3">
             {site.trust.map((t) => (

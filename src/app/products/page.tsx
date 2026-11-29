@@ -32,7 +32,8 @@ export default function ProductsPage() {
           <h1 className="mt-3 text-4xl font-semibold sm:text-6xl">All products</h1>
           <p className="mt-4 max-w-xl text-muted">
             {products.length} products across {shelves.length} categories. Pick one, choose a package and order on
-            WhatsApp. Prices are in naira.
+            WhatsApp. Prices are in naira and are subject to change due to market fluctuations, so please confirm the
+            current price with us before you pay.
           </p>
 
           <ul className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">

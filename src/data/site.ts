@@ -12,7 +12,9 @@ export const site = {
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent("Chekwas Plaza, 29 Otigba St, Computer Village, Ikeja, Lagos"),
   onlineHours: "24/7. Reach us and order online any time.",
-  storeHours: "Monday to Saturday, 10am to 5pm",
+  priceNote:
+    "Prices are subject to change due to market fluctuations. Please confirm the current price with us on WhatsApp before you pay.",
+  storeHours:"Monday to Saturday, 10am to 5pm",
   // TODO(owner): confirm or edit every line below before going live.
   trust: [
     { title: "Original products", body: "Authentic gear from the brands creators trust." },
