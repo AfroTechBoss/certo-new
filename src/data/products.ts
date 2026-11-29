@@ -17436,6 +17436,968 @@ export const products: Product[] = [
     ],
   },
   {
+    slug: "zoom-h8",
+    brand: "Zoom",
+    name: "Zoom H8",
+    category: "Audio",
+    tagline: "Twelve tracks. Three apps. One recorder.",
+    headline:
+      "Handy recorder with 6 inputs, swappable mic capsules and a touchscreen that switches between Podcast, Music and Field modes. Records up to 12 tracks to SD.",
+    summary:
+      "The Zoom H8 is a handheld recorder for podcasts, bands and location sound. It has four XLR inputs and two XLR/TRS combo inputs, plus a swappable mic capsule on top. Pick the Podcast, Music or Field app on the 2.4-inch touchscreen and the controls change to suit the job. It records up to 12 tracks at once and runs about 10 hours on four AA batteries.",
+    image: "/products/zoom-h8/main.jpg",
+    hero: "/products/zoom-h8/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-h8/main.jpg", alt: "Zoom H8 handy recorder with XYH-6 capsule" },
+      { src: "/products/zoom-h8/g1.jpg", alt: "Zoom H8 from the front" },
+      { src: "/products/zoom-h8/g2.jpg", alt: "Zoom H8 inputs and controls" },
+      { src: "/products/zoom-h8/g3.jpg", alt: "Zoom H8 touchscreen" },
+    ],
+    stats: [
+      { value: "12", label: "Tracks at once" },
+      { value: "6", label: "XLR inputs" },
+      { value: "96 kHz", label: "24-bit WAV" },
+      { value: "10 h", label: "On 4 AA batteries*" },
+    ],
+    highlights: [
+      {
+        title: "Three recorders in one",
+        body: "Tap Podcast, Music or Field on the touchscreen. The Podcast app gives you sound pads and simple level control, Music handles overdubs and band takes, and Field is built for location sound with detailed input settings. The H8 shows only what each job needs.",
+        image: "/products/zoom-h8/h1.jpg",
+      },
+      {
+        title: "Six inputs and a capsule on top",
+        body: "Four XLR inputs with pads and two XLR/TRS combo inputs with Hi-Z for guitars, all with +24/+48 V phantom power. Add the included XYH-6 stereo capsule on top, or swap in an EXH-8 to get 10 inputs in total.",
+        image: "/products/zoom-h8/h2.jpg",
+      },
+      {
+        title: "Swap the mic for the job",
+        body: "The H8 works with Zoom's capsule system. The XYH-6 X/Y mic comes in the box; the XAH-8, VRH-8 ambisonic and EXH-8 capsules are sold separately for wider stereo, 360° audio or extra inputs.",
+        image: "/products/zoom-h8/h3.jpg",
+      },
+      {
+        title: "Recorder and USB interface",
+        body: "Record WAV at 44.1, 48 or 96 kHz in 16 or 24-bit, or MP3, to SD cards up to 512 GB. Plug it into a computer and it becomes a 12-in, 2-out USB audio interface.",
+        image: "/products/zoom-h8/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Podcasts on the go", body: "Record up to six mics without a laptop or mixer." },
+      { title: "Band rehearsals", body: "Multitrack a whole band and mix the tracks later." },
+      { title: "Film and location sound", body: "Field app, XLR inputs and AA batteries for long days." },
+      { title: "Musicians", body: "Hi-Z inputs for guitar and bass, and overdubs in the Music app." },
+    ],
+    notFor:
+      "If you only record one or two voices, a smaller recorder or a wireless mic kit will cost less. For a desk podcast setup with faders, look at the PodTrak P4next or a RodeCaster.",
+    specs: [
+      { label: "Tracks", value: "Up to 12 recorded at once" },
+      { label: "Inputs", value: "4 XLR (with pads), 2 XLR/TRS combo (Hi-Z); up to 10 inputs with EXH-8 capsule" },
+      { label: "Phantom power", value: "+24 V / +48 V" },
+      { label: "Mic capsule", value: "XYH-6 included; works with XAH-8, VRH-8 and EXH-8" },
+      { label: "Recording format", value: "WAV 44.1/48/96 kHz, 16/24-bit; MP3" },
+      { label: "Storage", value: "SD card up to 512 GB" },
+      { label: "Display", value: "2.4-inch touchscreen, 320 × 240" },
+      { label: "USB", value: "Micro-B; 12-in / 2-out audio interface" },
+      { label: "Power", value: "4 AA batteries, about 10 h*" },
+      { label: "Size", value: "116.4 × 163.3 × 48.6 mm" },
+      { label: "Weight", value: "354 g (XYH-6 capsule 130 g)" },
+    ],
+    specsNote: "*Battery life measured by the manufacturer. It changes with the batteries, phantom power and number of inputs in use.",
+    faqs: [
+      {
+        q: "Does it come with a microphone?",
+        a: "Yes. The XYH-6 stereo X/Y capsule is in the box and clicks onto the top of the recorder. Other capsules are sold separately.",
+      },
+      {
+        q: "Can I use it as a USB interface?",
+        a: "Yes. Connect it to a Mac or PC over USB and it works as a 12-in, 2-out audio interface, so you can record straight into your editing software.",
+      },
+      {
+        q: "Can I control it from my phone?",
+        a: "Yes, with Zoom's BTA-1 Bluetooth adapter, which is sold separately. Ask us on WhatsApp if you need one.",
+      },
+      {
+        q: "What memory card do I need?",
+        a: "An SD, SDHC or SDXC card up to 512 GB. Cards are not included.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Zoom H8 with XYH-6 capsule",
+        price: 600_000,
+        includes: ["Zoom H8 recorder", "XYH-6 X/Y stereo mic capsule", "Quick guide"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-podtrak-p4next",
+    brand: "Zoom",
+    name: "Zoom PodTrak P4next",
+    category: "Audio",
+    tagline: "Four mics. One button to record.",
+    headline:
+      "Compact podcast recorder with 4 XLR inputs, AI noise reduction, two remote guests and a headphone output for every host. Records to microSD or straight to your computer.",
+    summary:
+      "The PodTrak P4next is a small podcast studio for up to four people in the room and two remote guests. Every XLR input has 48 V phantom power and up to 70 dB of gain, so dynamic mics like the Shure SM7B work without a booster. AI noise reduction, tone and a compressor clean up voices as you record, and four sound pads drop in your intro, music and jingles.",
+    image: "/products/zoom-podtrak-p4next/main.jpg",
+    hero: "/products/zoom-podtrak-p4next/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-podtrak-p4next/main.jpg", alt: "Zoom PodTrak P4next podcast recorder" },
+      { src: "/products/zoom-podtrak-p4next/g1.jpg", alt: "PodTrak P4next controls from above" },
+      { src: "/products/zoom-podtrak-p4next/g2.jpg", alt: "PodTrak P4next inputs and outputs" },
+      { src: "/products/zoom-podtrak-p4next/g3.jpg", alt: "PodTrak P4next in a podcast setup" },
+    ],
+    stats: [
+      { value: "4", label: "XLR mic inputs" },
+      { value: "+70 dB", label: "Mic gain" },
+      { value: "11", label: "Tracks recorded" },
+      { value: "300 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Enough gain for any mic",
+        body: "Four XLR inputs give up to 70 dB of gain and 48 V phantom power on every channel, with −125 dBu EIN. That's enough for hungry dynamic mics and quiet condensers alike, with no inline booster needed.",
+        image: "/products/zoom-podtrak-p4next/h1.jpg",
+      },
+      {
+        title: "Cleaner voices, right away",
+        body: "AI noise reduction cuts background hum and room noise. Tone handles EQ and de-essing, and a compressor evens out loud and soft voices, so your episode sounds finished before you edit.",
+        image: "/products/zoom-podtrak-p4next/h2.jpg",
+      },
+      {
+        title: "Bring in remote guests",
+        body: "Add up to two remote guests over USB, Bluetooth (with the BTA-2 adapter) or a TRRS phone cable. Mix-minus sends each guest the show without their own voice, so there's no echo.",
+        image: "/products/zoom-podtrak-p4next/h3.jpg",
+      },
+      {
+        title: "Record anywhere",
+        body: "Record 48 kHz / 24-bit WAV to microSD cards up to 2 TB, or use it as a 12-in, 2-out USB-C interface. It runs on two AA batteries or USB power, and voice guidance talks you through settings.",
+        image: "/products/zoom-podtrak-p4next/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Two to four-person podcasts", body: "A mic input and headphone level for every host." },
+      { title: "Interview shows", body: "Bring in remote guests by phone, computer or Bluetooth." },
+      { title: "First podcast setups", body: "Simple controls and voice guidance make it easy to learn." },
+      { title: "Podcasts on location", body: "Small, light and runs on AA batteries." },
+    ],
+    notFor:
+      "If you want physical faders, a big touchscreen and wireless mic receivers built in, the RodeCaster Duo or Pro II will suit you better. For music recording with lots of line inputs, look at the LiveTrak L6.",
+    specs: [
+      { label: "Mic inputs", value: "4 XLR, 48 V phantom on all, up to +70 dB gain" },
+      { label: "EIN", value: "−125 dBu" },
+      { label: "Processing", value: "AI noise reduction, Tone (EQ and de-ess), compressor" },
+      { label: "Remote guests", value: "2, via USB, Bluetooth (BTA-2) or TRRS, with mix-minus" },
+      { label: "Headphones", value: "4 outputs, each with its own volume" },
+      { label: "Sound pads", value: "4" },
+      { label: "Recording", value: "48 kHz / 24-bit WAV, 11 tracks" },
+      { label: "Storage", value: "microSD up to 2 TB" },
+      { label: "USB", value: "USB-C; 12-in / 2-out audio interface" },
+      { label: "Display", value: "128 × 64 OLED" },
+      { label: "Power", value: "2 AA batteries (about 3.5 h alkaline with dynamic mics*) or USB, 12 W or more" },
+      { label: "Size / weight", value: "125.9 × 120 × 40 mm, 300 g" },
+    ],
+    specsNote: "*Battery life measured by the manufacturer. For long sessions, use USB power.",
+    faqs: [
+      {
+        q: "Will it work with a Shure SM7B?",
+        a: "Yes. With up to 70 dB of gain on every input, the P4next drives low-output dynamic mics like the SM7B without a booster.",
+      },
+      {
+        q: "Can I stream or record straight to my computer?",
+        a: "Yes. It works as a USB-C audio interface, so you can record into your editing software or go live from OBS, Zoom or similar apps.",
+      },
+      {
+        q: "How do remote guests join?",
+        a: "Connect a phone with a TRRS cable, a computer over USB, or a phone over Bluetooth with the BTA-2 adapter (sold separately). Mix-minus keeps them from hearing an echo of themselves.",
+      },
+      {
+        q: "Are mics and headphones included?",
+        a: "No, the P4next is the recorder only. Ask us on WhatsApp and we'll put together a bundle with mics, headphones and cables.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "PodTrak P4next",
+        price: 290_000,
+        includes: ["Zoom PodTrak P4next recorder"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-livetrak-l6",
+    brand: "Zoom",
+    name: "Zoom LiveTrak L6",
+    category: "Audio",
+    tagline: "Mix it. Record it. No gain to set.",
+    headline:
+      "10-channel mixer that records every track in 32-bit float, so nothing clips. Works as a USB interface, a DAW controller and a podcast mixer, on AA batteries.",
+    summary:
+      "The LiveTrak L6 is a compact mixer and multitrack recorder for bands, podcasters and live streamers. It records 12 tracks in 32-bit float, which means you never have to set input gain and loud moments won't distort. Each channel has a 3-band EQ, there are five built-in effects and four sound pads, and it runs on four AA batteries when there's no power nearby.",
+    image: "/products/zoom-livetrak-l6/main.jpg",
+    hero: "/products/zoom-livetrak-l6/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-livetrak-l6/main.jpg", alt: "Zoom LiveTrak L6 mixer and recorder" },
+      { src: "/products/zoom-livetrak-l6/g1.jpg", alt: "LiveTrak L6 controls from above" },
+      { src: "/products/zoom-livetrak-l6/g2.jpg", alt: "LiveTrak L6 inputs and outputs" },
+      { src: "/products/zoom-livetrak-l6/g3.jpg", alt: "LiveTrak L6 in use" },
+    ],
+    stats: [
+      { value: "32-bit", label: "Float recording" },
+      { value: "10", label: "Channels" },
+      { value: "12", label: "Tracks recorded" },
+      { value: "526 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "No gain knobs to worry about",
+        body: "Every input is recorded in 32-bit float, so there's no gain to set and nothing can clip. A shout, a drum hit or a sudden cheer comes out clean, and you adjust levels after the take.",
+        image: "/products/zoom-livetrak-l6/h1.jpg",
+      },
+      {
+        title: "Ten channels in a small box",
+        body: "Two XLR/TRS combo inputs for mics and instruments, plus four stereo ¼-inch inputs that also work as mono for keyboards, drum machines and players. Each channel has a 3-band EQ with a sweepable mid.",
+        image: "/products/zoom-livetrak-l6/h2.jpg",
+      },
+      {
+        title: "Effects, pads and scenes",
+        body: "Five send effects (three reverbs, delay and echo), four sound pads, three scenes to save your setups, two aux sends and a compressor on the main output. Everything you need for a live show or a podcast.",
+        image: "/products/zoom-livetrak-l6/h3.jpg",
+      },
+      {
+        title: "Records, streams and controls your DAW",
+        body: "Record 12 tracks to microSD up to 2 TB at 48 kHz, or plug in over USB as a 12-in, 4-out interface. It also works as a DAW control surface and has 3.5 mm MIDI in and out.",
+        image: "/products/zoom-livetrak-l6/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Bands and rehearsals", body: "Multitrack the whole band without setting a single gain." },
+      { title: "Live streams", body: "Mix mics, music and effects and send it all over USB." },
+      { title: "Electronic musicians", body: "Stereo line inputs and MIDI for synths and drum machines." },
+      { title: "Podcasts", body: "Two mic inputs, sound pads and saved scenes." },
+    ],
+    notFor:
+      "The L6 has two mic inputs. If you need four or more mics with phantom power, the LiveTrak L8 or a RodeCaster is the better pick.",
+    specs: [
+      { label: "Channels", value: "10: 2 XLR/TRS combo + 4 stereo ¼-inch (mono capable)" },
+      { label: "Recording", value: "32-bit float, 48 kHz, 12 tracks" },
+      { label: "Storage", value: "microSD up to 2 TB" },
+      { label: "USB", value: "USB-C; 12-in / 4-out audio interface and DAW control surface" },
+      { label: "MIDI", value: "3.5 mm in / out" },
+      { label: "EQ", value: "3-band with sweepable mid, per channel" },
+      { label: "Effects", value: "5 send effects (3 reverbs, delay, echo); main output compressor" },
+      { label: "Sound pads / scenes", value: "4 pads, 3 scenes" },
+      { label: "Aux sends", value: "2" },
+      { label: "Power", value: "4 AA batteries (about 3 h*) or AD-17 adapter" },
+      { label: "Size / weight", value: "223 × 114 × 46.5 mm, 526 g" },
+    ],
+    specsNote: "*Battery life measured by the manufacturer. Use the AD-17 adapter for long sessions. Eurorack mounting needs the optional ERL-6.",
+    faqs: [
+      {
+        q: "What does 32-bit float mean for me?",
+        a: "You don't need to set input gain before recording. Quiet and loud sounds are both captured cleanly, and you set the final levels later without distortion.",
+      },
+      {
+        q: "Can I use it with my computer?",
+        a: "Yes. Over USB-C it's a 12-in, 4-out audio interface, and it can also control your DAW's faders and transport.",
+      },
+      {
+        q: "Does it run on batteries?",
+        a: "Yes, four AA batteries give about 3 hours. The AD-17 power adapter is in the box for longer sessions.",
+      },
+      {
+        q: "How many mics can I plug in?",
+        a: "Two, using the XLR/TRS combo inputs. The other four inputs are stereo line inputs for instruments and players.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "LiveTrak L6",
+        price: 480_000,
+        includes: ["Zoom LiveTrak L6 mixer/recorder", "AD-17 AC adapter", "USB-C cable"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-livetrak-l8",
+    brand: "Zoom",
+    name: "Zoom LiveTrak L-8",
+    category: "Audio",
+    tagline: "A podcast studio with faders.",
+    headline:
+      "8-channel mixer and 12-track recorder with six mic preamps, a phone input, sound pads and four headphone outputs. Records to SD and works as a USB interface.",
+    summary:
+      "The LiveTrak L-8 is a mixer, recorder and USB interface in one, made for podcasts and small live shows. Six combo inputs with phantom power take your mics, a TRRS input brings in a caller with mix-minus, and six sound pads fire off music and jingles. Four headphone outputs give three hosts their own mix, and it records every channel to an SD card for editing later.",
+    image: "/products/zoom-livetrak-l8/main.jpg",
+    hero: "/products/zoom-livetrak-l8/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-livetrak-l8/main.jpg", alt: "Zoom LiveTrak L-8 mixer and recorder" },
+      { src: "/products/zoom-livetrak-l8/g1.jpg", alt: "LiveTrak L-8 faders and controls" },
+      { src: "/products/zoom-livetrak-l8/g2.jpg", alt: "LiveTrak L-8 inputs" },
+      { src: "/products/zoom-livetrak-l8/g3.jpg", alt: "LiveTrak L-8 in a podcast setup" },
+    ],
+    stats: [
+      { value: "6", label: "Mic preamps" },
+      { value: "12", label: "Tracks recorded" },
+      { value: "96 kHz", label: "24-bit recording" },
+      { value: "4", label: "Headphone outputs" },
+    ],
+    highlights: [
+      {
+        title: "Six mics, real faders",
+        body: "Six combo inputs with 48 V phantom power, up to 54 dB of gain and −121 dBu EIN, plus two more TS inputs. Hi-Z on two channels takes guitar and bass. Every channel gets a fader, a 3-band EQ and a low cut.",
+        image: "/products/zoom-livetrak-l8/h1.jpg",
+      },
+      {
+        title: "Built for podcasts",
+        body: "Plug a phone into the TRRS input to bring in a caller with mix-minus, so they don't hear themselves back. Six sound pads with 13 presets play intros, stingers and music beds at the touch of a button.",
+        image: "/products/zoom-livetrak-l8/h2.jpg",
+      },
+      {
+        title: "A mix for every host",
+        body: "Four headphone outputs: three carry custom monitor mixes and one carries the main mix. Save up to seven scenes so your show is set up the same way every week.",
+        image: "/products/zoom-livetrak-l8/h3.jpg",
+      },
+      {
+        title: "Record every channel",
+        body: "Record 12 tracks to SD at up to 24-bit / 96 kHz on SDXC cards up to 1 TB, then play 10 back. Over USB it's a 12-in, 4-out interface, class compliant for iPad and iPhone. It also runs on four AA batteries.",
+        image: "/products/zoom-livetrak-l8/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Studio podcasts", body: "Up to six mics with faders, pads and caller input." },
+      { title: "Small live shows", body: "Mix a band or a panel and record every channel." },
+      { title: "Churches and events", body: "Simple mixing with multitrack recording built in." },
+      { title: "Streamers", body: "A USB interface with hands-on faders and effects." },
+    ],
+    notFor:
+      "If you only need two to four mics and want something smaller, the PodTrak P4next does the job for much less. For a touchscreen, wireless mic receivers and voice processing, look at the RodeCaster Pro II.",
+    specs: [
+      { label: "Channels", value: "8: 6 XLR/TRS combo + 2 TS; Hi-Z on 2 channels" },
+      { label: "Preamps", value: "48 V phantom, up to +54 dB gain, −121 dBu EIN" },
+      { label: "Phone input", value: "TRRS with mix-minus" },
+      { label: "Recording", value: "12 tracks (10-track playback), up to 24-bit / 96 kHz" },
+      { label: "Storage", value: "SD/SDHC/SDXC up to 1 TB" },
+      { label: "USB", value: "12-in / 4-out audio interface, class compliant for iOS" },
+      { label: "EQ / effects", value: "3-band EQ and low cut per channel; 8 send effects" },
+      { label: "Sound pads", value: "6, with 13 presets" },
+      { label: "Headphones", value: "4 outputs: 3 custom monitor mixes + main mix" },
+      { label: "Scenes", value: "7" },
+      { label: "Main output", value: "XLR" },
+      { label: "Power", value: "4 AA batteries (about 1.5 h*), USB or AD-17 adapter" },
+      { label: "Size / weight", value: "268 × 282 × 74 mm, 1.56 kg" },
+    ],
+    specsNote: "*Battery life measured by the manufacturer. Use the AD-17 adapter or USB power for full sessions.",
+    faqs: [
+      {
+        q: "How many people can I podcast with?",
+        a: "Up to six mics in the room, plus a caller on the phone input. Four headphone outputs let up to four people listen, three with their own monitor mix.",
+      },
+      {
+        q: "Can I record each mic separately?",
+        a: "Yes. It records every channel as its own track to the SD card, plus the stereo mix, so you can edit and balance voices later.",
+      },
+      {
+        q: "Does it work with an iPad?",
+        a: "Yes. The L-8 is class compliant, so it works as a USB audio interface with iPad and iPhone (you may need a Lightning or USB-C adapter).",
+      },
+      {
+        q: "L-8 or PodTrak P4next?",
+        a: "The P4next is smaller and cheaper, with four mic inputs and AI noise reduction. The L-8 adds faders, six mic preamps, more pads and scenes, and 96 kHz recording.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "LiveTrak L-8",
+        price: 680_000,
+        includes: ["Zoom LiveTrak L-8 mixer/recorder", "AD-17 AC adapter", "USB cable", "TRRS cable", "Quick guide"],
+      },
+    ],
+  },
+  {
+    slug: "rode-rodecaster-duo",
+    brand: "Rode",
+    name: "Rode RØDECaster Duo",
+    category: "Audio",
+    tagline: "A whole broadcast studio, desk-sized.",
+    headline:
+      "Compact podcast and streaming console with two Revolution preamps, a built-in wireless mic receiver, APHEX processing and a 5.5-inch touchscreen.",
+    summary:
+      "The RØDECaster Duo packs RØDE's podcast studio into a console small enough for any desk. Two Neutrik combo inputs with ultra-quiet Revolution preamps take any mic or instrument, and a built-in receiver pairs up to two RØDE wireless mics. Studio-grade APHEX processing, six SMART pads and dual USB-C make it just as good for streaming as for podcasting.",
+    image: "/products/rode-rodecaster-duo/main.jpg",
+    hero: "/products/rode-rodecaster-duo/hero.jpg",
+    gallery: [
+      { src: "/products/rode-rodecaster-duo/main.jpg", alt: "Rode RØDECaster Duo from above" },
+      { src: "/products/rode-rodecaster-duo/g1.jpg", alt: "RØDECaster Duo touchscreen and faders" },
+      { src: "/products/rode-rodecaster-duo/g2.jpg", alt: "RØDECaster Duo inputs and outputs" },
+      { src: "/products/rode-rodecaster-duo/g3.jpg", alt: "RØDECaster Duo in a podcast setup" },
+    ],
+    stats: [
+      { value: "76 dB", label: "Preamp gain" },
+      { value: "7", label: "Assignable channels" },
+      { value: "6", label: "SMART pads" },
+      { value: "5.5\"", label: "HD touchscreen" },
+    ],
+    highlights: [
+      {
+        title: "Preamps that need no booster",
+        body: "Revolution preamps give 76 dB of gain with −131.5 dBV EIN, so even quiet dynamic mics sound clean and loud without a lifter. Two Neutrik combo inputs take mics, instruments and line-level gear.",
+        image: "/products/rode-rodecaster-duo/h1.jpg",
+      },
+      {
+        title: "Wireless mics, built in",
+        body: "Pair up to two RØDE Series IV transmitters, like the Wireless PRO, Wireless GO II or Wireless ME, straight to the console. There's also a 3.5 mm TRRS headset input and support for RØDE USB mics.",
+        image: "/products/rode-rodecaster-duo/h2.jpg",
+      },
+      {
+        title: "Sound polished, live",
+        body: "APHEX Aural Exciter, Big Bottom and Compellor run on every voice, plus a compressor, noise gate, high-pass filter, de-esser and 3-band EQ per channel. VoxLab presets dial in your sound in a few taps.",
+        image: "/products/rode-rodecaster-duo/h3.jpg",
+      },
+      {
+        title: "Pads, Bluetooth and two computers",
+        body: "Six SMART pads fire sounds, voice effects, MIDI or mixer actions. Bluetooth brings in phone calls, and dual USB-C connects two computers or phones at once. Record multitrack to microSD, a USB drive or your computer.",
+        image: "/products/rode-rodecaster-duo/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Solo and two-person podcasts", body: "Two great mic inputs plus two wireless mics." },
+      { title: "Streamers", body: "Dual USB for a gaming PC and a streaming PC." },
+      { title: "Small desks", body: "Full RODECaster features in a compact console." },
+      { title: "Remote interviews", body: "Bluetooth calls and RØDE CallMe over Wi-Fi or Ethernet." },
+    ],
+    notFor:
+      "If you need four wired mics with four headphone outputs, the RØDECaster Pro II is built for that. If you only need two simple inputs without processing, the PodTrak P4next costs far less.",
+    specs: [
+      { label: "Mic inputs", value: "2 Neutrik XLR/¼-inch combo" },
+      { label: "Preamps", value: "Revolution Preamps, 76 dB gain, −131.5 dBV EIN" },
+      { label: "Wireless", value: "Built-in receiver for up to 2 RØDE Series IV transmitters" },
+      { label: "Other inputs", value: "3.5 mm TRRS headset, RØDE USB mics, Bluetooth" },
+      { label: "Channels", value: "7 assignable: 4 physical faders + 3 virtual" },
+      { label: "Processing", value: "APHEX Aural Exciter, Big Bottom, Compellor; compressor, gate, HPF, de-esser, 3-band EQ" },
+      { label: "SMART pads", value: "6, with bank switching" },
+      { label: "USB", value: "Dual USB-C interfaces; MFi certified" },
+      { label: "Recording", value: "Multitrack or stereo to microSD, USB drive or computer" },
+      { label: "Outputs", value: "2 high-power headphone outputs; balanced ¼-inch line outputs" },
+      { label: "Display", value: "5.5-inch HD touchscreen with haptic feedback and rotary encoder" },
+    ],
+    faqs: [
+      {
+        q: "How many people can I podcast with?",
+        a: "Two wired mics plus up to two RØDE wireless mics, and a headset on the TRRS input. There are two headphone outputs, so for more listeners you'd need a headphone amp. For four wired hosts, the Pro II is the better fit.",
+      },
+      {
+        q: "Does it work with my RØDE Wireless GO II or Wireless PRO?",
+        a: "Yes. Up to two Series IV transmitters, including the Wireless PRO, Wireless GO II and Wireless ME, pair straight to the Duo with no receiver needed.",
+      },
+      {
+        q: "Can I use it for streaming?",
+        a: "Yes. Dual USB-C lets you connect two computers, for example a gaming PC and a streaming PC, and the SMART pads trigger sounds and effects live.",
+      },
+      {
+        q: "Are mics and headphones included?",
+        a: "No. Ask us on WhatsApp for a bundle with RØDE PodMics, NTH-100 headphones and mic arms.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "RØDECaster Duo",
+        price: 980_000,
+        includes: ["RØDECaster Duo console", "Power supply", "USB-C cable"],
+      },
+    ],
+  },
+  {
+    slug: "rode-rodecaster-pro-ii",
+    brand: "Rode",
+    name: "Rode RØDECaster Pro II",
+    category: "Audio",
+    tagline: "The flagship podcast and streaming studio.",
+    headline:
+      "Four Revolution preamps, six faders, a built-in wireless receiver, APHEX processing and four headphone outputs. Everything a four-person show or a music session needs.",
+    summary:
+      "The RØDECaster Pro II is RØDE's full audio production studio for podcasters, streamers and musicians. Four Neutrik combo inputs with ultra-quiet Revolution preamps take mics, guitars and keyboards, and up to two RØDE wireless mics connect with no receiver. Nine assignable channels, eight SMART pads and four headphone outputs make it the centre of a serious studio.",
+    image: "/products/rode-rodecaster-pro-ii/main.jpg",
+    hero: "/products/rode-rodecaster-pro-ii/hero.jpg",
+    gallery: [
+      { src: "/products/rode-rodecaster-pro-ii/main.jpg", alt: "Rode RØDECaster Pro II console" },
+      { src: "/products/rode-rodecaster-pro-ii/g1.jpg", alt: "RØDECaster Pro II faders and touchscreen" },
+      { src: "/products/rode-rodecaster-pro-ii/g2.jpg", alt: "RØDECaster Pro II from above" },
+      { src: "/products/rode-rodecaster-pro-ii/g3.jpg", alt: "RØDECaster Pro II rear inputs" },
+    ],
+    stats: [
+      { value: "4", label: "Revolution preamps" },
+      { value: "9", label: "Assignable channels" },
+      { value: "8", label: "SMART pads" },
+      { value: "4", label: "Headphone outputs" },
+    ],
+    highlights: [
+      {
+        title: "Four world-class inputs",
+        body: "Four Neutrik combo jacks with Revolution Preamps give 76 dB of gain and −131.5 dBV EIN. Plug in mics, guitars, basses or keyboards, and get clean, loud audio without boosters or outboard gear.",
+        image: "/products/rode-rodecaster-pro-ii/h1.jpg",
+      },
+      {
+        title: "APHEX processing on every channel",
+        body: "Authentic APHEX Aural Exciter, Big Bottom and Compellor, plus a compressor, noise gate, high-pass filter, de-esser and 3-band EQ per channel. VoxLab presets get you broadcast sound in seconds.",
+        image: "/products/rode-rodecaster-pro-ii/h2.jpg",
+      },
+      {
+        title: "Eight SMART pads, 64 actions",
+        body: "Trigger sound effects, music beds and jingles, apply voice effects like reverb, echo and robot, send MIDI or run fade-ins and fade-outs. Eight banks of eight give you 64 actions, with RGB lighting you can customise.",
+        image: "/products/rode-rodecaster-pro-ii/h3.jpg",
+      },
+      {
+        title: "Every device, connected",
+        body: "Six physical faders and three virtual ones, four high-power headphone outputs, balanced line outputs, Bluetooth for calls and dual USB-C for two computers. Record multitrack to microSD, a USB drive or straight to your computer.",
+        image: "/products/rode-rodecaster-pro-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Four-person podcasts", body: "Four mic inputs and four headphone outputs, one each." },
+      { title: "Pro streamers", body: "Dual USB, SMART pads and full voice processing." },
+      { title: "Musicians", body: "Multitrack guitars, keys and vocals with studio preamps." },
+      { title: "Radio and broadcast", body: "Bluetooth calls, RØDE CallMe and saved setups." },
+    ],
+    notFor:
+      "If you only ever record one or two people, the RØDECaster Duo has the same preamps and processing in a smaller, cheaper console.",
+    specs: [
+      { label: "Mic inputs", value: "4 Neutrik XLR/¼-inch combo" },
+      { label: "Preamps", value: "Revolution Preamps, 76 dB gain, −131.5 dBV EIN" },
+      { label: "Wireless", value: "Built-in receiver for up to 2 RØDE Series IV transmitters" },
+      { label: "Other inputs", value: "RØDE USB mics, Bluetooth" },
+      { label: "Channels", value: "9 assignable: 6 physical faders + 3 virtual" },
+      { label: "Processing", value: "APHEX Aural Exciter, Big Bottom, Compellor; compressor, gate, HPF, de-esser, 3-band EQ" },
+      { label: "SMART pads", value: "8, with 8 banks (64 actions)" },
+      { label: "USB", value: "Dual USB-C interfaces" },
+      { label: "Recording", value: "Multitrack or stereo to microSD, USB drive or computer" },
+      { label: "Outputs", value: "4 high-power headphone outputs; balanced ¼-inch line outputs" },
+      { label: "Display", value: "5.5-inch HD touchscreen with haptic feedback and rotary encoder" },
+    ],
+    faqs: [
+      {
+        q: "Pro II or Duo?",
+        a: "Both have the same preamps, processing and touchscreen. The Pro II adds two more mic inputs, two more headphone outputs, two more physical faders and two more SMART pads, so pick it for three or four hosts or for music recording.",
+      },
+      {
+        q: "Will it work with an SM7B or other dynamic mics?",
+        a: "Yes. 76 dB of clean gain is more than enough for low-output dynamic mics, with no inline booster needed.",
+      },
+      {
+        q: "Can remote guests join?",
+        a: "Yes. Connect calls over Bluetooth or USB, or use RØDE CallMe over Wi-Fi or Ethernet with the latest firmware.",
+      },
+      {
+        q: "Are mics and headphones included?",
+        a: "No. Ask us on WhatsApp for a bundle with four PodMics, NTH-100 headphones and PSA1+ arms.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "RØDECaster Pro II",
+        price: 1_200_000,
+        includes: ["RØDECaster Pro II console", "Power supply", "USB-C cable"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-h5",
+    brand: "Zoom",
+    name: "Zoom H5",
+    category: "Audio",
+    tagline: "Four tracks, swappable mics",
+    headline: "A handheld recorder with two XLR inputs and interchangeable mic capsules.",
+    summary:
+      "The H5 records up to four tracks at once: its X/Y stereo capsule plus two XLR/TRS combo inputs, each with its own gain knob. Swap the capsule for a shotgun or mid-side mic as your work changes.",
+    image: "/products/zoom-h5/main.jpg",
+    hero: "/products/zoom-h5/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-h5/main.jpg", alt: "Zoom H5 handheld recorder with the XYH-5 X/Y capsule" },
+      { src: "/products/zoom-h5/g1.jpg", alt: "Zoom H5 mounted on a camera during a shoot" },
+      { src: "/products/zoom-h5/g2.jpg", alt: "Zoom H5 with headphones, a camera cable and a remote" },
+    ],
+    stats: [
+      { value: "4", label: "Tracks at once" },
+      { value: "2", label: "XLR/TRS combo inputs" },
+      { value: "24-bit/96k", label: "WAV recording" },
+      { value: "~10 h", label: "On 2 AA batteries" },
+    ],
+    highlights: [
+      {
+        title: "Built for camera work",
+        body: "A line out with its own volume sends clean audio straight to your camera, while the headphone out lets you monitor at the same time. Pre-record keeps the two seconds before you hit record.",
+        image: "/products/zoom-h5/h1.jpg",
+      },
+      {
+        title: "Loud sources, clean takes",
+        body: "The XYH-5 capsule handles up to 140 dB SPL, and Backup-Record saves a second copy 12 dB quieter in case a sudden peak clips your main take.",
+        image: "/products/zoom-h5/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Videographers", body: "Mount it on your camera and feed a lav or shotgun into the XLR inputs." },
+      { title: "Interviews", body: "Two mics on the XLRs plus room sound on the X/Y capsule." },
+      { title: "Musicians", body: "Record rehearsals and gigs in stereo without clipping." },
+      { title: "Podcasters on the go", body: "Doubles as a USB audio interface for your computer." },
+    ],
+    notFor:
+      "Need 32-bit float so you never set gain, or a colour screen? Look at the Zoom H5 Studio.",
+    specs: [
+      { label: "Tracks", value: "Up to 4 at once (X/Y capsule + 2 XLR/TRS inputs)" },
+      { label: "Recording", value: "WAV up to 24-bit/96 kHz, or MP3" },
+      { label: "Max SPL", value: "140 dB (XYH-5 capsule)" },
+      { label: "Outputs", value: "Line out and headphone out, each with volume control" },
+      { label: "Storage", value: "SD/SDHC card up to 32 GB" },
+      { label: "USB", value: "Audio interface for PC, Mac and iPad" },
+      { label: "Power", value: "2 AA batteries (about 10 hours), USB bus power or AD-17 adapter" },
+    ],
+    faqs: [
+      {
+        q: "Can I use other mic capsules?",
+        a: "Yes. The H5 works with Zoom's H6 capsules, including the SGH-6 shotgun, MSH-6 mid-side and EXH-6 dual XLR capsules, sold separately.",
+      },
+      {
+        q: "H5 or H5 Studio?",
+        a: "The H5 Studio adds 32-bit float recording and a colour screen. The classic H5 costs less and suits you if you're happy setting gain yourself.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 350_000,
+        includes: ["Zoom H5 recorder", "XYH-5 X/Y mic capsule", "USB cable", "Foam windscreen", "Case"],
+      },
+    ],
+  },
+  {
+    slug: "shure-sm7db",
+    brand: "Shure",
+    name: "Shure SM7dB",
+    category: "Audio",
+    tagline: "The SM7B, with its own preamp",
+    headline: "The classic broadcast mic with up to +28 dB of built-in, low-noise gain.",
+    summary:
+      "The SM7dB keeps the SM7B's sound and adds a Shure preamp inside, so it works with almost any interface without a separate booster. Switch the preamp off and it behaves exactly like an SM7B.",
+    image: "/products/shure-sm7db/main.jpg",
+    hero: "/products/shure-sm7db/hero.jpg",
+    gallery: [
+      { src: "/products/shure-sm7db/main.jpg", alt: "Shure SM7dB dynamic vocal microphone on its yoke mount" },
+      { src: "/products/shure-sm7db/g1.jpg", alt: "Streamer speaking into a Shure SM7dB on a boom arm" },
+      { src: "/products/shure-sm7db/g2.jpg", alt: "Creator in a home studio with a Shure SM7dB" },
+    ],
+    stats: [
+      { value: "+28 dB", label: "Built-in preamp gain" },
+      { value: "+18/+28", label: "Selectable boost" },
+      { value: "50 Hz–20 kHz", label: "Frequency response" },
+      { value: "Cardioid", label: "Polar pattern" },
+    ],
+    highlights: [
+      {
+        title: "No booster needed",
+        body: "The built-in preamp adds +18 dB or +28 dB of clean gain, powered by your interface's 48V phantom power. That's the gain an SM7B usually needs an extra inline booster for.",
+        image: "/products/shure-sm7db/h1.jpg",
+      },
+      {
+        title: "The sound you already know",
+        body: "Flip the bypass switch and you get original SM7B performance. Bass roll-off and presence boost switches on the back let you shape your voice.",
+        image: "/products/shure-sm7db/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Podcasters", body: "Broadcast voice sound straight into a basic interface." },
+      { title: "Streamers", body: "Rejects keyboard and room noise behind the mic." },
+      { title: "Vocalists", body: "Smooth, natural vocals for home recording." },
+      { title: "Radio and voiceover", body: "The broadcast standard, now easier to drive." },
+    ],
+    notFor:
+      "Your interface must supply 48V phantom power to use the preamp. Want USB too? Look at the Shure MV7.",
+    specs: [
+      { label: "Type", value: "Dynamic, with built-in preamp" },
+      { label: "Polar pattern", value: "Cardioid" },
+      { label: "Frequency response", value: "50 Hz to 20 kHz" },
+      { label: "Preamp gain", value: "+18 dB or +28 dB, or bypass" },
+      { label: "Preamp power", value: "48V phantom power" },
+      { label: "Tone switches", value: "Bass roll-off and presence boost" },
+      { label: "Output", value: "XLR" },
+    ],
+    faqs: [
+      {
+        q: "SM7dB or SM7B?",
+        a: "Same sound. The SM7dB adds a built-in preamp, so you don't need a separate inline booster with a basic interface. If you already own a high-gain preamp, the SM7B does the same job.",
+      },
+      {
+        q: "Does it work without phantom power?",
+        a: "Yes, with the preamp switched to bypass. It then works like a normal dynamic mic and needs more gain from your interface.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 300_000,
+        includes: ["Shure SM7dB microphone", "Close-talk windscreen", "3/8-inch thread adapter"],
+      },
+    ],
+  },
+  {
+    slug: "shure-sm7b",
+    brand: "Shure",
+    name: "Shure SM7B",
+    category: "Audio",
+    tagline: "The broadcast standard",
+    headline: "The dynamic vocal mic behind countless podcasts, radio shows and records.",
+    summary:
+      "The SM7B gives a smooth, warm voice sound and rejects the room around you. Its cardioid pattern and internal shock isolation keep keyboard clicks, hum and handling noise out of the mix.",
+    image: "/products/shure-sm7b/main.jpg",
+    hero: "/products/shure-sm7b/hero.jpg",
+    gallery: [
+      { src: "/products/shure-sm7b/main.jpg", alt: "Shure SM7B dynamic vocal microphone on its yoke mount" },
+      { src: "/products/shure-sm7b/g1.jpg", alt: "Streamer laughing into a Shure SM7B on a boom arm" },
+      { src: "/products/shure-sm7b/g2.jpg", alt: "Podcaster recording with a Shure SM7B" },
+    ],
+    stats: [
+      { value: "Dynamic", label: "Cartridge" },
+      { value: "Cardioid", label: "Polar pattern" },
+      { value: "50 Hz–20 kHz", label: "Frequency response" },
+      { value: "2", label: "Windscreens included" },
+    ],
+    highlights: [
+      {
+        title: "Words in, noise out",
+        body: "The cardioid pattern rejects sound from the sides and back, and air suspension shock isolation cuts mechanical noise. Your voice stays front and centre.",
+        image: "/products/shure-sm7b/h1.jpg",
+      },
+      {
+        title: "Shape your sound",
+        body: "Bass roll-off and presence boost switches on the back tune the mic to your voice. Electromagnetic shielding guards against hum from monitors and computers.",
+        image: "/products/shure-sm7b/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Podcasters", body: "The classic podcast sound, warm and close." },
+      { title: "Streamers", body: "Keeps game audio and keyboard noise out." },
+      { title: "Vocal recording", body: "Smooth vocals at home or in the studio." },
+      { title: "Radio", body: "The mic broadcasters have trusted for decades." },
+    ],
+    notFor:
+      "The SM7B needs a lot of gain. With a basic interface, add an inline booster or pick the SM7dB, which has one built in.",
+    specs: [
+      { label: "Type", value: "Dynamic" },
+      { label: "Polar pattern", value: "Cardioid" },
+      { label: "Frequency response", value: "50 Hz to 20 kHz" },
+      { label: "Tone switches", value: "Bass roll-off and presence boost" },
+      { label: "Output", value: "XLR" },
+      { label: "Windscreens", value: "Standard and A7WS close-talk" },
+    ],
+    faqs: [
+      {
+        q: "Do I need a preamp or booster?",
+        a: "Usually, yes. The SM7B is a low-output mic, so basic interfaces often need an inline booster for loud enough levels. The SM7dB has that boost built in.",
+      },
+      {
+        q: "Does it need phantom power?",
+        a: "No. It's a dynamic mic, so phantom power isn't needed and won't harm it.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 300_000,
+        includes: ["Shure SM7B microphone", "Standard windscreen", "A7WS close-talk windscreen"],
+      },
+    ],
+  },
+  {
+    slug: "shure-mv7x",
+    brand: "Shure",
+    name: "Shure MV7X",
+    category: "Audio",
+    tagline: "Shure podcast sound on a budget",
+    headline: "An XLR podcast mic tuned for the spoken word, from the SM7B family.",
+    summary:
+      "The MV7X takes the MV7's design and drops the USB for a simple XLR connection. It works with almost any interface or mixer and focuses on your voice, not the room.",
+    image: "/products/shure-mv7x/main.jpg",
+    hero: "/products/shure-mv7x/hero.jpg",
+    gallery: [
+      { src: "/products/shure-mv7x/main.jpg", alt: "Shure MV7X XLR podcast microphone" },
+      { src: "/products/shure-mv7x/g1.jpg", alt: "Podcaster recording at a desk with a Shure MV7X" },
+      { src: "/products/shure-mv7x/g2.jpg", alt: "Shure MV7X on a boom arm" },
+    ],
+    stats: [
+      { value: "XLR", label: "Connection" },
+      { value: "Dynamic", label: "Cartridge" },
+      { value: "Cardioid", label: "Polar pattern" },
+      { value: "Voice", label: "Tuned for speech" },
+    ],
+    highlights: [
+      {
+        title: "Made for talking",
+        body: "The MV7X is tuned for spoken word, and its dynamic cartridge and cardioid pattern keep background noise out of your recordings.",
+        image: "/products/shure-mv7x/h1.jpg",
+      },
+      {
+        title: "Plugs into almost anything",
+        body: "A standard XLR output works with nearly any interface, mixer or podcast recorder, like the RØDECaster or Zoom PodTrak.",
+        image: "/products/shure-mv7x/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "New podcasters", body: "Shure sound at a starter price." },
+      { title: "Podcast setups", body: "Pairs well with a PodTrak or RØDECaster." },
+      { title: "Streamers", body: "Clean voice without a treated room." },
+      { title: "Multi-host shows", body: "Affordable enough to buy one per host." },
+    ],
+    notFor:
+      "No USB on this one. Want to plug straight into a computer? Look at the Shure MV7.",
+    specs: [
+      { label: "Type", value: "Dynamic" },
+      { label: "Polar pattern", value: "Cardioid" },
+      { label: "Output", value: "XLR only" },
+      { label: "Best for", value: "Spoken word, podcasting and streaming" },
+    ],
+    faqs: [
+      {
+        q: "MV7X or MV7?",
+        a: "The MV7 adds USB and app control so it plugs straight into a computer. The MV7X is XLR only, so you need an interface, mixer or recorder, and it costs less.",
+      },
+      {
+        q: "Does it need phantom power?",
+        a: "No. It's a dynamic mic and doesn't need phantom power.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 200_000,
+        includes: ["Shure MV7X microphone", "3/8-inch Euro thread adapter"],
+      },
+    ],
+  },
+  {
+    slug: "pioneer-ddj-flx4",
+    brand: "Pioneer DJ",
+    name: "Pioneer DJ DDJ-FLX4",
+    category: "Audio",
+    tagline: "Learn to DJ the easy way",
+    headline: "A 2-channel DJ controller that works with four free apps and plugs in with one USB-C cable.",
+    summary:
+      "The DDJ-FLX4 is the easy way into DJing. Smart features help you mix smoothly from your first set, and it works with rekordbox, Serato DJ Lite, djay and Traktor Play on a laptop, phone or tablet.",
+    image: "/products/pioneer-ddj-flx4/main.jpg",
+    hero: "/products/pioneer-ddj-flx4/hero.jpg",
+    gallery: [
+      { src: "/products/pioneer-ddj-flx4/main.jpg", alt: "Pioneer DJ DDJ-FLX4 2-channel DJ controller" },
+      { src: "/products/pioneer-ddj-flx4/g1.jpg", alt: "Hands mixing on the Pioneer DJ DDJ-FLX4" },
+      { src: "/products/pioneer-ddj-flx4/g2.jpg", alt: "DJ live streaming a set with the DDJ-FLX4 and a microphone" },
+    ],
+    stats: [
+      { value: "2", label: "Channels" },
+      { value: "8", label: "Performance Pads" },
+      { value: "4", label: "Free DJ apps" },
+      { value: "2.1 kg", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Smart mixing",
+        body: "Smart Fader matches volume, bass and BPM as you move the crossfader, and Smart CFX adds complex effects with one knob. Smooth transitions from your first mix.",
+        image: "/products/pioneer-ddj-flx4/h1.jpg",
+      },
+      {
+        title: "Stream your sets",
+        body: "Plug in a mic and it's mixed into the USB audio output, so you can talk to your audience while you stream. Play tracks from Apple Music, Beatport, SoundCloud, Tidal and Spotify through rekordbox.",
+        image: "/products/pioneer-ddj-flx4/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "New DJs", body: "Smart features make your first mixes sound good." },
+      { title: "Bedroom DJs", body: "One USB-C cable powers it and carries sound." },
+      { title: "Mobile DJs", body: "Works with a phone or tablet, by cable or Bluetooth." },
+      { title: "Streamers", body: "Mic mixed into the stream for live sets." },
+    ],
+    notFor:
+      "Only 2 channels and no standalone mode. It needs a laptop, phone or tablet running DJ software.",
+    specs: [
+      { label: "Channels", value: "2" },
+      { label: "Software", value: "rekordbox, Serato DJ Lite, djay, Traktor Play (free)" },
+      { label: "Computer", value: "PC or Mac over USB-C, which powers it" },
+      { label: "Mobile", value: "iPhone, iPad, Android by USB-C or Bluetooth (needs USB power)" },
+      { label: "Pads", value: "8 back-lit: Hot Cue, Pad FX, Beat Jump, Sampler" },
+      { label: "Outputs", value: "RCA master, headphones, built-in sound card" },
+      { label: "Size", value: "482 × 59.2 × 272.8 mm" },
+      { label: "Weight", value: "2.1 kg" },
+    ],
+    faqs: [
+      {
+        q: "Which DJ software can I use?",
+        a: "rekordbox, Serato DJ Lite, djay and Traktor Play, all free. You can also unlock more features with paid upgrades.",
+      },
+      {
+        q: "Does it work with my phone?",
+        a: "Yes. Connect an iPhone, iPad or Android device by USB-C or Bluetooth. With a phone or tablet it needs power from a USB power adapter or a mobile battery.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 650_000,
+        includes: ["Pioneer DJ DDJ-FLX4 controller", "USB Type-C cable"],
+      },
+    ],
+  },
+  {
     slug: "dji-rs-4-mini",
     brand: "DJI",
     name: "DJI RS 4 Mini",
