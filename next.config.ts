@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Product images are pre-sized in public/products, so serve them as-is
+  // instead of through Vercel's image optimizer (which has a usage quota).
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {
