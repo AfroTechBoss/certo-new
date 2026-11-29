@@ -17,7 +17,22 @@ type Doc = {
   discount: number;
   delivery: number;
   notes: string;
+  paid?: boolean;
+  paidMethod?: string;
+  paidDate?: string;
 };
+
+const paymentMethods = [
+  "Kuda transfer",
+  "Flutterwave payment link",
+  "Crypto",
+  "Cash (in store)",
+  "POS (in store)",
+  "Bank transfer (in store)",
+];
+
+const fmtDate = (iso?: string) =>
+  iso ? new Date(iso + "T00:00:00").toLocaleDateString("en-NG", { day: "numeric", month: "long", year: "numeric" }) : "";
 
 const STORAGE_KEY = "certo-invoice-draft";
 
@@ -91,6 +106,19 @@ export function InvoiceGenerator() {
     setDoc({ ...blankDoc(), number: newNumber(), date: today() });
   };
 
+  const togglePaid = () =>
+    setDoc((d) =>
+      d.paid
+        ? { ...d, paid: false, kind: d.kind === "Receipt" ? "Invoice" : d.kind }
+        : {
+            ...d,
+            paid: true,
+            kind: "Receipt",
+            paidDate: d.paidDate || today(),
+            paidMethod: d.paidMethod || paymentMethods[0],
+          },
+    );
+
   const subtotal = doc.lines.reduce((s, l) => s + l.qty * l.price, 0);
   const total = Math.max(0, subtotal - doc.discount + doc.delivery);
   const prettyDate = doc.date
@@ -109,6 +137,16 @@ export function InvoiceGenerator() {
             </button>
             <button type="button" onClick={startNew} className="rounded-full border border-line px-4 py-2 text-sm hover:border-foreground">
               New invoice
+            </button>
+            <button
+              type="button"
+              onClick={togglePaid}
+              aria-pressed={!!doc.paid}
+              className={`rounded-full border px-4 py-2 text-sm font-medium ${
+                doc.paid ? "border-emerald-500 bg-emerald-500/15 text-emerald-400" : "border-line hover:border-foreground"
+              }`}
+            >
+              {doc.paid ? "✓ Paid" : "Mark as paid"}
             </button>
             <button
               type="button"
@@ -159,7 +197,16 @@ export function InvoiceGenerator() {
       </div>
 
       {/* The sheet */}
-      <div className="inv-sheet rounded-2xl bg-white p-6 text-[13px] text-neutral-900 shadow-xl sm:p-10">
+      <div className="inv-sheet relative overflow-hidden rounded-2xl bg-white p-6 text-[13px] text-neutral-900 shadow-xl sm:p-10">
+        {doc.paid && (
+          <div
+            aria-label="Paid"
+            className="pointer-events-none absolute left-1/2 top-40 -translate-x-1/2 -rotate-12 rounded-xl border-[5px] border-emerald-600 px-8 py-2 text-center text-emerald-600 opacity-80"
+          >
+            <p className="font-display text-6xl font-bold tracking-[0.15em]">PAID</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em]">{fmtDate(doc.paidDate)}</p>
+          </div>
+        )}
         <div className="flex flex-col justify-between gap-6 sm:flex-row">
           <div>
             <p className="font-display text-3xl font-bold tracking-[-0.04em]">{site.name}</p>
@@ -296,10 +343,52 @@ export function InvoiceGenerator() {
             <span>Total</span>
             <span>{formatNaira(total)}</span>
           </div>
+          {doc.paid && (
+            <>
+              <div className="flex justify-between text-emerald-700">
+                <span>Amount paid</span>
+                <span>{formatNaira(total)}</span>
+              </div>
+              <div className="flex justify-between font-semibold">
+                <span>Balance due</span>
+                <span>{formatNaira(0)}</span>
+              </div>
+            </>
+          )}
         </div>
 
+        {doc.paid && (
+          <div className="mt-8 rounded-xl border border-emerald-600/40 bg-emerald-50 p-4">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-700">Payment received in full</p>
+            <div className="mt-2 grid gap-2 sm:grid-cols-2">
+              <label className="flex items-center gap-2">
+                <span className="text-neutral-500">Paid by</span>
+                <select
+                  value={doc.paidMethod}
+                  onChange={(e) => set("paidMethod", e.target.value)}
+                  className="inv-field w-auto appearance-none font-medium"
+                >
+                  {paymentMethods.map((m) => (
+                    <option key={m}>{m}</option>
+                  ))}
+                </select>
+              </label>
+              <label className="flex items-center gap-2">
+                <span className="text-neutral-500">Date paid</span>
+                <input
+                  type="date"
+                  value={doc.paidDate}
+                  onChange={(e) => set("paidDate", e.target.value)}
+                  className="inv-field no-print w-auto font-medium"
+                />
+                <span className="hidden font-medium print:inline">{fmtDate(doc.paidDate)}</span>
+              </label>
+            </div>
+          </div>
+        )}
+
         <div className="mt-8 border-t border-neutral-200 pt-4">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">Payment and notes</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">{doc.paid ? "Notes" : "Payment and notes"}</p>
           <textarea
             value={doc.notes}
             onChange={(e) => set("notes", e.target.value)}

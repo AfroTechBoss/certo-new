@@ -74,7 +74,7 @@ details > summary::-webkit-details-marker {
   @page { size: A4; margin: 12mm; }
   body { background: #fff !important; }
   body > header, body > footer, .no-print { display: none !important; }
-  .inv-sheet { box-shadow: none !important; border: 0 !important; padding: 0 !important; max-width: none !important; }
+  .inv-sheet { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none !important; border: 0 !important; padding: 0 !important; max-width: none !important; }
   .inv-field { border-color: transparent !important; padding: 0; }
   textarea.inv-field { resize: none; }
 }
