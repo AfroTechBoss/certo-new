@@ -64,3 +64,17 @@ details > summary::-webkit-details-marker {
 @media (prefers-reduced-motion: reduce) {
   .marquee { animation: none; }
 }
+
+/* Invoice generator: print only the invoice sheet. */
+.inv-field { background: transparent; border: 1px dashed transparent; border-radius: 4px; padding: 2px 4px; width: 100%; outline: none; }
+.inv-field:hover, .inv-field:focus { border-color: #c4c4c4; }
+.inv-field::-webkit-outer-spin-button, .inv-field::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.inv-field[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body { background: #fff !important; }
+  body > header, body > footer, .no-print { display: none !important; }
+  .inv-sheet { box-shadow: none !important; border: 0 !important; padding: 0 !important; max-width: none !important; }
+  .inv-field { border-color: transparent !important; padding: 0; }
+  textarea.inv-field { resize: none; }
+}
