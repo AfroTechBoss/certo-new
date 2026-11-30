@@ -18398,6 +18398,161 @@ export const products: Product[] = [
     ],
   },
   {
+    slug: "godox-ad100pro",
+    brand: "Godox",
+    name: "Godox AD100Pro",
+    category: "Lighting",
+    tagline: "A 100Ws strobe that fits in your bag",
+    headline: "A pocket flash with 100Ws of power, HSS to 1/8000s and a battery good for 360 full-power shots.",
+    summary:
+      "The AD100Pro is a small, battery-powered 100Ws strobe for shooting on location. It weighs 524 g with the battery, works with the Godox 2.4G wireless system and takes magnetic round-head accessories or Bowens-mount modifiers with a bracket.",
+    image: "/products/godox-ad100pro/main.jpg",
+    hero: "/products/godox-ad100pro/hero.jpg",
+    gallery: [
+      { src: "/products/godox-ad100pro/main.jpg", alt: "Godox AD100Pro pocket flash" },
+      { src: "/products/godox-ad100pro/g1.jpg", alt: "Godox AD100Pro held in one hand" },
+      { src: "/products/godox-ad100pro/g2.jpg", alt: "Godox AD100Pro on a bracket with Bowens-mount modifiers" },
+    ],
+    stats: [
+      { value: "100Ws", label: "Power" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "360", label: "Full-power flashes" },
+      { value: "524 g", label: "With battery" },
+    ],
+    highlights: [
+      {
+        title: "Small enough to carry anywhere",
+        body: "At 120 × 76 × 76 mm and 524 g with the battery, it fits in a pocket or bag, so off-camera light comes with you on every job.",
+        image: "/products/godox-ad100pro/h1.jpg",
+      },
+      {
+        title: "Works with your modifiers",
+        body: "Snap on the magnetic AK-R1 round-head accessories, or mount it on a Godox S-type bracket (sold separately) to use Bowens-mount softboxes, beauty dishes and umbrellas.",
+        image: "/products/godox-ad100pro/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portrait shooters", body: "Off-camera light without a wall socket." },
+      { title: "Wedding photographers", body: "Fast recycling and HSS for bright outdoor scenes." },
+      { title: "Travel shoots", body: "Light enough to pack beside your camera." },
+      { title: "Godox users", body: "Fits straight into an existing X-system setup." },
+    ],
+    notFor:
+      "Large sets or big modifiers that need more than 100Ws. Look at the AD200 or AD300 class for that.",
+    specs: [
+      { label: "Power", value: "100Ws, 9 steps (1/256 to 1/1)" },
+      { label: "High-speed sync", value: "Up to 1/8000s, first and second curtain" },
+      { label: "Wireless", value: "Godox 2.4G X system, 32 channels, 5 groups, 100 m range" },
+      { label: "Camera support", value: "TTL with Canon, Nikon, Sony, Fujifilm, Olympus, Panasonic, Pentax (via X trigger)" },
+      { label: "Battery", value: "7.2V 2600mAh Li-ion, about 360 full-power flashes" },
+      { label: "Recycle time", value: "0.01 to 1.5 s" },
+      { label: "Modelling lamp", value: "1.8 W LED, 10 levels" },
+      { label: "Colour temperature", value: "5800K ± 200K" },
+      { label: "Size", value: "120 × 76 × 76 mm" },
+      { label: "Weight", value: "524 g with battery" },
+    ],
+    faqs: [
+      {
+        q: "Does it work with my camera?",
+        a: "Yes, through a Godox X trigger (X1, X2 or XPro) for your camera brand. It supports TTL with Canon, Nikon, Sony, Fujifilm, Olympus, Panasonic and Pentax.",
+      },
+      {
+        q: "Does it share a battery with the V1?",
+        a: "Yes. The 7.2V 2600mAh battery is the same one the Godox V1 uses.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 370_000,
+        includes: ["Godox AD100Pro flash", "Li-ion battery", "Charger", "USB cable", "AD-E2 bracket", "Carry bag"],
+      },
+    ],
+  },
+  {
+    slug: "godox-v1",
+    brand: "Godox",
+    name: "Godox V1",
+    category: "Lighting",
+    tagline: "Round-head speedlight with soft, even light",
+    headline: "A 76Ws TTL on-camera flash with a round head, HSS to 1/8000s and 480 full-power shots per charge.",
+    summary:
+      "The V1 puts a round flash head on a speedlight, so light falls off softly from centre to edge. It does TTL and manual, swivels 330° and tilts to 120° for bouncing, and has the Godox 2.4G wireless system built in.",
+    image: "/products/godox-v1/main.jpg",
+    hero: "/products/godox-v1/hero.jpg",
+    gallery: [
+      { src: "/products/godox-v1/main.jpg", alt: "Godox V1 round-head camera flash" },
+      { src: "/products/godox-v1/g1.jpg", alt: "Photo lit with the Godox V1 and X-series triggers" },
+      { src: "/products/godox-v1/g2.jpg", alt: "Magnetic accessories attaching to the Godox V1 head" },
+    ],
+    stats: [
+      { value: "76Ws", label: "Power" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "480", label: "Full-power flashes" },
+      { value: "1.5 s", label: "Recycle time" },
+    ],
+    highlights: [
+      {
+        title: "Built-in wireless",
+        body: "The Godox 2.4G X system is built in. Use the V1 as a master or slave, or fire it from an X1, X2 or XPro trigger up to 100 m away.",
+        image: "/products/godox-v1/h1.jpg",
+      },
+      {
+        title: "Magnetic accessories",
+        body: "The round head takes the AK-R1 kit by magnet: barn doors, a dome diffuser, colour gels and a honeycomb grid, on and off in seconds.",
+        image: "/products/godox-v1/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Event photographers", body: "TTL, fast recycling and 480 shots a charge." },
+      { title: "Wedding photographers", body: "Bounce and swivel for soft, natural light." },
+      { title: "Portraits", body: "Round head gives an even, flattering spread." },
+      { title: "Off-camera setups", body: "Works as a wireless slave or master." },
+    ],
+    notFor:
+      "Studio work that needs a lot of power. At 76Ws it's an on-camera flash, not a studio strobe.",
+    specs: [
+      { label: "Power", value: "76Ws" },
+      { label: "Versions", value: "V1C Canon, V1N Nikon, V1S Sony, V1F Fujifilm, V1O Olympus/Panasonic, V1P Pentax" },
+      { label: "Flash modes", value: "TTL and manual, HSS to 1/8000s, first and second curtain" },
+      { label: "Zoom", value: "28 to 105 mm, auto or manual" },
+      { label: "Head", value: "Swivels 0 to 330°, tilts -7 to 120°" },
+      { label: "Wireless", value: "Godox 2.4G, master or slave, 32 channels, 100 m range" },
+      { label: "Battery", value: "7.2V 2600mAh Li-ion, about 480 full-power flashes" },
+      { label: "Recycle time", value: "About 1.5 s" },
+      { label: "Modelling lamp", value: "2 W LED" },
+      { label: "Size", value: "76 × 93 × 197 mm" },
+      { label: "Weight", value: "530 g with battery" },
+    ],
+    faqs: [
+      {
+        q: "Which version do I need?",
+        a: "The one for your camera brand: V1C for Canon, V1N for Nikon, V1S for Sony, V1F for Fujifilm, V1O for Olympus and Panasonic, V1P for Pentax. Tell us your camera when you order.",
+      },
+      {
+        q: "Can it trigger other Godox lights?",
+        a: "Yes. Set it as master to control other Godox flashes and strobes in groups A, B and C over the 2.4G system.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 380_000,
+        includes: ["Godox V1 flash", "Li-ion battery", "Charger", "USB cable", "Mini stand", "Protection bag"],
+      },
+    ],
+  },
+  {
     slug: "dji-rs-4-mini",
     brand: "DJI",
     name: "DJI RS 4 Mini",
@@ -21345,6 +21500,1062 @@ export const products: Product[] = [
           "1 × Canon EOS R1 body",
           "Canon LP-E19 battery and charger (standard Canon box contents; confirmed when you order)",
         ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-z30",
+    brand: "Nikon",
+    name: "Nikon Z30",
+    category: "Cameras",
+    tagline: "Small vlogging camera with a flip screen and 4K video",
+    headline: "Made for vlogging, light enough for every day.",
+    summary:
+      "The Z30 is Nikon's camera for vloggers and content creators. It has no viewfinder, so it's small and light, and the screen flips out to face you. The 20.9MP APS-C (DX) sensor gives much better photos and background blur than a phone, it records 4K video using the full width of the sensor, and autofocus follows eyes and faces. It comes with the compact NIKKOR Z DX 16-50mm lens.",
+    image: "/products/nikon-z30/main.jpg",
+    hero: "/products/nikon-z30/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-z30/main.jpg",
+        alt: "Nikon Z30 with the NIKKOR Z DX 16-50mm kit lens, front view",
+      },
+      {
+        src: "/products/nikon-z30/g1.jpg",
+        alt: "Nikon Z30 with the 16-50mm lens, front three-quarter view",
+      },
+      {
+        src: "/products/nikon-z30/g2.jpg",
+        alt: "Back of the Nikon Z30 showing the screen and controls",
+      },
+      {
+        src: "/products/nikon-z30/g3.jpg",
+        alt: "Back of the Nikon Z30 with the setup menu on the screen",
+      },
+    ],
+    stats: [
+      { value: "20.9MP", label: "APS-C (DX) sensor" },
+      { value: "4K 30p", label: "Full sensor width" },
+      { value: "11fps", label: "Continuous shooting" },
+      { value: "405g", label: "Body with battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Flip-out screen",
+        body: "The 3-inch touch screen turns to face you, so you can see yourself while you record.",
+        image: "/products/nikon-z30/h1.jpg",
+      },
+      {
+        title: "Sharp 4K video",
+        body: "4K at up to 30p uses the full width of the sensor, and Full HD goes up to 120p for slow motion.",
+        image: "/products/nikon-z30/h2.jpg",
+      },
+      {
+        title: "Eye and face autofocus",
+        body: "Autofocus finds and follows eyes and faces, and also works for dogs and cats.",
+        image: "/products/nikon-z30/h3.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "No viewfinder means a smaller body. With the 16-50mm lens it fits in a small bag.",
+        image: "/products/nikon-z30/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Vloggers and YouTubers",
+        body: "Flip screen, 4K video and a mic input.",
+      },
+      {
+        title: "Content creators",
+        body: "Better photos and video than a phone, with real background blur.",
+      },
+      {
+        title: "First camera",
+        body: "Easy to learn, with a kit lens for everyday shots.",
+      },
+      {
+        title: "Travel",
+        body: "Small and light enough to carry all day.",
+      },
+    ],
+    notFor:
+      "The Z30 has no viewfinder, no in-body stabiliser and no headphone jack. If you shoot photos in bright sun a lot, or need stabilised handheld video, look at a camera with a viewfinder and in-body stabilisation like the Nikon Z5.",
+    specs: [
+      { label: "Sensor", value: "20.9MP APS-C (DX) CMOS" },
+      { label: "Processor", value: "EXPEED 6" },
+      { label: "Lens mount", value: "Nikon Z" },
+      { label: "Kit lens", value: "NIKKOR Z DX 16-50mm f/3.5-6.3 VR" },
+      { label: "Autofocus", value: "209-point hybrid AF with eye and face detection for people and animals" },
+      { label: "Video", value: "4K UHD up to 30p, full sensor width; Full HD up to 120p" },
+      { label: "Burst", value: "Up to 11fps" },
+      { label: "ISO", value: "100 to 51,200" },
+      { label: "Stabilisation", value: "Lens VR; electronic VR for video" },
+      { label: "Viewfinder", value: "None" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Audio", value: "3.5mm mic input" },
+      { label: "Battery", value: "Nikon EN-EL25" },
+      { label: "Weight", value: "About 405g with battery and card (body only)" },
+    ],
+    specsNote:
+      "Photos: Phiarc, 昼落ち, Henry Söderlund, Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is the Z30 good for YouTube?",
+        a: "Yes. That's what it's made for. It has a flip screen, 4K video, eye autofocus, a mic input and a red light on the front that shows when it's recording.",
+      },
+      {
+        q: "Can I use other lenses?",
+        a: "Yes. It takes any Nikon Z-mount lens. Older Nikon F-mount DSLR lenses work with the Nikon FTZ adapter.",
+      },
+      {
+        q: "Does it have a viewfinder?",
+        a: "No. You frame your shots on the 3-inch touch screen.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-16-50",
+        name: "Nikon Z30 with 16-50mm lens",
+        price: 1_300_000,
+        includes: [
+          "Nikon Z30 body",
+          "NIKKOR Z DX 16-50mm f/3.5-6.3 VR lens",
+          "EN-EL25 battery, strap and caps (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-z5",
+    brand: "Nikon",
+    name: "Nikon Z5",
+    category: "Cameras",
+    tagline: "Affordable full-frame camera with in-body stabilisation",
+    headline: "Full-frame photos with steady, sharp results.",
+    summary:
+      "The Z5 is one of the most affordable ways into full-frame. Its 24.3MP sensor gives clean low-light photos and soft backgrounds, and the 5-axis in-body stabiliser keeps handheld shots sharp with any lens. You get a bright electronic viewfinder, two SD card slots and a weather-sealed body. It's a strong choice for portraits, weddings, events and travel photos.",
+    image: "/products/nikon-z5/main.jpg",
+    hero: "/products/nikon-z5/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-z5/main.jpg",
+        alt: "Nikon Z5 with a NIKKOR Z 50mm f/1.8 S lens, front three-quarter view",
+      },
+      {
+        src: "/products/nikon-z5/g1.jpg",
+        alt: "Back of the Nikon Z5 with the screen and two SD card slots open",
+      },
+      {
+        src: "/products/nikon-z5/g2.jpg",
+        alt: "Nikon Z5 with a NIKKOR Z 24-50mm lens on a dark background",
+      },
+      {
+        src: "/products/nikon-z5/g3.jpg",
+        alt: "Top of the Nikon Z5 with the mode dial and a NIKKOR Z 24-50mm lens",
+      },
+    ],
+    stats: [
+      { value: "24.3MP", label: "Full-frame sensor" },
+      { value: "5-axis", label: "In-body stabiliser" },
+      { value: "2 x SD", label: "Card slots" },
+      { value: "675g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Full-frame sensor",
+        body: "The 24.3MP full-frame sensor gives clean photos in dim rooms and soft, blurred backgrounds.",
+        image: "/products/nikon-z5/h1.jpg",
+      },
+      {
+        title: "In-body stabilisation",
+        body: "The 5-axis stabiliser steadies every lens you use, so slow handheld shots stay sharp.",
+        image: "/products/nikon-z5/h2.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "Record to two SD cards at once, so one failed card doesn't lose a wedding or event.",
+        image: "/products/nikon-z5/h3.jpg",
+      },
+      {
+        title: "Bright viewfinder",
+        body: "The 3.69M-dot electronic viewfinder shows exactly what you'll get, even in bright sun.",
+        image: "/products/nikon-z5/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Portraits and weddings",
+        body: "Full-frame background blur and two card slots for safety.",
+      },
+      {
+        title: "First full-frame camera",
+        body: "A big step up from a crop-sensor camera or phone.",
+      },
+      {
+        title: "Travel and landscapes",
+        body: "Weather-sealed body and steady handheld shots.",
+      },
+      {
+        title: "Events",
+        body: "Clean low-light photos and eye autofocus.",
+      },
+    ],
+    notFor:
+      "The Z5 is built for photos. Its 4K video is cropped and it shoots at a modest 4.5fps, so it's not the best for fast sport or serious video. For those, look at the Nikon Z6 III.",
+    specs: [
+      { label: "Sensor", value: "24.3MP full-frame (FX) CMOS" },
+      { label: "Processor", value: "EXPEED 6" },
+      { label: "Lens mount", value: "Nikon Z" },
+      { label: "Autofocus", value: "273-point hybrid AF with eye and face detection for people and animals" },
+      { label: "Video", value: "4K UHD up to 30p (cropped); Full HD up to 60p" },
+      { label: "Burst", value: "Up to 4.5fps" },
+      { label: "ISO", value: "100 to 51,200" },
+      { label: "Stabilisation", value: "5-axis in-body" },
+      { label: "Viewfinder", value: "3.69M-dot OLED electronic viewfinder" },
+      { label: "Screen", value: "3.2-inch tilting touch screen" },
+      { label: "Card slots", value: "2 x SD (UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Nikon EN-EL15c" },
+      { label: "Weight", value: "About 675g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Florstein, 昼落ち, Henry Söderlund, Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0. Specifications are Nikon's. This is the body only, with no lens. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the Z5 come with a lens?",
+        a: "No. This is the body only. It takes any Nikon Z-mount lens, and older F-mount DSLR lenses work with the Nikon FTZ adapter.",
+      },
+      {
+        q: "Is the Z5 good for video?",
+        a: "It records 4K, but the 4K is cropped. It's fine for simple video, but it's mainly a photo camera.",
+      },
+      {
+        q: "Which battery does it use?",
+        a: "The Nikon EN-EL15c. Older EN-EL15 batteries also fit.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Nikon Z5 body",
+        price: 1_600_000,
+        includes: [
+          "Nikon Z5 body",
+          "EN-EL15c battery, charger, strap and body cap (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-d850",
+    brand: "Nikon",
+    name: "Nikon D850",
+    category: "Cameras",
+    tagline: "45.7MP full-frame DSLR with an optical viewfinder",
+    headline: "Huge detail, built for hard work.",
+    summary:
+      "The D850 is Nikon's high-resolution full-frame DSLR. Its 45.7MP sensor captures huge detail for large prints, product, landscape and wedding work, and it still shoots at up to 7fps. You get a big, bright optical viewfinder, a tough weather-sealed body, two card slots and very long battery life. It also records 4K video using the full width of the sensor.",
+    image: "/products/nikon-d850/main.jpg",
+    hero: "/products/nikon-d850/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-d850/main.jpg",
+        alt: "Nikon D850 body with the body cap on, front view",
+      },
+      {
+        src: "/products/nikon-d850/g1.jpg",
+        alt: "Back of the Nikon D850 showing the screen and controls",
+      },
+      {
+        src: "/products/nikon-d850/g2.jpg",
+        alt: "Side of the Nikon D850 showing the port covers",
+      },
+      {
+        src: "/products/nikon-d850/g3.jpg",
+        alt: "Nikon D850 fitted with a battery grip and a 50mm lens",
+      },
+    ],
+    stats: [
+      { value: "45.7MP", label: "Full-frame sensor" },
+      { value: "7fps", label: "Continuous shooting" },
+      { value: "4K 30p", label: "Full sensor width" },
+      { value: "153-point", label: "Autofocus" },
+    ],
+    highlights: [
+      {
+        title: "45.7MP of detail",
+        body: "The back-illuminated sensor has no low-pass filter, so photos stay sharp enough to crop hard or print big.",
+        image: "/products/nikon-d850/h1.jpg",
+      },
+      {
+        title: "Optical viewfinder",
+        body: "You see the scene directly through the lens, with no lag and no screen to drain the battery.",
+        image: "/products/nikon-d850/h2.jpg",
+      },
+      {
+        title: "Fast for its size",
+        body: "Up to 7fps with 153-point autofocus, so it handles weddings and wildlife as well as studio work.",
+        image: "/products/nikon-d850/h3.jpg",
+      },
+      {
+        title: "Tough and long-lasting",
+        body: "A weather-sealed body, two card slots and a battery that lasts a full day of shooting.",
+        image: "/products/nikon-d850/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Weddings and portraits",
+        body: "Rich detail, two card slots and a reliable body.",
+      },
+      {
+        title: "Landscape and product shots",
+        body: "45.7MP for large prints and close crops.",
+      },
+      {
+        title: "Studio work",
+        body: "Base ISO 64 for clean, detailed images under lights.",
+      },
+      {
+        title: "Nikon DSLR users",
+        body: "Works with your F-mount lenses as they are.",
+      },
+    ],
+    notFor:
+      "The D850 is a big, heavy DSLR with no in-body stabiliser, and its live-view autofocus for video is slow next to mirrorless cameras. If you mainly shoot video or want a lighter body, look at the Nikon Z7 II or Z8.",
+    specs: [
+      { label: "Sensor", value: "45.7MP full-frame (FX) back-illuminated CMOS, no low-pass filter" },
+      { label: "Processor", value: "EXPEED 5" },
+      { label: "Lens mount", value: "Nikon F" },
+      { label: "Autofocus", value: "153-point phase detection (99 cross-type)" },
+      { label: "Video", value: "4K UHD up to 30p, full sensor width; 8K time-lapse" },
+      { label: "Burst", value: "Up to 7fps (up to 9fps with the MB-D18 grip and EN-EL18 battery)" },
+      { label: "ISO", value: "64 to 25,600" },
+      { label: "Viewfinder", value: "Optical pentaprism, 100% coverage, 0.75x" },
+      { label: "Screen", value: "3.2-inch tilting touch screen" },
+      { label: "Card slots", value: "1 x XQD and 1 x SD (UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Nikon EN-EL15a" },
+      { label: "Weight", value: "About 1,005g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Sardaka, Linie29, Granada, Wolfgang Moroder, G1MFG, TurnOnTheNight, Wikimedia Commons, CC BY-SA 3.0 / CC BY-SA 4.0. Specifications are Nikon's. Price is for the body only, with no lens. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No. This price is for the body only. It takes Nikon F-mount lenses.",
+      },
+      {
+        q: "Should I buy the D850 or a mirrorless camera?",
+        a: "Choose the D850 if you love an optical viewfinder, already own F-mount lenses or need very long battery life. Choose a mirrorless Nikon Z camera if you shoot a lot of video or want a lighter body.",
+      },
+      {
+        q: "Which memory cards does it take?",
+        a: "One XQD card and one SD card. Use the XQD slot for fast bursts.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Nikon D850",
+        price: 2_500_000,
+        includes: [
+          "Nikon D850 body",
+          "EN-EL15a battery, charger, strap and body cap (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-z6-iii",
+    brand: "Nikon",
+    name: "Nikon Z6 III",
+    category: "Cameras",
+    tagline: "Fast full-frame hybrid camera for photos and 6K video",
+    headline: "One camera for serious photos and serious video.",
+    summary:
+      "The Z6 III is Nikon's all-round full-frame camera. Its partly stacked 24.5MP sensor reads out fast, so it shoots up to 20fps in RAW and records 6K RAW video inside the camera. Autofocus finds people, animals and vehicles, the in-body stabiliser steadies handheld shots, and the viewfinder is very bright. It suits wedding and event shooters, filmmakers and YouTubers who need one camera that does it all.",
+    image: "/products/nikon-z6-iii/main.jpg",
+    hero: "/products/nikon-z6-iii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-z6-iii/main.jpg",
+        alt: "Nikon Z6 III body with the body cap on, front view",
+      },
+      {
+        src: "/products/nikon-z6-iii/g1.jpg",
+        alt: "Back of the Nikon Z6 III showing the viewfinder, screen and controls",
+      },
+      {
+        src: "/products/nikon-z6-iii/g2.jpg",
+        alt: "Top of the Nikon Z6 III with the mode dial and top screen",
+      },
+      {
+        src: "/products/nikon-z6-iii/g3.jpg",
+        alt: "Front of the Nikon Z6 III with no lens, showing the Z mount and sensor",
+      },
+    ],
+    stats: [
+      { value: "24.5MP", label: "Partly stacked sensor" },
+      { value: "6K 60p", label: "Internal RAW video" },
+      { value: "20fps", label: "RAW bursts" },
+      { value: "8 stops", label: "Stabilisation" },
+    ],
+    highlights: [
+      {
+        title: "6K RAW video",
+        body: "Record 6K N-RAW inside the camera, plus 4K up to 120p and 10-bit N-Log for colour grading.",
+        image: "/products/nikon-z6-iii/h1.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The 3.2-inch vari-angle touch screen turns to face you for vlogs and low or high angles.",
+        image: "/products/nikon-z6-iii/h2.jpg",
+      },
+      {
+        title: "Fast and smart",
+        body: "Up to 20fps in RAW, with autofocus that finds people, animals and vehicles and works in very low light.",
+        image: "/products/nikon-z6-iii/h3.jpg",
+      },
+      {
+        title: "Very bright viewfinder",
+        body: "The 5.76M-dot viewfinder stays clear even in harsh midday sun.",
+        image: "/products/nikon-z6-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Weddings and events",
+        body: "Clean low-light photos and video in one body.",
+      },
+      {
+        title: "Filmmakers",
+        body: "6K RAW, 4K 120p and N-Log.",
+      },
+      {
+        title: "YouTubers and creators",
+        body: "Flip screen and steady handheld video.",
+      },
+      {
+        title: "Sport and wildlife",
+        body: "Fast bursts and subject tracking.",
+      },
+    ],
+    notFor:
+      "If you mostly shoot landscapes or studio work and want the most detail, the 45.7MP Nikon Z7 II or Z8 give you far more resolution. If you're on a tighter budget and mainly shoot photos, the Nikon Z5 is a cheaper way into full-frame.",
+    specs: [
+      { label: "Sensor", value: "24.5MP full-frame (FX) partially stacked CMOS" },
+      { label: "Processor", value: "EXPEED 7" },
+      { label: "Lens mount", value: "Nikon Z" },
+      { label: "Autofocus", value: "Hybrid AF with people, animal and vehicle detection" },
+      { label: "Video", value: "6K up to 60p internal N-RAW; 4K UHD up to 120p; 10-bit N-Log and HLG" },
+      { label: "Burst", value: "Up to 20fps in RAW" },
+      { label: "ISO", value: "100 to 64,000" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 8 stops" },
+      { label: "Viewfinder", value: "5.76M-dot electronic viewfinder" },
+      { label: "Screen", value: "3.2-inch vari-angle touch screen" },
+      { label: "Card slots", value: "1 x CFexpress Type B / XQD and 1 x SD (UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Nikon EN-EL15c" },
+      { label: "Weight", value: "About 760g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Henry Söderlund, 昼落ち, Wikimedia Commons, CC BY 2.0 / CC0. Specifications are Nikon's. This is the body only, with no lens. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the Z6 III come with a lens?",
+        a: "No. This is the body only. It takes any Nikon Z-mount lens, and older F-mount DSLR lenses work with the Nikon FTZ adapter.",
+      },
+      {
+        q: "Which memory cards should I use?",
+        a: "For 6K RAW and 4K 120p, use a fast CFexpress Type B card. The SD slot is fine for photos and lighter video.",
+      },
+      {
+        q: "Which battery does it use?",
+        a: "The Nikon EN-EL15c. A spare is a good idea for long video shoots.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Nikon Z6 III body",
+        price: 3_000_000,
+        includes: [
+          "Nikon Z6 III body",
+          "EN-EL15c battery, strap and body cap (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-z7-ii",
+    brand: "Nikon",
+    name: "Nikon Z7 II",
+    category: "Cameras",
+    tagline: "45.7MP full-frame camera for fine detail",
+    headline: "Big, sharp files for landscapes, studio and products.",
+    summary:
+      "The Z7 II is Nikon's high-resolution full-frame mirrorless camera. Its 45.7MP back-side illuminated sensor captures a lot of detail, so you can crop hard and print big. Two EXPEED 6 processors keep it quick, the in-body stabiliser steadies handheld shots, and it records 4K video up to 60p. It suits landscape, studio, product and wedding photographers who want detail first.",
+    image: "/products/nikon-z7-ii/main.jpg",
+    hero: "/products/nikon-z7-ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-z7-ii/main.jpg",
+        alt: "Nikon Z7 II with a NIKKOR Z 24-70mm lens, front view",
+      },
+      {
+        src: "/products/nikon-z7-ii/g1.jpg",
+        alt: "Back of the Nikon Z7 II showing the screen and controls",
+      },
+      {
+        src: "/products/nikon-z7-ii/g2.jpg",
+        alt: "Front of the Nikon Z7 II with no lens, showing the Z mount and sensor",
+      },
+      {
+        src: "/products/nikon-z7-ii/g3.jpg",
+        alt: "Nikon Z7 II from the back with the card slot door open",
+      },
+    ],
+    stats: [
+      { value: "45.7MP", label: "Full-frame sensor" },
+      { value: "4K 60p", label: "Video" },
+      { value: "10fps", label: "Bursts" },
+      { value: "2 slots", label: "CFexpress and SD" },
+    ],
+    highlights: [
+      {
+        title: "45.7MP of detail",
+        body: "The back-side illuminated full-frame sensor gives large, sharp files you can crop and print big.",
+        image: "/products/nikon-z7-ii/h1.jpg",
+      },
+      {
+        title: "Steady handheld shots",
+        body: "5-axis in-body stabilisation works with any lens you fit, including older F-mount lenses on the FTZ adapter.",
+        image: "/products/nikon-z7-ii/h2.jpg",
+      },
+      {
+        title: "Comfortable grip",
+        body: "A deep grip and weather-sealed body make it easy to carry and use all day.",
+        image: "/products/nikon-z7-ii/h3.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "One CFexpress Type B / XQD slot and one SD slot, so you can back up every shot as you go.",
+        image: "/products/nikon-z7-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Landscapes",
+        body: "Fine detail from edge to edge.",
+      },
+      {
+        title: "Studio and products",
+        body: "Large files for print and close crops.",
+      },
+      {
+        title: "Weddings and portraits",
+        body: "Detail and eye-detection autofocus.",
+      },
+      {
+        title: "Architecture",
+        body: "High resolution for sharp lines.",
+      },
+    ],
+    notFor:
+      "If you mainly shoot fast sport, wildlife or a lot of video, the Nikon Z6 III or Z8 are quicker and better for video. If you're on a tighter budget, the Nikon Z5 is a cheaper way into full-frame.",
+    specs: [
+      { label: "Sensor", value: "45.7MP full-frame (FX) back-side illuminated CMOS" },
+      { label: "Processor", value: "Dual EXPEED 6" },
+      { label: "Lens mount", value: "Nikon Z" },
+      { label: "Autofocus", value: "493-point hybrid AF with eye detection for people and animals" },
+      { label: "Video", value: "4K UHD up to 60p; 10-bit N-Log over HDMI" },
+      { label: "Burst", value: "Up to 10fps" },
+      { label: "ISO", value: "64 to 25,600" },
+      { label: "Stabilisation", value: "5-axis in-body" },
+      { label: "Viewfinder", value: "3.69M-dot electronic viewfinder" },
+      { label: "Screen", value: "3.2-inch tilting touch screen" },
+      { label: "Card slots", value: "1 x CFexpress Type B / XQD and 1 x SD (UHS-II)" },
+      { label: "Battery", value: "Nikon EN-EL15c" },
+      { label: "Weight", value: "About 705g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Wilfredor, Ato 01, Florstein, Henry Söderlund, Wikimedia Commons, CC0 / CC BY-SA 4.0 / CC BY 2.0. Specifications are Nikon's. This is the body only, with no lens. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the Z7 II come with a lens?",
+        a: "No. This is the body only. It takes any Nikon Z-mount lens, and older F-mount DSLR lenses work with the Nikon FTZ adapter.",
+      },
+      {
+        q: "Z7 II or Z6 III?",
+        a: "Pick the Z7 II for the most detail in landscapes, studio and product work. Pick the Z6 III for faster shooting, better low light and 6K video.",
+      },
+      {
+        q: "Which battery does it use?",
+        a: "The Nikon EN-EL15c. It also takes the older EN-EL15b and EN-EL15a.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Nikon Z7 II body",
+        price: 3_700_000,
+        includes: [
+          "Nikon Z7 II body",
+          "EN-EL15c battery, strap and body cap (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-z8",
+    brand: "Nikon",
+    name: "Nikon Z8",
+    category: "Cameras",
+    tagline: "Pro speed and 8K video in a smaller body",
+    headline: "Flagship power without the big grip.",
+    summary:
+      "The Z8 packs the stacked 45.7MP sensor and EXPEED 7 processor of Nikon's flagship Z9 into a smaller body. It has no mechanical shutter, shoots up to 20fps in RAW and records 8K video inside the camera. Autofocus finds people, animals and vehicles, and the in-body stabiliser steadies handheld shots. It suits wildlife, sport, wedding and video shooters who want top speed and detail in a lighter camera.",
+    image: "/products/nikon-z8/main.jpg",
+    hero: "/products/nikon-z8/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-z8/main.jpg",
+        alt: "Nikon Z8 with a NIKKOR Z lens on a dark background",
+      },
+      {
+        src: "/products/nikon-z8/g1.jpg",
+        alt: "Front of the Nikon Z8 with no lens, showing the Z mount and sensor",
+      },
+      {
+        src: "/products/nikon-z8/g2.jpg",
+        alt: "Back of the Nikon Z8 showing the viewfinder, screen and controls",
+      },
+      {
+        src: "/products/nikon-z8/g3.jpg",
+        alt: "Top of the Nikon Z8 with the top screen and a 24-70mm lens",
+      },
+    ],
+    stats: [
+      { value: "45.7MP", label: "Stacked sensor" },
+      { value: "8K 60p", label: "Internal RAW video" },
+      { value: "20fps", label: "RAW bursts" },
+      { value: "No", label: "Mechanical shutter" },
+    ],
+    highlights: [
+      {
+        title: "Built for speed",
+        body: "Up to 20fps in RAW, 30fps in JPEG, and 120fps at 11MP, with no blackout in the viewfinder.",
+        image: "/products/nikon-z8/h1.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "One CFexpress Type B slot for 8K and fast bursts, and one SD slot for backup.",
+        image: "/products/nikon-z8/h2.jpg",
+      },
+      {
+        title: "Tilting screen",
+        body: "The 3.2-inch touch screen tilts up, down and to the side, so low and high shots are easy either way you hold the camera.",
+        image: "/products/nikon-z8/h3.jpg",
+      },
+      {
+        title: "8K video",
+        body: "Record 8K N-RAW up to 60p inside the camera, plus 4K up to 120p and 10-bit N-Log.",
+        image: "/products/nikon-z8/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Wildlife and birds",
+        body: "Fast bursts and smart tracking.",
+      },
+      {
+        title: "Sport and action",
+        body: "20fps RAW with no blackout.",
+      },
+      {
+        title: "Weddings and events",
+        body: "Silent shutter and big files.",
+      },
+      {
+        title: "Filmmakers",
+        body: "8K RAW and 4K 120p.",
+      },
+    ],
+    notFor:
+      "If you want a built-in vertical grip and the longest battery life, the Nikon Z9 is the better pick. If you don't need 45.7MP or 8K, the Nikon Z6 III costs less and still shoots fast.",
+    specs: [
+      { label: "Sensor", value: "45.7MP full-frame (FX) stacked CMOS" },
+      { label: "Processor", value: "EXPEED 7" },
+      { label: "Lens mount", value: "Nikon Z" },
+      { label: "Shutter", value: "Electronic only, no mechanical shutter" },
+      { label: "Autofocus", value: "493-point hybrid AF with people, animal and vehicle detection" },
+      { label: "Video", value: "8K up to 60p internal N-RAW; 4K UHD up to 120p; 10-bit N-Log" },
+      { label: "Burst", value: "Up to 20fps RAW, 30fps JPEG, 120fps at 11MP" },
+      { label: "Stabilisation", value: "5-axis in-body" },
+      { label: "Viewfinder", value: "3.69M-dot electronic viewfinder" },
+      { label: "Screen", value: "3.2-inch 4-axis tilting touch screen" },
+      { label: "Card slots", value: "1 x CFexpress Type B / XQD and 1 x SD (UHS-II)" },
+      { label: "Battery", value: "Nikon EN-EL15c" },
+      { label: "Weight", value: "About 910g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Henry Söderlund, 昼落ち, 4300streetcar, Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0 / CC BY 4.0. Specifications are Nikon's. This is the body only, with no lens. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the Z8 come with a lens?",
+        a: "No. This is the body only. It takes any Nikon Z-mount lens, and older F-mount DSLR lenses work with the Nikon FTZ adapter.",
+      },
+      {
+        q: "Z8 or Z9?",
+        a: "They share the same sensor and speed. The Z8 is smaller and lighter. The Z9 adds a built-in vertical grip, a bigger battery and two CFexpress slots.",
+      },
+      {
+        q: "Which memory cards should I use?",
+        a: "Use a fast CFexpress Type B card for 8K video and long RAW bursts. The SD slot is fine for backup and lighter work.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Nikon Z8 body",
+        price: 4_000_000,
+        includes: [
+          "Nikon Z8 body",
+          "EN-EL15c battery, strap and body cap (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nikon-z9",
+    brand: "Nikon",
+    name: "Nikon Z9",
+    category: "Cameras",
+    tagline: "Nikon's flagship pro camera with a built-in grip",
+    headline: "The camera pros take to the big game.",
+    summary:
+      "The Z9 is Nikon's flagship mirrorless camera. A stacked 45.7MP sensor and EXPEED 7 processor give 20fps in RAW with no blackout, and there is no mechanical shutter to wear out. It records 8K video inside the camera, and the built-in vertical grip holds a large battery for long days. It suits pro sport, wildlife, news and video shooters who need speed, detail and a tough body.",
+    image: "/products/nikon-z9/main.jpg",
+    hero: "/products/nikon-z9/hero.jpg",
+    gallery: [
+      {
+        src: "/products/nikon-z9/main.jpg",
+        alt: "Nikon Z9 body with the body cap on, front view",
+      },
+      {
+        src: "/products/nikon-z9/g1.jpg",
+        alt: "Nikon Z9 with a NIKKOR Z 24-70mm f/2.8 S lens",
+      },
+      {
+        src: "/products/nikon-z9/g2.jpg",
+        alt: "Back of the Nikon Z9 showing the viewfinder, screen and controls",
+      },
+      {
+        src: "/products/nikon-z9/g3.jpg",
+        alt: "Top of the Nikon Z9 with the top screen and controls",
+      },
+    ],
+    stats: [
+      { value: "45.7MP", label: "Stacked sensor" },
+      { value: "8K 60p", label: "Internal RAW video" },
+      { value: "20fps", label: "RAW bursts" },
+      { value: "Built-in", label: "Vertical grip" },
+    ],
+    highlights: [
+      {
+        title: "Stacked 45.7MP sensor",
+        body: "Fast readout means no mechanical shutter, no blackout and up to 120fps at 11MP.",
+        image: "/products/nikon-z9/h1.jpg",
+      },
+      {
+        title: "Tilting screen",
+        body: "The 3.2-inch touch screen tilts up, down and to the side for shots from any angle.",
+        image: "/products/nikon-z9/h2.jpg",
+      },
+      {
+        title: "Made for long lenses",
+        body: "Autofocus tracks people, animals, birds and vehicles, so it pairs well with big telephoto lenses for sport and wildlife.",
+        image: "/products/nikon-z9/h3.jpg",
+      },
+      {
+        title: "8K video",
+        body: "Record 8K up to 60p in N-RAW or ProRes RAW inside the camera, plus 4K up to 120p.",
+        image: "/products/nikon-z9/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Pro sport",
+        body: "20fps RAW with no blackout.",
+      },
+      {
+        title: "Wildlife and birds",
+        body: "Smart tracking with long lenses.",
+      },
+      {
+        title: "News and events",
+        body: "Tough body and long battery life.",
+      },
+      {
+        title: "Filmmakers",
+        body: "8K RAW and long recording.",
+      },
+    ],
+    notFor:
+      "If you want the same sensor and speed in a smaller, lighter body, the Nikon Z8 costs less. If you don't need 45.7MP or 8K, the Nikon Z6 III is a much cheaper fast camera.",
+    specs: [
+      { label: "Sensor", value: "45.7MP full-frame (FX) stacked CMOS" },
+      { label: "Processor", value: "EXPEED 7" },
+      { label: "Lens mount", value: "Nikon Z" },
+      { label: "Shutter", value: "Electronic only, no mechanical shutter" },
+      { label: "Autofocus", value: "493-point hybrid AF with people, animal and vehicle detection" },
+      { label: "Video", value: "8K up to 60p internal N-RAW and ProRes RAW; 4K UHD up to 120p" },
+      { label: "Burst", value: "Up to 20fps RAW, 30fps JPEG, 120fps at 11MP" },
+      { label: "Stabilisation", value: "5-axis in-body" },
+      { label: "Viewfinder", value: "3.69M-dot electronic viewfinder" },
+      { label: "Screen", value: "3.2-inch 4-axis tilting touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type B / XQD" },
+      { label: "Grip", value: "Built-in vertical grip" },
+      { label: "Battery", value: "Nikon EN-EL18d" },
+      { label: "Weight", value: "About 1,340g with battery and cards" },
+    ],
+    specsNote:
+      "Photos: Henry Söderlund, 昼落ち, Peachyeung316, Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0. Specifications are Nikon's. This is the body only, with no lens. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the Z9 come with a lens?",
+        a: "No. This is the body only. It takes any Nikon Z-mount lens, and older F-mount DSLR lenses work with the Nikon FTZ adapter.",
+      },
+      {
+        q: "Z9 or Z8?",
+        a: "They share the same sensor and speed. The Z9 adds a built-in vertical grip, a bigger battery and two CFexpress slots. The Z8 is smaller and costs less.",
+      },
+      {
+        q: "Which memory cards should I use?",
+        a: "Both slots take CFexpress Type B or XQD cards. Use fast CFexpress Type B cards for 8K video and long RAW bursts.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Nikon Z9 body",
+        price: 5_700_000,
+        includes: [
+          "Nikon Z9 body",
+          "EN-EL18d battery, strap and body cap (standard Nikon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "yongnuo-yn-560-iii",
+    brand: "Yongnuo",
+    name: "Yongnuo YN-560 III",
+    category: "Lighting",
+    tagline: "A simple manual flash with a built-in wireless receiver",
+    headline: "A GN58 manual flash that fits almost any camera and fires off-camera with a cheap trigger.",
+    summary:
+      "The YN-560 III is a manual-only speedlight. It has no TTL, so you set the power yourself, from 1/128 to full. It fits any camera with a standard hot shoe, including Canon, Nikon, Pentax and Olympus, and has a built-in 2.4G receiver for Yongnuo RF-602 and RF-603 triggers.",
+    image: "/products/yongnuo-yn-560-iii/main.jpg",
+    hero: "/products/yongnuo-yn-560-iii/hero.jpg",
+    gallery: [
+      { src: "/products/yongnuo-yn-560-iii/main.jpg", alt: "Yongnuo YN-560 III, rear view with LCD and buttons" },
+      { src: "/products/yongnuo-yn-560-iii/g1.jpg", alt: "Yongnuo YN-560 III, front view of the flash head" },
+      { src: "/products/yongnuo-yn-560-iii/g2.jpg", alt: "Yongnuo YN-560 III with the battery door open" },
+      { src: "/products/yongnuo-yn-560-iii/g3.jpg", alt: "Yongnuo YN-560 III with box, pouch, stand and manual" },
+    ],
+    stats: [
+      { value: "GN58", label: "ISO 100, 105mm" },
+      { value: "1/128–1/1", label: "Manual power" },
+      { value: "2.4G", label: "Built-in receiver" },
+      { value: "4 × AA", label: "Batteries" },
+    ],
+    highlights: [
+      {
+        title: "Full manual control",
+        body: "Set the power from 1/128 to full in 8 steps, with 29 finer levels in between. Multi (strobe) mode is also there.",
+        image: "/products/yongnuo-yn-560-iii/h1.jpg",
+      },
+      {
+        title: "Runs on AA batteries",
+        body: "Four AA batteries, alkaline or rechargeable Ni-MH, give 100 to 1500 flashes. Recycle is about 3 seconds on alkaline at full power.",
+        image: "/products/yongnuo-yn-560-iii/h2.jpg",
+      },
+      {
+        title: "Off-camera without extra receivers",
+        body: "The built-in receiver works with Yongnuo RF-602 and RF-603 triggers, up to 100 m. It also has S1 and S2 optical slave modes.",
+        image: "/products/yongnuo-yn-560-iii/h3.jpg",
+      },
+      {
+        title: "Everything to get started",
+        body: "Comes with a mini stand to use it off camera, a protective pouch and the manual.",
+        image: "/products/yongnuo-yn-560-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Beginners learning flash", body: "Manual power teaches you how light works." },
+      { title: "Off-camera lighting", body: "Add a cheap trigger and light from the side." },
+      { title: "Mixed camera brands", body: "Works on any standard hot shoe." },
+    ],
+    notFor:
+      "Anyone who wants automatic TTL exposure or high-speed sync. This flash is manual only.",
+    specs: [
+      { label: "Guide number", value: "58 (ISO 100, 105mm)" },
+      { label: "Flash modes", value: "M, Multi; S1 and S2 optical slave; RX wireless slave" },
+      { label: "Power output", value: "1/128 to 1/1, 8 steps with 29 fine levels" },
+      { label: "Zoom", value: "24, 28, 35, 50, 70, 80, 105mm" },
+      { label: "Head movement", value: "Tilt -7° to 90°, swivel 0° to 270°" },
+      { label: "Wireless", value: "Built-in 2.4G receiver for RF-602/RF-603, up to 100 m" },
+      { label: "Optical slave range", value: "20–25 m indoors, 10–15 m outdoors" },
+      { label: "Power", value: "4 × AA (alkaline or Ni-MH), 100–1500 flashes" },
+      { label: "Recycle time", value: "About 3 s (alkaline)" },
+      { label: "Flash duration", value: "1/200 s to 1/20000 s" },
+      { label: "Colour temperature", value: "5600K" },
+      { label: "Ports", value: "Hot shoe, PC sync port, external power port" },
+      { label: "Size", value: "60 × 190 × 78 mm" },
+      { label: "Weight", value: "350 g" },
+    ],
+    faqs: [
+      {
+        q: "Will it work on my camera?",
+        a: "Yes, if your camera has a standard hot shoe. That includes Canon, Nikon, Pentax and Olympus cameras. It fires in manual mode only, with no TTL.",
+      },
+      {
+        q: "Can I use it off the camera?",
+        a: "Yes. Pair it with a Yongnuo RF-602 or RF-603 trigger on the camera, or use the S1/S2 optical slave modes to fire it from another flash.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Yongnuo YN-560 III",
+        price: 100_000,
+        includes: ["Yongnuo YN-560 III flash", "Mini stand", "Protective pouch", "Manual"],
+      },
+    ],
+  },
+  {
+    slug: "yongnuo-yn-560-iv",
+    brand: "Yongnuo",
+    name: "Yongnuo YN-560 IV",
+    category: "Lighting",
+    tagline: "A manual flash that can also trigger your other flashes",
+    headline: "A GN58 manual flash with a built-in wireless transmitter and receiver.",
+    summary:
+      "The YN-560 IV is the YN-560 III with a wireless trigger built in. On the camera it can control other Yongnuo flashes as the master, and off the camera it works as a slave. It is manual only, with no TTL, and fits any camera with a standard hot shoe, including Canon, Nikon, Pentax and Olympus.",
+    image: "/products/yongnuo-yn-560-iv/main.jpg",
+    hero: "/products/yongnuo-yn-560-iv/hero.jpg",
+    gallery: [
+      { src: "/products/yongnuo-yn-560-iv/main.jpg", alt: "Yongnuo YN-560 IV, rear view with LCD and buttons" },
+      { src: "/products/yongnuo-yn-560-iv/g1.jpg", alt: "Yongnuo YN-560 IV, front angle view" },
+      { src: "/products/yongnuo-yn-560-iv/g2.jpg", alt: "Yongnuo YN-560 IV with the bounce card pulled out" },
+      { src: "/products/yongnuo-yn-560-iv/g3.jpg", alt: "Yongnuo YN-560 IV with the battery door open" },
+    ],
+    stats: [
+      { value: "GN58", label: "ISO 100, 105mm" },
+      { value: "Master + slave", label: "Built-in 2.4G" },
+      { value: "1/128–1/1", label: "Manual power" },
+      { value: "4 × AA", label: "Batteries" },
+    ],
+    highlights: [
+      {
+        title: "Master or slave",
+        body: "Set it as the master on your camera to fire other Yongnuo flashes, or as a slave off the camera. It works with the YN560-TX, YN560-TX II, RF-603 II, RF-602 and RF-605.",
+        image: "/products/yongnuo-yn-560-iv/h1.jpg",
+      },
+      {
+        title: "Bounce card and wide panel",
+        body: "The head tilts from -7° to 90° and swivels 270°, so you can bounce light off a wall or ceiling.",
+        image: "/products/yongnuo-yn-560-iv/h2.jpg",
+      },
+      {
+        title: "Ports for more power",
+        body: "A PC sync port and an external power port sit on the side. Firmware can be updated over USB.",
+        image: "/products/yongnuo-yn-560-iv/h3.jpg",
+      },
+      {
+        title: "Runs on AA batteries",
+        body: "Four AA batteries, alkaline or Ni-MH, give 100 to 1500 flashes. Recycle is about 3 seconds on alkaline at full power.",
+        image: "/products/yongnuo-yn-560-iv/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Two-flash setups", body: "One on camera as master, one off camera." },
+      { title: "Learning manual flash", body: "Simple controls and clear power steps." },
+      { title: "Yongnuo users", body: "Works with your existing RF-60x triggers." },
+    ],
+    notFor:
+      "Anyone who wants automatic TTL exposure or high-speed sync. This flash is manual only.",
+    specs: [
+      { label: "Guide number", value: "58 (ISO 100, 105mm)" },
+      { label: "Flash modes", value: "M, Multi; S1 and S2 optical slave" },
+      { label: "Wireless", value: "Built-in 2.4G master (TX) and slave (RX), up to 100 m" },
+      { label: "Works with", value: "YN560-TX, YN560-TX II, RF-603 II, RF-602, RF-605" },
+      { label: "Power output", value: "1/128 to 1/1, 8 steps with 29 fine levels" },
+      { label: "Zoom", value: "24, 28, 35, 50, 70, 80, 105mm" },
+      { label: "Head movement", value: "Tilt -7° to 90°, swivel 0° to 270°" },
+      { label: "Power", value: "4 × AA (alkaline or Ni-MH), 100–1500 flashes" },
+      { label: "Recycle time", value: "About 3 s (alkaline)" },
+      { label: "Flash duration", value: "1/200 s to 1/20000 s" },
+      { label: "Colour temperature", value: "5600K" },
+      { label: "Ports", value: "Hot shoe, PC sync port, external power port, USB (firmware)" },
+      { label: "Size", value: "60 × 190 × 78 mm" },
+      { label: "Weight", value: "360 g" },
+    ],
+    faqs: [
+      {
+        q: "Will it work on my camera?",
+        a: "Yes, if your camera has a standard hot shoe. That includes Canon, Nikon, Pentax and Olympus cameras. It fires in manual mode only, with no TTL.",
+      },
+      {
+        q: "What is the difference from the YN-560 III?",
+        a: "The III can only receive a wireless signal. The IV can also send one, so it can act as the master and fire other Yongnuo flashes.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Yongnuo YN-560 IV",
+        price: 150_000,
+        includes: ["Yongnuo YN-560 IV flash", "Mini stand", "Protective pouch", "Manual"],
       },
     ],
   },
