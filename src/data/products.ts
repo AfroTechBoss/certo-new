@@ -22559,6 +22559,1025 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "canon-eos-2000d",
+    brand: "Canon",
+    name: "Canon EOS 2000D",
+    category: "Cameras",
+    tagline: "Simple 24MP DSLR for beginners",
+    headline: "An easy first camera with a real viewfinder.",
+    summary:
+      "The EOS 2000D is a simple, low-cost DSLR for people moving up from a phone. Its 24.1MP APS-C sensor gives sharp photos with soft, blurred backgrounds, and it records Full HD video. Built-in Wi-Fi lets you send photos to your phone. It comes as a kit with the EF-S 18-55mm lens, so you can start shooting straight away.",
+    image: "/products/canon-eos-2000d/main.jpg",
+    hero: "/products/canon-eos-2000d/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-2000d/main.jpg",
+        alt: "Front of the Canon EOS 2000D with the EF-S 18-55mm kit lens",
+      },
+      {
+        src: "/products/canon-eos-2000d/g1.jpg",
+        alt: "Back of the Canon EOS 2000D showing the screen and buttons",
+      },
+      {
+        src: "/products/canon-eos-2000d/g2.jpg",
+        alt: "Top of the Canon EOS 2000D with the mode dial and kit lens",
+      },
+      {
+        src: "/products/canon-eos-2000d/g3.jpg",
+        alt: "Canon EOS 2000D body with the body cap on",
+      },
+    ],
+    stats: [
+      { value: "24.1MP", label: "APS-C sensor" },
+      { value: "Full HD", label: "Video" },
+      { value: "9-point", label: "Autofocus" },
+      { value: "Wi-Fi", label: "Send photos to your phone" },
+    ],
+    highlights: [
+      {
+        title: "Sharp 24MP photos",
+        body: "The 24.1MP sensor is much bigger than a phone sensor, so you get more detail and soft, blurred backgrounds.",
+        image: "/products/canon-eos-2000d/h1.jpg",
+      },
+      {
+        title: "Ready to shoot",
+        body: "The EF-S 18-55mm kit lens covers wide shots to close portraits, so one lens does most jobs.",
+        image: "/products/canon-eos-2000d/h2.jpg",
+      },
+      {
+        title: "Easy controls",
+        body: "A mode dial with auto and scene modes, plus a built-in guide, helps you learn as you shoot.",
+        image: "/products/canon-eos-2000d/h3.jpg",
+      },
+      {
+        title: "Share from your phone",
+        body: "Built-in Wi-Fi sends photos to the Canon Camera Connect app for quick posting.",
+        image: "/products/canon-eos-2000d/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "First camera",
+        body: "Simple to learn, with a real optical viewfinder.",
+      },
+      {
+        title: "Students and hobbyists",
+        body: "A low-cost way into Canon's EF and EF-S lenses.",
+      },
+      {
+        title: "Family and events",
+        body: "Better photos than a phone, especially portraits.",
+      },
+      {
+        title: "Small businesses",
+        body: "Clean product and food photos for social media.",
+      },
+    ],
+    notFor:
+      "The 2000D has a fixed screen, no touch control, a slow 3fps burst and no 4K video. If you want 4K, a flip screen or better autofocus, look at the EOS 250D or EOS 850D.",
+    specs: [
+      { label: "Sensor", value: "24.1MP APS-C CMOS" },
+      { label: "Processor", value: "DIGIC 4+" },
+      { label: "Lens mount", value: "Canon EF / EF-S" },
+      { label: "Autofocus", value: "9-point (viewfinder)" },
+      { label: "Burst", value: "Up to 3fps" },
+      { label: "Video", value: "Full HD up to 30p" },
+      { label: "Screen", value: "3-inch fixed screen" },
+      { label: "Viewfinder", value: "Optical, pentamirror" },
+      { label: "Connectivity", value: "Wi-Fi and NFC" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Battery", value: "Canon LP-E10" },
+    ],
+    specsNote:
+      "Photos: Aciarium, Chris Calvin, Greyfiveys, GodeNehler, Wikimedia Commons, CC BY-SA 4.0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "We sell the 2000D as the 18-55mm kit. It's all you need to start, and you can add other Canon EF or EF-S lenses later.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 2000D takes Canon EF and EF-S lenses directly, with no adapter.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 2000D uses the Canon LP-E10. Message us to check if we have one in stock.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-18-55",
+        name: "Canon EOS 2000D 18-55mm kit",
+        price: 650_000,
+        includes: [
+          "Canon EOS 2000D body",
+          "Canon EF-S 18-55mm lens",
+          "LP-E10 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-4000d",
+    brand: "Canon",
+    name: "Canon EOS 4000D",
+    category: "Cameras",
+    tagline: "Canon's most basic DSLR, ready to shoot",
+    headline: "A low-cost way to start with a DSLR.",
+    summary:
+      "The EOS 4000D is Canon's simplest DSLR. It has an 18MP APS-C sensor, a real optical viewfinder and Full HD video, plus Wi-Fi to send photos to your phone. It comes with the EF-S 18-55mm III lens. It's a good pick for a first camera on a tight budget.",
+    image: "/products/canon-eos-4000d/main.jpg",
+    hero: "/products/canon-eos-4000d/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-4000d/main.jpg",
+        alt: "Front of the Canon EOS 4000D with the EF-S 18-55mm III kit lens",
+      },
+      {
+        src: "/products/canon-eos-4000d/g1.jpg",
+        alt: "Back of the Canon EOS 4000D showing the screen and buttons",
+      },
+      {
+        src: "/products/canon-eos-4000d/g2.jpg",
+        alt: "Top of the Canon EOS 4000D with the mode dial and hot shoe",
+      },
+      {
+        src: "/products/canon-eos-4000d/g3.jpg",
+        alt: "Angled view of the back of the Canon EOS 4000D",
+      },
+    ],
+    stats: [
+      { value: "18MP", label: "APS-C sensor" },
+      { value: "Full HD", label: "Video" },
+      { value: "9-point", label: "Autofocus" },
+      { value: "Wi-Fi", label: "Send photos to your phone" },
+    ],
+    highlights: [
+      {
+        title: "Bigger sensor than a phone",
+        body: "The 18MP APS-C sensor gives cleaner photos and softer backgrounds than a phone camera.",
+        image: "/products/canon-eos-4000d/h1.jpg",
+      },
+      {
+        title: "Simple controls",
+        body: "Auto and scene modes, plus a built-in guide, make it easy to learn.",
+        image: "/products/canon-eos-4000d/h2.jpg",
+      },
+      {
+        title: "Kit lens included",
+        body: "The EF-S 18-55mm III lens covers wide shots to close portraits.",
+        image: "/products/canon-eos-4000d/h3.jpg",
+      },
+      {
+        title: "Share from your phone",
+        body: "Built-in Wi-Fi sends photos to the Canon Camera Connect app.",
+        image: "/products/canon-eos-4000d/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Tight budgets",
+        body: "The lowest-cost way into a Canon DSLR.",
+      },
+      {
+        title: "Learning photography",
+        body: "Simple controls and an optical viewfinder.",
+      },
+      {
+        title: "Family photos",
+        body: "Better portraits than a phone.",
+      },
+      {
+        title: "Product photos",
+        body: "Clean shots for an online shop or social media.",
+      },
+    ],
+    notFor:
+      "The 4000D is basic. It has a small 2.7-inch screen, no touch control, a slow 3fps burst and no 4K. At the same price, the EOS 2000D has a 24MP sensor and a bigger screen.",
+    specs: [
+      { label: "Sensor", value: "18MP APS-C CMOS" },
+      { label: "Processor", value: "DIGIC 4+" },
+      { label: "Lens mount", value: "Canon EF / EF-S" },
+      { label: "Autofocus", value: "9-point (viewfinder)" },
+      { label: "Burst", value: "Up to 3fps" },
+      { label: "Video", value: "Full HD up to 30p" },
+      { label: "Screen", value: "2.7-inch fixed screen" },
+      { label: "Viewfinder", value: "Optical, pentamirror" },
+      { label: "Connectivity", value: "Wi-Fi" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Battery", value: "Canon LP-E10" },
+    ],
+    specsNote:
+      "Photos: GodeNehler, Atif Jan, Wikimedia Commons, CC BY-SA 4.0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "We sell the 4000D as the 18-55mm kit. It's all you need to start, and you can add other Canon EF or EF-S lenses later.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 4000D takes Canon EF and EF-S lenses directly, with no adapter.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 4000D uses the Canon LP-E10. Message us to check if we have one in stock.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-18-55",
+        name: "Canon EOS 4000D 18-55mm kit",
+        price: 650_000,
+        includes: [
+          "Canon EOS 4000D body",
+          "Canon EF-S 18-55mm f/3.5-5.6 III lens",
+          "LP-E10 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-250d",
+    brand: "Canon",
+    name: "Canon EOS 250D",
+    category: "Cameras",
+    tagline: "Small, light DSLR with 4K and a flip screen",
+    headline: "A light DSLR with a flip screen and 4K.",
+    summary:
+      "The EOS 250D is one of the smallest DSLRs Canon makes, at about 449g. It has a 24.1MP APS-C sensor, a flip-out touch screen and 4K video, so it works for photos and vlogs. In some countries it's sold as the EOS 200D II or Kiss X10.",
+    image: "/products/canon-eos-250d/main.jpg",
+    hero: "/products/canon-eos-250d/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-250d/main.jpg",
+        alt: "Front of the Canon EOS 250D body",
+      },
+      {
+        src: "/products/canon-eos-250d/g1.jpg",
+        alt: "Back of the Canon EOS 250D showing the vari-angle screen",
+      },
+      {
+        src: "/products/canon-eos-250d/g2.jpg",
+        alt: "Side of the Canon EOS 250D",
+      },
+      {
+        src: "/products/canon-eos-250d/g3.jpg",
+        alt: "White Canon EOS 250D (Kiss X10) with the EF-S 18-55mm lens",
+      },
+    ],
+    stats: [
+      { value: "24.1MP", label: "APS-C sensor" },
+      { value: "4K", label: "Video" },
+      { value: "Flip", label: "Touch screen" },
+      { value: "449g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Small and light",
+        body: "At about 449g with battery and card, it's easy to carry all day.",
+        image: "/products/canon-eos-250d/h1.jpg",
+      },
+      {
+        title: "Flip-out touch screen",
+        body: "The 3-inch screen turns to face you for vlogs and selfies, and you can tap to focus.",
+        image: "/products/canon-eos-250d/h2.jpg",
+      },
+      {
+        title: "Easy controls",
+        body: "A simple mode dial and a guided menu help you learn as you shoot.",
+        image: "/products/canon-eos-250d/h3.jpg",
+      },
+      {
+        title: "4K video",
+        body: "Record 4K or Full HD for clips and vlogs.",
+        image: "/products/canon-eos-250d/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Beginner vloggers",
+        body: "Flip screen and 4K video.",
+      },
+      {
+        title: "Travel",
+        body: "A light DSLR that fits in a small bag.",
+      },
+      {
+        title: "First camera",
+        body: "Simple to learn, with room to grow.",
+      },
+      {
+        title: "Family and events",
+        body: "Clean portraits with soft backgrounds.",
+      },
+    ],
+    notFor:
+      "4K video on the 250D is cropped, and the viewfinder has only 9 autofocus points. If you shoot sport or fast action, the EOS 850D has faster burst and better viewfinder autofocus.",
+    specs: [
+      { label: "Sensor", value: "24.1MP APS-C CMOS" },
+      { label: "Processor", value: "DIGIC 8" },
+      { label: "Lens mount", value: "Canon EF / EF-S" },
+      { label: "Autofocus", value: "9-point (viewfinder); Dual Pixel CMOS AF on the screen" },
+      { label: "Video", value: "4K (cropped); Full HD" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Viewfinder", value: "Optical, pentamirror" },
+      { label: "Connectivity", value: "Wi-Fi and Bluetooth" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Battery", value: "Canon LP-E17" },
+      { label: "Weight", value: "About 449g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Vera de Kok, CC0; Dinkun Chen, 昼落ち, CC BY-SA 4.0; Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "We sell the 250D as the 18-55mm kit. It's a good all-round lens to start, and you can add other Canon EF or EF-S lenses later.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 250D takes Canon EF and EF-S lenses directly, with no adapter.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 250D uses the Canon LP-E17 (₦121,400). It's a small battery, so a spare helps on long shoots and when filming video.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-18-55",
+        name: "Canon EOS 250D 18-55mm kit",
+        price: 954_000,
+        includes: [
+          "Canon EOS 250D body",
+          "Canon EF-S 18-55mm lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-850d",
+    brand: "Canon",
+    name: "Canon EOS 850D",
+    category: "Cameras",
+    tagline: "Fast, capable DSLR with 4K and a flip screen",
+    headline: "A step-up DSLR for faster subjects.",
+    summary:
+      "The EOS 850D is a step up from beginner DSLRs. It has a 24.1MP APS-C sensor, 45-point viewfinder autofocus and 7fps burst, so it keeps up with kids, pets and sport. It also has a flip-out touch screen and 4K video. In some countries it's sold as the EOS Rebel T8i or Kiss X10i.",
+    image: "/products/canon-eos-850d/main.jpg",
+    hero: "/products/canon-eos-850d/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-850d/main.jpg",
+        alt: "Canon EOS 850D with the EF-S 18-55mm IS STM lens",
+      },
+      {
+        src: "/products/canon-eos-850d/g1.jpg",
+        alt: "Front of the Canon EOS 850D (Kiss X10i) with the kit lens",
+      },
+      {
+        src: "/products/canon-eos-850d/g2.jpg",
+        alt: "Back of the Canon EOS 850D showing the screen and controls",
+      },
+      {
+        src: "/products/canon-eos-850d/g3.jpg",
+        alt: "Top and back of the Canon EOS 850D",
+      },
+    ],
+    stats: [
+      { value: "24.1MP", label: "APS-C sensor" },
+      { value: "45-point", label: "Viewfinder autofocus" },
+      { value: "7fps", label: "Burst" },
+      { value: "4K", label: "Video" },
+    ],
+    highlights: [
+      {
+        title: "45-point autofocus",
+        body: "45 autofocus points in the viewfinder lock on fast and follow moving subjects.",
+        image: "/products/canon-eos-850d/h1.jpg",
+      },
+      {
+        title: "Flip-out touch screen",
+        body: "The 3-inch screen turns to face you for vlogs, and you can tap to focus.",
+        image: "/products/canon-eos-850d/h2.jpg",
+      },
+      {
+        title: "More controls",
+        body: "A rear dial and extra buttons make it quicker to change settings than on beginner models.",
+        image: "/products/canon-eos-850d/h3.jpg",
+      },
+      {
+        title: "4K video",
+        body: "Record 4K or Full HD for clips and vlogs.",
+        image: "/products/canon-eos-850d/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Kids, pets and sport",
+        body: "7fps burst and 45-point autofocus.",
+      },
+      {
+        title: "Growing photographers",
+        body: "More control than a beginner camera.",
+      },
+      {
+        title: "Content creators",
+        body: "Flip screen and 4K video.",
+      },
+      {
+        title: "Events",
+        body: "Reliable autofocus in busy rooms.",
+      },
+    ],
+    notFor:
+      "4K video on the 850D is cropped, and it has a single card slot. For low light and full-frame background blur, look at the EOS 6D Mark II.",
+    specs: [
+      { label: "Sensor", value: "24.1MP APS-C CMOS" },
+      { label: "Processor", value: "DIGIC 8" },
+      { label: "Lens mount", value: "Canon EF / EF-S" },
+      { label: "Autofocus", value: "45-point (viewfinder); Dual Pixel CMOS AF on the screen" },
+      { label: "Burst", value: "Up to 7fps (viewfinder)" },
+      { label: "Video", value: "4K (cropped); Full HD" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Viewfinder", value: "Optical, pentamirror" },
+      { label: "Connectivity", value: "Wi-Fi and Bluetooth" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Battery", value: "Canon LP-E17" },
+    ],
+    specsNote:
+      "Photos: Dinkun Chen, 昼落ち, Wikimedia Commons, CC BY-SA 4.0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "The 18-55mm kit is light and good for most everyday shots. The 18-135mm kit zooms further, so it's better for events, sport and travel with just one lens.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 850D takes Canon EF and EF-S lenses directly, with no adapter.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 850D uses the Canon LP-E17 (₦121,400). It's a small battery, so a spare helps on long shoots and when filming video.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-18-55",
+        name: "Canon EOS 850D 18-55mm STM kit",
+        price: 1_347_000,
+        includes: [
+          "Canon EOS 850D body",
+          "Canon EF-S 18-55mm f/4-5.6 IS STM lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-18-135",
+        name: "Canon EOS 850D 18-135mm USM kit",
+        price: 1_736_700,
+        includes: [
+          "Canon EOS 850D body",
+          "Canon EF-S 18-135mm f/3.5-5.6 IS USM lens",
+          "LP-E17 battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-6d-mark-ii",
+    brand: "Canon",
+    name: "Canon EOS 6D Mark II",
+    category: "Cameras",
+    tagline: "Affordable full-frame DSLR with a flip screen",
+    headline: "Full-frame photos at a friendly price.",
+    summary:
+      "The EOS 6D Mark II is one of Canon's most affordable full-frame DSLRs. Its 26.2MP sensor gives clean low-light photos and soft, blurred backgrounds. It has 45-point autofocus, 6.5fps burst and a flip-out touch screen, which is rare on a full-frame DSLR. It's a popular choice for weddings, portraits and events.",
+    image: "/products/canon-eos-6d-mark-ii/main.jpg",
+    hero: "/products/canon-eos-6d-mark-ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-6d-mark-ii/main.jpg",
+        alt: "Canon EOS 6D Mark II with an EF 50mm f/1.2L lens",
+      },
+      {
+        src: "/products/canon-eos-6d-mark-ii/g1.jpg",
+        alt: "Canon EOS 6D Mark II with the EF 24-105mm f/4L IS II lens",
+      },
+      {
+        src: "/products/canon-eos-6d-mark-ii/g2.jpg",
+        alt: "Canon EOS 6D and EOS 6D Mark II side by side",
+      },
+      {
+        src: "/products/canon-eos-6d-mark-ii/g3.jpg",
+        alt: "Side of the Canon EOS 6D Mark II box",
+      },
+    ],
+    stats: [
+      { value: "26.2MP", label: "Full-frame sensor" },
+      { value: "45-point", label: "Viewfinder autofocus" },
+      { value: "6.5fps", label: "Burst" },
+      { value: "Flip", label: "Touch screen" },
+    ],
+    highlights: [
+      {
+        title: "Full-frame sensor",
+        body: "The 26.2MP full-frame sensor gives clean photos in dim halls and churches, with soft, blurred backgrounds.",
+        image: "/products/canon-eos-6d-mark-ii/h1.jpg",
+      },
+      {
+        title: "Great with fast primes",
+        body: "Pair it with a fast lens like a 50mm for portraits with creamy backgrounds.",
+        image: "/products/canon-eos-6d-mark-ii/h2.jpg",
+      },
+      {
+        title: "Better autofocus",
+        body: "45 autofocus points in the viewfinder, a big step up from the original 6D's 11 points.",
+        image: "/products/canon-eos-6d-mark-ii/h3.jpg",
+      },
+      {
+        title: "Flip-out touch screen",
+        body: "Shoot from low or high angles, and tap the screen to focus.",
+        image: "/products/canon-eos-6d-mark-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Weddings and events",
+        body: "Clean low-light photos at a fair price.",
+      },
+      {
+        title: "Portraits",
+        body: "Full-frame background blur.",
+      },
+      {
+        title: "First full-frame camera",
+        body: "A big step up from a crop-sensor DSLR.",
+      },
+      {
+        title: "Landscapes and travel",
+        body: "Detailed 26MP files.",
+      },
+    ],
+    notFor:
+      "The 6D Mark II records Full HD, not 4K, and has a single SD card slot. If you need 4K or two card slots for paid work, look at the EOS 5D Mark IV.",
+    specs: [
+      { label: "Sensor", value: "26.2MP full-frame CMOS" },
+      { label: "Processor", value: "DIGIC 7" },
+      { label: "Lens mount", value: "Canon EF" },
+      { label: "Autofocus", value: "45-point (viewfinder); Dual Pixel CMOS AF on the screen" },
+      { label: "Burst", value: "Up to 6.5fps" },
+      { label: "Video", value: "Full HD" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Viewfinder", value: "Optical, pentaprism" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Battery", value: "Canon LP-E6N" },
+    ],
+    specsNote:
+      "Photos: Dinkun Chen, 根川大橋, CC BY-SA 4.0; Rakoon, CC0; Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "The 24-70mm f/4L kit gives you a sharp, all-round zoom for weddings and events. Buy the body only if you already have Canon EF lenses.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 6D Mark II takes Canon EF lenses directly. EF-S lenses made for crop cameras don't fit.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 6D Mark II comes with the LP-E6N. The newer Canon LP-E6NH (₦221,500) fits and works in its place, with a little more power.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS 6D Mark II body",
+        price: 2_178_600,
+        includes: [
+          "Canon EOS 6D Mark II body",
+          "LP-E6N battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-70",
+        name: "Canon EOS 6D Mark II 24-70mm F4L kit",
+        price: 2_400_000,
+        includes: [
+          "Canon EOS 6D Mark II body",
+          "Canon EF 24-70mm f/4L IS USM lens",
+          "LP-E6N battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-5d-mark-iv",
+    brand: "Canon",
+    name: "Canon EOS 5D Mark IV",
+    category: "Cameras",
+    tagline: "Pro full-frame DSLR for photos and 4K video",
+    headline: "The workhorse full-frame DSLR.",
+    summary:
+      "The EOS 5D Mark IV is a pro full-frame DSLR used by wedding, portrait and commercial photographers. It has a 30.4MP sensor, 61-point autofocus, 7fps burst and 4K video. Two card slots (CF and SD) let you back up every shot as you take it. It's tough and built for long working days.",
+    image: "/products/canon-eos-5d-mark-iv/main.jpg",
+    hero: "/products/canon-eos-5d-mark-iv/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-5d-mark-iv/main.jpg",
+        alt: "Canon EOS 5D Mark IV with the EF 24-105mm f/4L lens and hood",
+      },
+      {
+        src: "/products/canon-eos-5d-mark-iv/g1.jpg",
+        alt: "Front of the Canon EOS 5D Mark IV with the body cap on",
+      },
+      {
+        src: "/products/canon-eos-5d-mark-iv/g2.jpg",
+        alt: "Back of the Canon EOS 5D Mark IV showing the screen and controls",
+      },
+      {
+        src: "/products/canon-eos-5d-mark-iv/g3.jpg",
+        alt: "Back of the Canon EOS 5D Mark IV with the menu on screen",
+      },
+    ],
+    stats: [
+      { value: "30.4MP", label: "Full-frame sensor" },
+      { value: "61-point", label: "Autofocus" },
+      { value: "7fps", label: "Burst" },
+      { value: "4K", label: "Video" },
+    ],
+    highlights: [
+      {
+        title: "30.4MP full frame",
+        body: "Lots of detail for large prints and cropping, with clean results in low light.",
+        image: "/products/canon-eos-5d-mark-iv/h1.jpg",
+      },
+      {
+        title: "Pro autofocus",
+        body: "61 autofocus points in the viewfinder track moving people well, even in dim light.",
+        image: "/products/canon-eos-5d-mark-iv/h2.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "Record to CF and SD at the same time, so you always have a backup.",
+        image: "/products/canon-eos-5d-mark-iv/h3.jpg",
+      },
+      {
+        title: "Built for work",
+        body: "A tough, pro body made for long wedding days and outdoor shoots.",
+        image: "/products/canon-eos-5d-mark-iv/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Wedding photographers",
+        body: "Two card slots and reliable autofocus.",
+      },
+      {
+        title: "Portrait and studio",
+        body: "30MP detail and true colours.",
+      },
+      {
+        title: "Commercial work",
+        body: "Large, detailed files for print.",
+      },
+      {
+        title: "Photo and video",
+        body: "4K video as well as stills.",
+      },
+    ],
+    notFor:
+      "4K on the 5D Mark IV is cropped and the screen doesn't flip out. If you mostly shoot video or vlogs, a mirrorless camera is a better fit.",
+    specs: [
+      { label: "Sensor", value: "30.4MP full-frame CMOS" },
+      { label: "Processor", value: "DIGIC 6+" },
+      { label: "Lens mount", value: "Canon EF" },
+      { label: "Autofocus", value: "61-point (viewfinder); Dual Pixel CMOS AF on the screen" },
+      { label: "Burst", value: "Up to 7fps" },
+      { label: "Video", value: "4K (DCI) up to 30p, cropped" },
+      { label: "Screen", value: "3.2-inch fixed touch screen" },
+      { label: "Viewfinder", value: "Optical, pentaprism" },
+      { label: "Card slots", value: "1 x CF and 1 x SD" },
+      { label: "Battery", value: "Canon LP-E6N" },
+    ],
+    specsNote:
+      "Photos: Uwe Aranas, CC BY-SA 3.0; C.Stadler/Bwag, Trung.tnvn, 根川孝太郎, Ansgar Koreng, Dinkun Chen, CC BY-SA 4.0; Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "The 24-70mm f/4L kit is a sharp, compact zoom for events. The 24-105mm kit reaches further, which helps for portraits and ceremonies. Buy the body only if you already have Canon EF lenses.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 5D Mark IV takes Canon EF lenses directly. EF-S lenses made for crop cameras don't fit.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 5D Mark IV comes with the LP-E6N. The newer Canon LP-E6NH (₦221,500) fits and works in its place, with a little more power.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS 5D Mark IV body",
+        price: 2_220_250,
+        includes: [
+          "Canon EOS 5D Mark IV body",
+          "LP-E6N battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-70",
+        name: "Canon EOS 5D Mark IV 24-70mm F4L kit",
+        price: 3_500_000,
+        includes: [
+          "Canon EOS 5D Mark IV body",
+          "Canon EF 24-70mm f/4L IS USM lens",
+          "LP-E6N battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-24-105",
+        name: "Canon EOS 5D Mark IV 24-105mm kit",
+        price: 3_900_000,
+        includes: [
+          "Canon EOS 5D Mark IV body",
+          "Canon EF 24-105mm f/4L lens (exact version confirmed when you order)",
+          "LP-E6N battery, charger, strap and caps (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-1d-x-mark-ii",
+    brand: "Canon",
+    name: "Canon EOS-1D X Mark II",
+    category: "Cameras",
+    tagline: "Pro sports DSLR with 14fps and 4K 60p",
+    headline: "Built for sport, news and wildlife.",
+    summary:
+      "The EOS-1D X Mark II is a professional DSLR made for sport, news and wildlife. It shoots up to 14fps through the viewfinder, has 61-point autofocus and records 4K at up to 60p. The body has a built-in vertical grip and is made to keep working in tough conditions.",
+    image: "/products/canon-eos-1d-x-mark-ii/main.jpg",
+    hero: "/products/canon-eos-1d-x-mark-ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-1d-x-mark-ii/main.jpg",
+        alt: "Front of the Canon EOS-1D X Mark II body",
+      },
+      {
+        src: "/products/canon-eos-1d-x-mark-ii/g1.jpg",
+        alt: "Canon EOS-1D X Mark II with a lens on a table",
+      },
+      {
+        src: "/products/canon-eos-1d-x-mark-ii/g2.jpg",
+        alt: "Canon EOS-1D X Mark II on a tripod with a filter holder",
+      },
+      {
+        src: "/products/canon-eos-1d-x-mark-ii/g3.jpg",
+        alt: "Photographer shooting low on the grass with the Canon EOS-1D X Mark II",
+      },
+    ],
+    stats: [
+      { value: "20.2MP", label: "Full-frame sensor" },
+      { value: "14fps", label: "Viewfinder burst" },
+      { value: "4K 60p", label: "Video" },
+      { value: "61-point", label: "Autofocus" },
+    ],
+    highlights: [
+      {
+        title: "14fps burst",
+        body: "Up to 14fps with the viewfinder, and 16fps in Live View, so you catch the key moment.",
+        image: "/products/canon-eos-1d-x-mark-ii/h1.jpg",
+      },
+      {
+        title: "Pro autofocus",
+        body: "61 autofocus points track fast players, birds and cars across the frame.",
+        image: "/products/canon-eos-1d-x-mark-ii/h2.jpg",
+      },
+      {
+        title: "4K 60p video",
+        body: "Record 4K at up to 60p, saved to a fast CFast card.",
+        image: "/products/canon-eos-1d-x-mark-ii/h3.jpg",
+      },
+      {
+        title: "Tough body",
+        body: "A pro body with a built-in vertical grip, made for years of hard use.",
+        image: "/products/canon-eos-1d-x-mark-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Sports photographers",
+        body: "14fps and fast, reliable autofocus.",
+      },
+      {
+        title: "Wildlife",
+        body: "Tracks birds and animals in action.",
+      },
+      {
+        title: "News and press",
+        body: "Tough enough for any assignment.",
+      },
+      {
+        title: "Event coverage",
+        body: "Built for long working days.",
+      },
+    ],
+    notFor:
+      "The 1D X Mark II is big and heavy, and needs costly CFast cards for its fastest modes. For weddings and portraits, the EOS 5D Mark IV gives more resolution in a lighter body.",
+    specs: [
+      { label: "Sensor", value: "20.2MP full-frame CMOS" },
+      { label: "Processor", value: "Dual DIGIC 6+" },
+      { label: "Lens mount", value: "Canon EF" },
+      { label: "Autofocus", value: "61-point (viewfinder)" },
+      { label: "Burst", value: "Up to 14fps (viewfinder), 16fps in Live View" },
+      { label: "Video", value: "4K up to 60p" },
+      { label: "Viewfinder", value: "Optical, pentaprism" },
+      { label: "Card slots", value: "1 x CFast and 1 x CF" },
+      { label: "Battery", value: "Canon LP-E19" },
+    ],
+    specsNote:
+      "Photos: Katie Chan, Harrison Jones, Wikimedia Commons, CC BY-SA 4.0. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "We sell the 1D X Mark II as body only. Most buyers pair it with fast EF telephoto or zoom lenses they already own.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 1D X Mark II takes Canon EF lenses directly. EF-S lenses made for crop cameras don't fit.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 1D X Mark II uses the Canon LP-E19. Message us to check if we have one in stock.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS-1D X Mark II body",
+        price: 6_800_000,
+        includes: [
+          "Canon EOS-1D X Mark II body",
+          "LP-E19 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-1d-x-mark-iii",
+    brand: "Canon",
+    name: "Canon EOS-1D X Mark III",
+    category: "Cameras",
+    tagline: "Canon's flagship pro DSLR",
+    headline: "Canon's fastest, toughest DSLR.",
+    summary:
+      "The EOS-1D X Mark III is Canon's top professional DSLR, made for sport, wildlife and news. It shoots up to 16fps with the viewfinder and 20fps in Live View, with a 191-point autofocus sensor. It records 5.5K RAW and 10-bit 4K video, and saves to two fast CFexpress cards.",
+    image: "/products/canon-eos-1d-x-mark-iii/main.jpg",
+    hero: "/products/canon-eos-1d-x-mark-iii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/canon-eos-1d-x-mark-iii/main.jpg",
+        alt: "Canon EOS-1D X Mark III body, front angle",
+      },
+      {
+        src: "/products/canon-eos-1d-x-mark-iii/g1.jpg",
+        alt: "Front of the Canon EOS-1D X Mark III body",
+      },
+      {
+        src: "/products/canon-eos-1d-x-mark-iii/g2.jpg",
+        alt: "Back of the Canon EOS-1D X Mark III showing the screen and controls",
+      },
+      {
+        src: "/products/canon-eos-1d-x-mark-iii/g3.jpg",
+        alt: "Two CFexpress card slots on the Canon EOS-1D X Mark III",
+      },
+    ],
+    stats: [
+      { value: "20.1MP", label: "Full-frame sensor" },
+      { value: "16fps", label: "Viewfinder burst" },
+      { value: "20fps", label: "Live View burst" },
+      { value: "5.5K", label: "RAW video" },
+    ],
+    highlights: [
+      {
+        title: "Up to 20fps",
+        body: "Shoot 16fps with the viewfinder or 20fps in Live View, so you don't miss the winning moment.",
+        image: "/products/canon-eos-1d-x-mark-iii/h1.jpg",
+      },
+      {
+        title: "191-point autofocus",
+        body: "The viewfinder autofocus has 191 points and tracks fast subjects across the frame.",
+        image: "/products/canon-eos-1d-x-mark-iii/h2.jpg",
+      },
+      {
+        title: "5.5K RAW and 4K video",
+        body: "Record 5.5K RAW, or 10-bit 4:2:2 Canon Log for grading.",
+        image: "/products/canon-eos-1d-x-mark-iii/h3.jpg",
+      },
+      {
+        title: "Clean in low light",
+        body: "ISO 100 to 102,400 for clean photos in dim stadiums and at night.",
+        image: "/products/canon-eos-1d-x-mark-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Sports photographers",
+        body: "Fast burst and pro autofocus.",
+      },
+      {
+        title: "Wildlife",
+        body: "Tracks birds and animals in action.",
+      },
+      {
+        title: "News and press",
+        body: "Wi-Fi and a tough body.",
+      },
+      {
+        title: "Pro video",
+        body: "5.5K RAW and 10-bit Canon Log.",
+      },
+    ],
+    notFor:
+      "The 1D X Mark III is big, heavy (about 1440g) and expensive, and needs CFexpress cards. For weddings and portraits, the EOS 5D Mark IV costs far less and has more megapixels.",
+    specs: [
+      { label: "Sensor", value: "20.1MP full-frame CMOS" },
+      { label: "Processor", value: "DIGIC X" },
+      { label: "Lens mount", value: "Canon EF" },
+      { label: "Autofocus", value: "191-point (viewfinder)" },
+      { label: "Burst", value: "Up to 16fps (viewfinder), 20fps in Live View" },
+      { label: "Video", value: "5.5K RAW; 4K with 10-bit 4:2:2 Canon Log" },
+      { label: "Photo formats", value: "RAW, JPEG and 10-bit HEIF" },
+      { label: "ISO", value: "100 to 102,400, expandable to 50 and 819,200" },
+      { label: "Screen", value: "3.2-inch 2.1M-dot touch screen" },
+      { label: "Viewfinder", value: "Optical, 100% coverage" },
+      { label: "Connectivity", value: "Wi-Fi and Bluetooth" },
+      { label: "Card slots", value: "2 x CFexpress" },
+      { label: "Battery", value: "Canon LP-E19" },
+      { label: "Weight", value: "About 1440g with battery and card" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which kit should I buy?",
+        a: "We sell the 1D X Mark III as body only. Most buyers pair it with fast EF telephoto or zoom lenses they already own.",
+      },
+      {
+        q: "Can I use my old Canon EF lenses?",
+        a: "Yes. The 1D X Mark III takes Canon EF lenses directly. EF-S lenses made for crop cameras don't fit.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The 1D X Mark III uses the Canon LP-E19. Message us to check if we have one in stock.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Canon EOS-1D X Mark III body",
+        price: 9_374_600,
+        includes: [
+          "Canon EOS-1D X Mark III body",
+          "LP-E19 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
