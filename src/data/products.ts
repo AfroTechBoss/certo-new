@@ -23578,6 +23578,2408 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "sony-a6400",
+    brand: "Sony",
+    name: "Sony A6400",
+    category: "Cameras",
+    tagline: "Small APS-C camera with fast autofocus and 4K video",
+    headline: "Fast, light and ready for vlogs.",
+    summary:
+      "The A6400 is a small, light camera that is easy to carry all day. Its 24.2MP sensor takes sharp, colourful photos, and its autofocus is very quick at finding and following eyes and faces. It records 4K video, and the screen flips up to face you, so it works well for vlogs and YouTube. It comes with the compact 16-50mm power zoom lens, so you can start shooting the day it arrives.",
+    image: "/products/sony-a6400/main.jpg",
+    hero: "/products/sony-a6400/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a6400/main.jpg",
+        alt: "Sony A6400 with the 16-50mm kit lens, front view",
+      },
+      {
+        src: "/products/sony-a6400/g1.jpg",
+        alt: "Sony A6400 with the 16-50mm kit lens, front three-quarter view",
+      },
+      {
+        src: "/products/sony-a6400/g2.jpg",
+        alt: "Back of the Sony A6400 showing the screen and controls",
+      },
+      {
+        src: "/products/sony-a6400/g3.jpg",
+        alt: "Top of the Sony A6400 with the mode dial",
+      },
+    ],
+    stats: [
+      { value: "24.2MP", label: "APS-C sensor" },
+      { value: "4K 30p", label: "Video" },
+      { value: "11fps", label: "Burst shooting" },
+      { value: "403g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Quick autofocus",
+        body: "Real-time Eye AF and tracking find and follow faces and eyes, in photos and video.",
+        image: "/products/sony-a6400/h1.jpg",
+      },
+      {
+        title: "Flip-up screen",
+        body: "The 3-inch touch screen flips up 180 degrees so you can see yourself while you film.",
+        image: "/products/sony-a6400/h2.jpg",
+      },
+      {
+        title: "Clean 4K video",
+        body: "4K video is sharp and detailed, with a mic input for better sound.",
+        image: "/products/sony-a6400/h3.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "At about 403g with the battery, it fits in a small bag.",
+        image: "/products/sony-a6400/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "YouTubers and vloggers",
+        body: "4K video, a flip-up screen and a mic input.",
+      },
+      {
+        title: "First proper camera",
+        body: "A big step up from a phone, and easy to learn.",
+      },
+      {
+        title: "Travel",
+        body: "Small, light and quick to bring out.",
+      },
+      {
+        title: "Portraits and products",
+        body: "Fast eye autofocus for sharp photos.",
+      },
+    ],
+    notFor:
+      "The A6400 has no in-body stabiliser, so handheld video can look shaky without a stabilised lens or a gimbal. It has no headphone jack, and its small NP-FW50 battery runs down quickly, so carry a spare. For stabilisation and better battery life, look at the A6700.",
+    specs: [
+      { label: "Sensor", value: "24.2MP APS-C Exmor CMOS" },
+      { label: "Processor", value: "BIONZ X" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "425-point phase-detect AF with Real-time Eye AF and Real-time Tracking" },
+      { label: "Video", value: "4K up to 30p; Full HD up to 120p" },
+      { label: "Log and HDR", value: "S-Log2, S-Log3 and HLG" },
+      { label: "Burst", value: "Up to 11fps" },
+      { label: "ISO", value: "100 to 32,000 (expandable to 102,400)" },
+      { label: "Stabilisation", value: "No in-body stabiliser; uses lens OSS" },
+      { label: "Viewfinder", value: "0.39-inch 2.36M-dot OLED" },
+      { label: "Screen", value: "3-inch touch screen, flips up 180 degrees" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Audio", value: "3.5mm mic input (no headphone jack)" },
+      { label: "Battery", value: "Sony NP-FW50" },
+      { label: "Weight", value: "About 403g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Eckhard Henkel, 昼落ち, LRAIEMCOW Har, FBenjr123, Wikimedia Commons, CC BY-SA 3.0 de / CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What lens comes with it?",
+        a: "The Sony E PZ 16-50mm F3.5-5.6 OSS power zoom. It's small, has built-in stabilisation and covers wide to short zoom, which suits vlogs, travel and everyday shooting.",
+      },
+      {
+        q: "Is it good for YouTube?",
+        a: "Yes. It records sharp 4K, the screen flips up so you can see yourself, and it has a mic input. Add a small mic and a spare battery and you're set.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A6400 uses the Sony NP-FW50. It's a small battery, so a spare is a good idea for long shoots. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit-16-50",
+        name: "Sony A6400 with 16-50mm lens",
+        price: 1_500_000,
+        includes: [
+          "Sony A6400 body",
+          "Sony E PZ 16-50mm F3.5-5.6 OSS lens",
+          "NP-FW50 battery, cable, strap and caps (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-zv-e10-ii",
+    brand: "Sony",
+    name: "Sony ZV-E10 II",
+    category: "Cameras",
+    tagline: "Vlogging camera with 4K 60p and a flip-out screen",
+    headline: "Made for creators who film themselves.",
+    summary:
+      "The ZV-E10 II is built for vlogging and content creation. Its 26MP APS-C sensor gives clean, sharp 4K video at up to 60p, with 10-bit colour for easier editing. The screen flips out to face you, the built-in mic picks up clear voice, and it uses the big NP-FZ100 battery for long recording sessions. It takes Sony E-mount lenses, so you can change lenses as you grow.",
+    image: "/products/sony-zv-e10-ii/main.jpg",
+    hero: "/products/sony-zv-e10-ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-zv-e10-ii/main.jpg",
+        alt: "Sony ZV-E10 II with the 16-50mm lens, front view",
+      },
+      {
+        src: "/products/sony-zv-e10-ii/g1.jpg",
+        alt: "Back of the Sony ZV-E10 II showing the touch screen",
+      },
+      {
+        src: "/products/sony-zv-e10-ii/g2.jpg",
+        alt: "Top of the Sony ZV-E10 II with the record button and zoom lever",
+      },
+      {
+        src: "/products/sony-zv-e10-ii/g3.jpg",
+        alt: "Sony ZV-E10 II with the screen flipped out to face the front",
+      },
+    ],
+    stats: [
+      { value: "26MP", label: "APS-C sensor" },
+      { value: "4K 60p", label: "10-bit 4:2:2" },
+      { value: "NP-FZ100", label: "Long-life battery" },
+      { value: "377g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Built for selfies",
+        body: "Hold it out with a grip and see yourself on the flip-out screen while you talk to camera.",
+        image: "/products/sony-zv-e10-ii/h1.jpg",
+      },
+      {
+        title: "Bright, clean video",
+        body: "The 26MP sensor gives sharp 4K and handles dim rooms well.",
+        image: "/products/sony-zv-e10-ii/h2.jpg",
+      },
+      {
+        title: "Clear voice",
+        body: "The built-in three-capsule mic and wind screen pick up your voice clearly. There are mic and headphone jacks too.",
+        image: "/products/sony-zv-e10-ii/h3.jpg",
+      },
+      {
+        title: "Lasts longer",
+        body: "The large NP-FZ100 battery records far longer than the first ZV-E10.",
+        image: "/products/sony-zv-e10-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Vloggers and YouTubers",
+        body: "Flip screen, good mic and 4K 60p.",
+      },
+      {
+        title: "TikTok and Reels creators",
+        body: "Vertical video and easy phone transfer.",
+      },
+      {
+        title: "Small businesses",
+        body: "Product videos and talking-head clips.",
+      },
+      {
+        title: "Live streaming",
+        body: "Works as a webcam over USB-C.",
+      },
+    ],
+    notFor:
+      "The ZV-E10 II has no viewfinder and no in-body stabiliser. It uses electronic stabilisation for video, which crops the picture a little. For walking shots, use a stabilised lens or a gimbal. If you mainly take photos, a camera with a viewfinder such as the A6700 will suit you better.",
+    specs: [
+      { label: "Sensor", value: "26MP APS-C Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "759-point phase-detect AF with Real-time Tracking and eye detection" },
+      { label: "Video", value: "4K up to 60p, 10-bit 4:2:2; Full HD up to 120p" },
+      { label: "Log and colour", value: "S-Log3 and S-Cinetone" },
+      { label: "Burst", value: "Up to 11fps" },
+      { label: "ISO", value: "100 to 32,000 (expandable to 102,400 for photos)" },
+      { label: "Stabilisation", value: "No in-body stabiliser; Active Mode electronic stabilisation for video" },
+      { label: "Viewfinder", value: "None" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slot", value: "1 x SD" },
+      { label: "Audio", value: "Built-in three-capsule mic with wind screen; 3.5mm mic and headphone jacks" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 377g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Sony; PJ, Wikimedia Commons, CC BY 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "It's sold as a body or with the 16-50mm power zoom, depending on stock. Message us and we'll confirm which one you'll get before you pay.",
+      },
+      {
+        q: "How is it different from the first ZV-E10?",
+        a: "The II has a newer 26MP sensor, 4K at up to 60p, 10-bit colour, a bigger NP-FZ100 battery and a better cooling design for longer recording.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The ZV-E10 II uses the Sony NP-FZ100. It's the same battery as the A7 IV and FX30. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Sony ZV-E10 II",
+        price: 1_600_000,
+        includes: [
+          "Sony ZV-E10 II (body or 16-50mm kit; confirmed when you order)",
+          "NP-FZ100 battery, cable, wind screen and cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a7-iii",
+    brand: "Sony",
+    name: "Sony A7 III",
+    category: "Cameras",
+    tagline: "Proven full-frame camera for photos and 4K video",
+    headline: "The full-frame workhorse.",
+    summary:
+      "The A7 III is one of the most popular full-frame cameras ever made, and it's still a great buy. Its 24.2MP sensor gives clean photos in low light, with soft backgrounds and rich colour. It has in-body stabilisation, fast eye autofocus, two SD card slots and a battery that lasts all day. It's a reliable choice for weddings, events and portraits, and a solid first full-frame camera.",
+    image: "/products/sony-a7-iii/main.jpg",
+    hero: "/products/sony-a7-iii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a7-iii/main.jpg",
+        alt: "Sony A7 III body with the body cap, front view",
+      },
+      {
+        src: "/products/sony-a7-iii/g1.jpg",
+        alt: "Sony A7 III front view showing the lens mount",
+      },
+      {
+        src: "/products/sony-a7-iii/g2.jpg",
+        alt: "Back of the Sony A7 III showing the screen and controls",
+      },
+      {
+        src: "/products/sony-a7-iii/g3.jpg",
+        alt: "Top of the Sony A7 III with the dials",
+      },
+    ],
+    stats: [
+      { value: "24.2MP", label: "Full-frame sensor" },
+      { value: "4K 30p", label: "Video" },
+      { value: "10fps", label: "Burst shooting" },
+      { value: "650g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Full-frame sensor",
+        body: "Clean images in dim halls and at night, with soft, blurred backgrounds.",
+        image: "/products/sony-a7-iii/h1.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "5-axis in-body stabilisation helps keep photos and video sharp with any lens.",
+        image: "/products/sony-a7-iii/h2.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "Record to both cards at once so you always have a backup of a wedding or event.",
+        image: "/products/sony-a7-iii/h3.jpg",
+      },
+      {
+        title: "All-day battery",
+        body: "The NP-FZ100 battery is rated for about 710 shots per charge.",
+        image: "/products/sony-a7-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Weddings and events",
+        body: "Low-light quality, dual cards and long battery life.",
+      },
+      {
+        title: "Portraits",
+        body: "Eye autofocus and full-frame background blur.",
+      },
+      {
+        title: "First full-frame camera",
+        body: "A proven body at a good price.",
+      },
+      {
+        title: "Video beginners",
+        body: "4K with S-Log and a stabilised body.",
+      },
+    ],
+    notFor:
+      "The A7 III records 8-bit video, with a small crop in 4K 30p, and its screen tilts but does not flip to the front. If you film yourself or need 10-bit colour, look at the A7 IV.",
+    specs: [
+      { label: "Sensor", value: "24.2MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ X" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "693-point phase-detect AF with Eye AF" },
+      { label: "Video", value: "4K up to 30p (full width at 24p); Full HD up to 120p" },
+      { label: "Log and HDR", value: "S-Log2, S-Log3 and HLG" },
+      { label: "Burst", value: "Up to 10fps" },
+      { label: "ISO", value: "100 to 51,200 (expandable to 50 to 204,800)" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 5 stops" },
+      { label: "Viewfinder", value: "0.5-inch 2.36M-dot OLED" },
+      { label: "Screen", value: "3-inch tilting touch screen" },
+      { label: "Card slot", value: "2 x SD (one UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 650g with battery and card" },
+    ],
+    specsNote:
+      "Photos: 昼落ち, Amitabha Gupta, HellcatSRT, RamaGaspar, Wikimedia Commons, CC BY-SA 4.0 / CC BY 4.0 / CC0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No, this is the body only. It takes any Sony E-mount lens. Message us if you'd like a lens added to your order.",
+      },
+      {
+        q: "Should I get the A7 III or the A7 IV?",
+        a: "The A7 III is the better value for photos. The A7 IV has more megapixels, 10-bit video, a flip-out screen and newer autofocus, which matter more for video and vlogging.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A7 III uses the Sony NP-FZ100. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Sony A7 III body",
+        price: 2_000_000,
+        includes: [
+          "Sony A7 III body",
+          "NP-FZ100 battery, charger, cable, strap and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a6700",
+    brand: "Sony",
+    name: "Sony A6700",
+    category: "Cameras",
+    tagline: "Advanced APS-C camera with AI autofocus and 4K 120p",
+    headline: "Big features in a small body.",
+    summary:
+      "The A6700 packs many of Sony's best full-frame features into a small APS-C body. Its 26MP sensor and AI-based autofocus recognise people, animals, birds, insects and vehicles and stay locked on. It has in-body stabilisation, a flip-out screen and 10-bit 4K video at up to 120p for smooth slow motion. It comes with a Sony kit lens, so it's ready for photos and video straight away.",
+    image: "/products/sony-a6700/main.jpg",
+    hero: "/products/sony-a6700/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a6700/main.jpg",
+        alt: "Sony A6700 with the 18-135mm lens, front view",
+      },
+      {
+        src: "/products/sony-a6700/g1.jpg",
+        alt: "Front of the Sony A6700 with the body cap",
+      },
+      {
+        src: "/products/sony-a6700/g2.jpg",
+        alt: "Back of the Sony A6700 showing the screen and controls",
+      },
+      {
+        src: "/products/sony-a6700/g3.jpg",
+        alt: "Top of the Sony A6700 with the dials and hot shoe",
+      },
+    ],
+    stats: [
+      { value: "26MP", label: "APS-C sensor" },
+      { value: "4K 120p", label: "10-bit 4:2:2" },
+      { value: "5 stops", label: "In-body stabilisation" },
+      { value: "493g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "AI autofocus",
+        body: "A dedicated AI chip recognises people, animals, birds, insects and vehicles and follows them.",
+        image: "/products/sony-a6700/h1.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The 3-inch vari-angle touch screen faces you for vlogs and turns for low and high angles.",
+        image: "/products/sony-a6700/h2.jpg",
+      },
+      {
+        title: "Steady footage",
+        body: "5-axis in-body stabilisation smooths handheld photos and video.",
+        image: "/products/sony-a6700/h3.jpg",
+      },
+      {
+        title: "Slow motion",
+        body: "Record 4K at up to 120p and slow it down in editing.",
+        image: "/products/sony-a6700/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Hybrid creators",
+        body: "Strong photos and pro-level video in one small body.",
+      },
+      {
+        title: "Wildlife and sports",
+        body: "AI tracking and 11fps bursts.",
+      },
+      {
+        title: "Vloggers",
+        body: "Flip screen, stabilisation and mic and headphone jacks.",
+      },
+      {
+        title: "Travel",
+        body: "Light, with a big battery.",
+      },
+    ],
+    notFor:
+      "The A6700 has a single card slot and a smaller APS-C sensor. If you shoot weddings and need two card slots or the best low-light quality, look at the full-frame A7 IV.",
+    specs: [
+      { label: "Sensor", value: "26MP APS-C Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR with AI processing unit" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "759-point phase-detect AF with AI subject recognition" },
+      { label: "Video", value: "4K up to 60p from 6K; 4K 120p (cropped); 10-bit 4:2:2" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone and HLG" },
+      { label: "Burst", value: "Up to 11fps" },
+      { label: "ISO", value: "100 to 32,000 (expandable to 102,400 for photos)" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 5 stops" },
+      { label: "Viewfinder", value: "0.39-inch 2.36M-dot OLED" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slot", value: "1 x SD (UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 493g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Tsungam, Henry Söderlund, 昼落ち, Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which lens comes with it?",
+        a: "A Sony kit lens: the E PZ 16-50mm or the E 18-135mm, depending on stock. We'll confirm which one before you pay. The 18-135mm gives you much more zoom.",
+      },
+      {
+        q: "Is it good for video?",
+        a: "Yes. It records 10-bit 4K at up to 120p with S-Log3 and S-Cinetone, has in-body stabilisation and a flip-out screen.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A6700 uses the Sony NP-FZ100. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "kit",
+        name: "Sony A6700 with lens",
+        price: 2_600_000,
+        includes: [
+          "Sony A6700 body",
+          "Sony kit lens (E PZ 16-50mm or E 18-135mm, depending on stock; confirmed when you order)",
+          "NP-FZ100 battery, cable, strap and caps (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-fx30",
+    brand: "Sony",
+    name: "Sony FX30",
+    category: "Cameras",
+    tagline: "Compact Cinema Line camera for affordable filmmaking",
+    headline: "Cinema features at a creator price.",
+    summary:
+      "The FX30 is Sony's most affordable Cinema Line camera. It uses a 26MP Super 35 (APS-C) sensor to record sharp 10-bit 4K at up to 120p, with S-Log3, S-Cinetone and dual base ISO for clean footage in low light. A built-in fan lets it record for long periods without overheating, and the standard kit includes an XLR handle for pro audio. It's a strong choice for short films, music videos, weddings and YouTube.",
+    image: "/products/sony-fx30/main.jpg",
+    hero: "/products/sony-fx30/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-fx30/main.jpg",
+        alt: "Sony FX30 Cinema Line camera, front view",
+      },
+      {
+        src: "/products/sony-fx30/g1.jpg",
+        alt: "Back of the Sony FX30 showing the screen",
+      },
+      {
+        src: "/products/sony-fx30/g2.jpg",
+        alt: "Sony FX30 zoom lever and controls up close",
+      },
+      {
+        src: "/products/sony-fx30/g3.jpg",
+        alt: "Sony FX30 rigged with the screen flipped out",
+      },
+    ],
+    stats: [
+      { value: "26MP", label: "Super 35 sensor" },
+      { value: "4K 120p", label: "10-bit 4:2:2" },
+      { value: "800/2500", label: "Dual base ISO" },
+      { value: "Fan", label: "For long recording" },
+    ],
+    highlights: [
+      {
+        title: "Cinema look",
+        body: "S-Cinetone gives pleasing skin tones straight out of the camera, and S-Log3 gives room to grade.",
+        image: "/products/sony-fx30/h1.jpg",
+      },
+      {
+        title: "Clean in low light",
+        body: "Dual base ISO keeps noise low when you film in dim rooms and at night.",
+        image: "/products/sony-fx30/h2.jpg",
+      },
+      {
+        title: "Records for hours",
+        body: "A built-in cooling fan stops it overheating on long takes.",
+        image: "/products/sony-fx30/h3.jpg",
+      },
+      {
+        title: "Rig-ready body",
+        body: "Threaded mounting points let you add a handle, mic, monitor or cage without a cage.",
+        image: "/products/sony-fx30/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Short films and music videos",
+        body: "Cinema colour and 4K 120p slow motion.",
+      },
+      {
+        title: "Weddings and events",
+        body: "Long recording and pro audio.",
+      },
+      {
+        title: "YouTubers moving up",
+        body: "A step into cinema cameras.",
+      },
+      {
+        title: "Church and live production",
+        body: "Reliable, cool-running video.",
+      },
+    ],
+    notFor:
+      "The FX30 has no viewfinder and no mechanical shutter, so it's not the best choice if you mostly take photos. For a hybrid photo and video camera, look at the A6700 or A7 IV.",
+    specs: [
+      { label: "Sensor", value: "26MP Super 35 (APS-C) Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "Fast Hybrid AF with Real-time Tracking and eye detection" },
+      { label: "Video", value: "4K up to 60p from 6K; 4K 120p (cropped); 10-bit 4:2:2, All-Intra" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone, Cine EI and user LUTs" },
+      { label: "Base ISO", value: "Dual base ISO 800 and 2500 (S-Log3)" },
+      { label: "Stabilisation", value: "5-axis in-body with Active Mode" },
+      { label: "Viewfinder", value: "None" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type A / SD" },
+      { label: "Audio", value: "3.5mm mic and headphone jacks; XLR handle adds two XLR inputs" },
+      { label: "Cooling", value: "Built-in fan" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 646g with battery and card (body)" },
+    ],
+    specsNote:
+      "Photos: Henry Söderlund, Solomon203, Macflies, Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with the XLR handle?",
+        a: "The standard FX30 kit includes the XLR handle. The FX30B version is body only. We'll confirm which one you'll get before you pay.",
+      },
+      {
+        q: "Can it take photos?",
+        a: "Yes, it takes 26MP stills, but it's built for video. It has no viewfinder or mechanical shutter.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The FX30 uses the Sony NP-FZ100. For long shoots, carry two. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Sony FX30",
+        price: 2_700_000,
+        includes: [
+          "Sony FX30 body",
+          "XLR handle unit on the standard kit; FX30B is body only (confirmed when you order)",
+          "NP-FZ100 battery, cable and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a7-iv",
+    brand: "Sony",
+    name: "Sony A7 IV",
+    category: "Cameras",
+    tagline: "33MP full-frame hybrid for photos and 10-bit 4K video",
+    headline: "The all-rounder for photo and video.",
+    summary:
+      "The A7 IV is Sony's do-it-all full-frame camera. Its 33MP sensor gives detailed, clean photos, and its autofocus tracks eyes on people, animals and birds. For video, it records 10-bit 4K with S-Log3 and S-Cinetone, and the screen flips out for vlogs. It has in-body stabilisation, two card slots and a long-life battery. Buy the body alone, or with the FE 28-70mm kit lens.",
+    image: "/products/sony-a7-iv/main.jpg",
+    hero: "/products/sony-a7-iv/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a7-iv/main.jpg",
+        alt: "Sony A7 IV body, front view",
+      },
+      {
+        src: "/products/sony-a7-iv/g1.jpg",
+        alt: "Sony A7 IV with the screen flipped out",
+      },
+      {
+        src: "/products/sony-a7-iv/g2.jpg",
+        alt: "Side of the Sony A7 IV showing the two card slots",
+      },
+      {
+        src: "/products/sony-a7-iv/g3.jpg",
+        alt: "Sony A7 IV with a zoom lens, front three-quarter view",
+      },
+    ],
+    stats: [
+      { value: "33MP", label: "Full-frame sensor" },
+      { value: "4K 60p", label: "10-bit 4:2:2" },
+      { value: "5.5 stops", label: "In-body stabilisation" },
+      { value: "658g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Detailed photos",
+        body: "The 33MP sensor gives room to crop and prints large, with clean results in low light.",
+        image: "/products/sony-a7-iv/h1.jpg",
+      },
+      {
+        title: "Ready for any job",
+        body: "Built for long wedding and event days, with a strong grip and weather-sealed body.",
+        image: "/products/sony-a7-iv/h2.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "One CFexpress Type A / SD slot and one SD slot, so you can back up as you shoot.",
+        image: "/products/sony-a7-iv/h3.jpg",
+      },
+      {
+        title: "Flip-out screen",
+        body: "The 3-inch vari-angle screen faces you for vlogs and turns for tricky angles.",
+        image: "/products/sony-a7-iv/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Weddings and events",
+        body: "Dual cards, eye AF and great low-light quality.",
+      },
+      {
+        title: "Hybrid shooters",
+        body: "Strong photos and 10-bit video in one body.",
+      },
+      {
+        title: "Portraits and fashion",
+        body: "33MP detail and real-time eye tracking.",
+      },
+      {
+        title: "YouTubers",
+        body: "Flip screen, 10-bit colour and long battery life.",
+      },
+    ],
+    notFor:
+      "The A7 IV crops the picture to record 4K at 60p, and its burst speed is 10fps. For fast sports, look at the A1 II. If you mostly shoot video, the FX3 or FX30 cool better on long takes.",
+    specs: [
+      { label: "Sensor", value: "33MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "759-point phase-detect AF with Real-time Eye AF for people, animals and birds" },
+      { label: "Video", value: "4K up to 30p from 7K (full width); 4K 60p (Super 35 crop); 10-bit 4:2:2" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone and HLG" },
+      { label: "Burst", value: "Up to 10fps" },
+      { label: "ISO", value: "100 to 51,200 (expandable to 50 to 204,800)" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 5.5 stops" },
+      { label: "Viewfinder", value: "0.5-inch 3.68M-dot OLED" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slots", value: "1 x CFexpress Type A / SD and 1 x SD" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 658g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Bautsch, Henry Söderlund, Macflies, ROCKY, Solomon203, Wikimedia Commons, CC0 / CC BY 2.0 / CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Body or kit?",
+        a: "Buy the body if you already have Sony E-mount lenses. The kit adds the FE 28-70mm, a light everyday zoom that's a good starting lens.",
+      },
+      {
+        q: "Is it good for video?",
+        a: "Yes. It records 10-bit 4:2:2 4K with S-Log3 and S-Cinetone, has a flip-out screen and in-body stabilisation.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A7 IV uses the Sony NP-FZ100. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Sony A7 IV body",
+        price: 2_900_000,
+        includes: [
+          "Sony A7 IV body",
+          "NP-FZ100 battery, charger, cable, strap and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+      {
+        id: "kit-28-70",
+        name: "Sony A7 IV with lens",
+        price: 3_950_000,
+        includes: [
+          "Sony A7 IV body",
+          "Sony FE 28-70mm F3.5-5.6 OSS lens",
+          "NP-FZ100 battery, charger, cable, strap and caps (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-fx2",
+    brand: "Sony",
+    name: "Sony FX2",
+    category: "Cameras",
+    tagline: "Full-frame Cinema Line camera with a tilting viewfinder",
+    headline: "Cinema video with a real viewfinder.",
+    summary:
+      "The FX2 is a compact full-frame Cinema Line camera. Its 33MP sensor records 10-bit 4K with S-Log3, S-Cinetone and dual base ISO, so footage looks clean and grades well. Unlike most cinema bodies, it has a viewfinder that tilts up, which makes it easy to shoot in bright sun or at waist level. A built-in fan, in-body stabilisation and an optional XLR handle make it ready for long, pro shoots.",
+    image: "/products/sony-fx2/main.jpg",
+    hero: "/products/sony-fx2/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-fx2/main.jpg",
+        alt: "Sony FX2 with a lens, front three-quarter view",
+      },
+      {
+        src: "/products/sony-fx2/g1.jpg",
+        alt: "Back of the Sony FX2 showing the screen and viewfinder",
+      },
+      {
+        src: "/products/sony-fx2/g2.jpg",
+        alt: "Top of the Sony FX2 with a lens attached",
+      },
+      {
+        src: "/products/sony-fx2/g3.jpg",
+        alt: "Left side of the Sony FX2 showing the ports",
+      },
+    ],
+    stats: [
+      { value: "33MP", label: "Full-frame sensor" },
+      { value: "4K 60p", label: "10-bit 4:2:2" },
+      { value: "Tilting", label: "Viewfinder" },
+      { value: "Fan", label: "For long recording" },
+    ],
+    highlights: [
+      {
+        title: "Tilting viewfinder",
+        body: "The viewfinder tilts up, so you can look down into it for low shots or block out bright sun.",
+        image: "/products/sony-fx2/h1.jpg",
+      },
+      {
+        title: "Flip-out touch screen",
+        body: "The 3-inch vari-angle touch screen lets you frame and focus from any angle.",
+        image: "/products/sony-fx2/h2.jpg",
+      },
+      {
+        title: "Pro audio",
+        body: "The XLR handle adds two XLR inputs for pro mics.",
+        image: "/products/sony-fx2/h3.jpg",
+      },
+      {
+        title: "Cinema colour",
+        body: "S-Log3, S-Cinetone and Cine EI give a true cinema workflow.",
+        image: "/products/sony-fx2/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Documentary and run-and-gun",
+        body: "Viewfinder, stabilisation and a small body.",
+      },
+      {
+        title: "Weddings and events",
+        body: "Full-frame look and long recording.",
+      },
+      {
+        title: "Corporate and interviews",
+        body: "XLR audio and reliable colour.",
+      },
+      {
+        title: "Hybrid shooters",
+        body: "Good 33MP stills when you need them.",
+      },
+    ],
+    notFor:
+      "The FX2 crops the picture to record 4K at 60p, and it can't shoot 4K 120p. For full-frame 4K 120p and better low light, look at the FX3.",
+    specs: [
+      { label: "Sensor", value: "33MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR with AI processing unit" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "Phase-detect AF with AI subject recognition" },
+      { label: "Video", value: "4K up to 30p from 7K (full width); 4K 60p (Super 35 crop); 10-bit 4:2:2" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone, Cine EI and user LUTs" },
+      { label: "Base ISO", value: "Dual base ISO 800 and 4000 (S-Log3)" },
+      { label: "Stabilisation", value: "5-axis in-body with Active Mode" },
+      { label: "Viewfinder", value: "3.68M-dot OLED, tilts up to 90 degrees" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type A / SD" },
+      { label: "Audio", value: "3.5mm mic and headphone jacks; XLR handle adds two XLR inputs" },
+      { label: "Cooling", value: "Built-in fan" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 679g (body)" },
+    ],
+    specsNote:
+      "Photos: Sony. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with the XLR handle?",
+        a: "The standard FX2 kit includes the XLR handle. The FX2B version is body only. We'll confirm which one you'll get before you pay.",
+      },
+      {
+        q: "FX2 or FX3?",
+        a: "The FX2 has a tilting viewfinder and more megapixels for stills. The FX3 has no viewfinder, but records full-frame 4K 120p and is better in very low light.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The FX2 uses the Sony NP-FZ100. For long shoots, carry two. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Sony FX2",
+        price: 3_000_000,
+        includes: [
+          "Sony FX2 body",
+          "XLR handle unit on the standard kit; FX2B is body only (confirmed when you order)",
+          "NP-FZ100 battery, cable and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a7r-iii",
+    brand: "Sony",
+    name: "Sony A7R III",
+    category: "Cameras",
+    tagline: "42MP full-frame camera for detailed photos",
+    headline: "High resolution at a great price.",
+    summary:
+      "The A7R III is a high-resolution full-frame camera with a 42.4MP sensor. It captures fine detail for landscapes, portraits, products and prints, while still shooting at up to 10 frames per second. It has in-body stabilisation, two SD card slots, a sharp viewfinder and the long-life NP-FZ100 battery. It's a great-value way into high-megapixel photography.",
+    image: "/products/sony-a7r-iii/main.jpg",
+    hero: "/products/sony-a7r-iii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a7r-iii/main.jpg",
+        alt: "Sony A7R III with a lens, front three-quarter view",
+      },
+      {
+        src: "/products/sony-a7r-iii/g1.jpg",
+        alt: "Sony A7R III body with the strap, front view",
+      },
+      {
+        src: "/products/sony-a7r-iii/g2.jpg",
+        alt: "Back of the Sony A7R III showing the screen and controls",
+      },
+      {
+        src: "/products/sony-a7r-iii/g3.jpg",
+        alt: "Sony A7R III with a zoom lens",
+      },
+    ],
+    stats: [
+      { value: "42.4MP", label: "Full-frame sensor" },
+      { value: "10fps", label: "Burst shooting" },
+      { value: "5.5 stops", label: "In-body stabilisation" },
+      { value: "657g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Fine detail",
+        body: "42.4MP gives you room to crop and make big, sharp prints.",
+        image: "/products/sony-a7r-iii/h1.jpg",
+      },
+      {
+        title: "Fast for its size",
+        body: "Shoots up to 10 frames per second with autofocus tracking.",
+        image: "/products/sony-a7r-iii/h2.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "5-axis stabilisation helps you shoot sharp handheld at slower speeds.",
+        image: "/products/sony-a7r-iii/h3.jpg",
+      },
+      {
+        title: "Two card slots",
+        body: "Back up every shot as you go, or split photos and video.",
+        image: "/products/sony-a7r-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Landscapes and architecture",
+        body: "High detail and wide dynamic range.",
+      },
+      {
+        title: "Portraits and fashion",
+        body: "Sharp files with room to crop.",
+      },
+      {
+        title: "Product photography",
+        body: "Fine detail for catalogues and print.",
+      },
+      {
+        title: "Weddings",
+        body: "Dual cards and a long-life battery.",
+      },
+    ],
+    notFor:
+      "The A7R III records 8-bit video and its screen only tilts. Its autofocus is older than Sony's newer models. For newer AF and 10-bit video, look at the A7 IV or A7R V.",
+    specs: [
+      { label: "Sensor", value: "42.4MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ X" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "399-point phase-detect AF with Eye AF" },
+      { label: "Video", value: "4K up to 30p; Full HD up to 120p" },
+      { label: "Log and HDR", value: "S-Log2, S-Log3 and HLG" },
+      { label: "Burst", value: "Up to 10fps" },
+      { label: "ISO", value: "100 to 32,000 (expandable to 50 to 102,400)" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 5.5 stops" },
+      { label: "Viewfinder", value: "0.5-inch 3.69M-dot OLED" },
+      { label: "Screen", value: "3-inch tilting touch screen" },
+      { label: "Card slots", value: "2 x SD (one UHS-II)" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 657g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Jürgen Matern, A.Savin, John Brighenti, Peachyeung316, Wikimedia Commons, CC BY-SA 4.0 / FAL / CC BY 2.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "It's sold as the body. It takes any Sony E-mount lens. Message us if you'd like a lens added to your order.",
+      },
+      {
+        q: "A7R III or A7 IV?",
+        a: "The A7R III has more megapixels for detailed photos. The A7 IV has newer autofocus, 10-bit video and a flip-out screen, so it's better for video.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A7R III uses the Sony NP-FZ100. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Sony A7R III",
+        price: 3_100_000,
+        includes: [
+          "Sony A7R III body",
+          "NP-FZ100 battery, charger, cable, strap and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a7r-v",
+    brand: "Sony",
+    name: "Sony A7R V",
+    category: "Cameras",
+    tagline: "61MP full-frame camera with AI autofocus",
+    headline: "The most detail, with smart focus.",
+    summary:
+      "The A7R V has a 61MP full-frame sensor for stunning detail, and an AI chip that recognises people, animals, birds, insects and vehicles. Its 8-stop in-body stabilisation keeps handheld shots sharp, and the 4-axis screen tilts and flips for any angle. It also records 8K and 10-bit 4K video. It's built for landscape, fashion, product and commercial photographers who want the best image quality.",
+    image: "/products/sony-a7r-v/main.jpg",
+    hero: "/products/sony-a7r-v/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a7r-v/main.jpg",
+        alt: "Sony A7R V body with the body cap, front view",
+      },
+      {
+        src: "/products/sony-a7r-v/g1.jpg",
+        alt: "Back of the Sony A7R V showing the screen and controls",
+      },
+      {
+        src: "/products/sony-a7r-v/g2.jpg",
+        alt: "Top of the Sony A7R V with the dials",
+      },
+      {
+        src: "/products/sony-a7r-v/g3.jpg",
+        alt: "Side of the Sony A7R V showing the ports",
+      },
+    ],
+    stats: [
+      { value: "61MP", label: "Full-frame sensor" },
+      { value: "8 stops", label: "In-body stabilisation" },
+      { value: "8K 24p", label: "Video" },
+      { value: "723g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "4-axis screen",
+        body: "The 3.2-inch screen tilts up and down and also flips out to the side.",
+        image: "/products/sony-a7r-v/h1.jpg",
+      },
+      {
+        title: "Huge files",
+        body: "61MP lets you crop deep and print very large.",
+        image: "/products/sony-a7r-v/h2.jpg",
+      },
+      {
+        title: "Sharp handheld",
+        body: "Up to 8 stops of stabilisation, so you can shoot slower without a tripod.",
+        image: "/products/sony-a7r-v/h3.jpg",
+      },
+      {
+        title: "AI autofocus",
+        body: "An AI chip recognises and follows people, animals, birds, insects and vehicles.",
+        image: "/products/sony-a7r-v/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Landscapes",
+        body: "Maximum detail and dynamic range.",
+      },
+      {
+        title: "Fashion and portraits",
+        body: "Sharp eyes and room to crop.",
+      },
+      {
+        title: "Product and commercial",
+        body: "Detail for print and big displays.",
+      },
+      {
+        title: "Wildlife with cropping",
+        body: "61MP gives reach without a longer lens.",
+      },
+    ],
+    notFor:
+      "The A7R V's big 61MP files fill cards and hard drives fast, and need a strong computer to edit. If you mostly shoot events or video, the A7 IV gives smaller files and costs less.",
+    specs: [
+      { label: "Sensor", value: "61MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR with AI processing unit" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "693-point phase-detect AF with AI subject recognition" },
+      { label: "Video", value: "8K 24p; 4K up to 60p; 10-bit 4:2:2" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone and HLG" },
+      { label: "Burst", value: "Up to 10fps" },
+      { label: "ISO", value: "100 to 32,000 (expandable to 50 to 102,400)" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 8 stops" },
+      { label: "Viewfinder", value: "0.64-inch 9.44M-dot OLED" },
+      { label: "Screen", value: "3.2-inch 4-axis multi-angle touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type A / SD" },
+      { label: "Audio", value: "3.5mm mic input and headphone output" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 723g with battery and card" },
+    ],
+    specsNote:
+      "Photos: PantheraLeo1359531, 昼落ち, Henry Söderlund, Wikimedia Commons, CC BY 4.0 / CC BY-SA 4.0 / CC BY 2.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "It's sold as the body. It takes any Sony E-mount lens, and sharp G Master lenses get the most out of 61MP. Message us to add a lens.",
+      },
+      {
+        q: "Which memory cards should I use?",
+        a: "CFexpress Type A cards are fastest for bursts and 8K. Fast UHS-II SD cards also work. Message us and we'll suggest cards to add.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A7R V uses the Sony NP-FZ100. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Sony A7R V",
+        price: 4_300_000,
+        includes: [
+          "Sony A7R V body",
+          "NP-FZ100 battery, charger, cable, strap and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a7s-iii",
+    brand: "Sony",
+    name: "Sony A7S III",
+    category: "Cameras",
+    tagline: "Low-light video king with full-frame 4K 120p",
+    headline: "Clean video when the lights go down.",
+    summary:
+      "The A7S III is built for video. Its 12.1MP full-frame sensor has large pixels that stay clean in very low light, and it records full-width 10-bit 4K at up to 120p. It has a sharp 9.44M-dot viewfinder, a flip-out screen, in-body stabilisation and two card slots that take CFexpress Type A or SD. It's a favourite for weddings, events, music videos and documentaries.",
+    image: "/products/sony-a7s-iii/main.jpg",
+    hero: "/products/sony-a7s-iii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a7s-iii/main.jpg",
+        alt: "Sony A7S III with a lens, front three-quarter view",
+      },
+      {
+        src: "/products/sony-a7s-iii/g1.jpg",
+        alt: "Front of the Sony A7S III showing the lens mount",
+      },
+      {
+        src: "/products/sony-a7s-iii/g2.jpg",
+        alt: "Back of the Sony A7S III showing the screen and controls",
+      },
+      {
+        src: "/products/sony-a7s-iii/g3.jpg",
+        alt: "Sony A7S III with a zoom lens",
+      },
+    ],
+    stats: [
+      { value: "12.1MP", label: "Full-frame sensor" },
+      { value: "4K 120p", label: "10-bit 4:2:2" },
+      { value: "9.44M-dot", label: "Viewfinder" },
+      { value: "699g", label: "With battery and card" },
+    ],
+    highlights: [
+      {
+        title: "Flip-out screen",
+        body: "The vari-angle touch screen faces you or turns for low and high angles.",
+        image: "/products/sony-a7s-iii/h1.jpg",
+      },
+      {
+        title: "Low-light leader",
+        body: "Large pixels keep footage clean at high ISO in dark venues.",
+        image: "/products/sony-a7s-iii/h2.jpg",
+      },
+      {
+        title: "Pro video tools",
+        body: "S-Log3, S-Cinetone and 16-bit RAW out over full-size HDMI.",
+        image: "/products/sony-a7s-iii/h3.jpg",
+      },
+      {
+        title: "Full-frame 4K 120p",
+        body: "Smooth, uncropped slow motion in 10-bit colour.",
+        image: "/products/sony-a7s-iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Weddings and events",
+        body: "Clean footage in dim halls and at night.",
+      },
+      {
+        title: "Music videos and film",
+        body: "4K 120p and cinema colour.",
+      },
+      {
+        title: "Documentaries",
+        body: "Reliable in any light.",
+      },
+      {
+        title: "Hybrid video teams",
+        body: "Matches the FX3's look.",
+      },
+    ],
+    notFor:
+      "At 12.1MP, the A7S III isn't made for detailed photos or big prints. If you shoot a lot of stills, look at the A7 IV or A7R V.",
+    specs: [
+      { label: "Sensor", value: "12.1MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "759-point phase-detect AF with Real-time Tracking and Eye AF" },
+      { label: "Video", value: "4K up to 120p (full width), 10-bit 4:2:2; 16-bit RAW over HDMI" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone and HLG" },
+      { label: "Burst", value: "Up to 10fps" },
+      { label: "ISO", value: "80 to 102,400 (expandable to 40 to 409,600)" },
+      { label: "Stabilisation", value: "5-axis in-body with Active Mode" },
+      { label: "Viewfinder", value: "0.64-inch 9.44M-dot OLED" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type A / SD" },
+      { label: "Audio", value: "3.5mm mic input and headphone output; full-size HDMI" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 699g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Henry Söderlund, 昼落ち, Solomon203, Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "A7S III or FX3?",
+        a: "They share the same sensor and video quality. The A7S III has a viewfinder; the FX3 has a cooling fan, an XLR handle and rigging points. Choose the A7S III if you want a viewfinder.",
+      },
+      {
+        q: "Which memory cards should I use?",
+        a: "Use CFexpress Type A cards or fast V90 SD cards for 4K 120p and All-Intra. Message us and we'll suggest cards to add.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A7S III uses the Sony NP-FZ100. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Sony A7S III",
+        price: 4_600_000,
+        includes: [
+          "Sony A7S III body",
+          "NP-FZ100 battery, charger, cable, strap and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-fx3",
+    brand: "Sony",
+    name: "Sony FX3",
+    category: "Cameras",
+    tagline: "Full-frame Cinema Line camera with 4K 120p",
+    headline: "Full-frame cinema in a small body.",
+    summary:
+      "The FX3 is a full-frame Cinema Line camera made for filmmakers. It uses the same 12.1MP low-light sensor as the A7S III, recording 10-bit 4K at up to 120p with S-Log3, S-Cinetone and dual base ISO. A built-in fan keeps it recording for hours, and the XLR handle adds two pro audio inputs. Its small, rig-ready body works on gimbals, drones and handheld.",
+    image: "/products/sony-fx3/main.jpg",
+    hero: "/products/sony-fx3/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-fx3/main.jpg",
+        alt: "Sony FX3 with a lens, front three-quarter view",
+      },
+      {
+        src: "/products/sony-fx3/g1.jpg",
+        alt: "Sony FX3 with the XLR handle and a shotgun mic",
+      },
+      {
+        src: "/products/sony-fx3/g2.jpg",
+        alt: "Sony FX3 rigged with the XLR handle and a cinema lens",
+      },
+      {
+        src: "/products/sony-fx3/g3.jpg",
+        alt: "Sony FX3 in a cage with a lens, side view",
+      },
+    ],
+    stats: [
+      { value: "12.1MP", label: "Full-frame sensor" },
+      { value: "4K 120p", label: "10-bit 4:2:2" },
+      { value: "800/12,800", label: "Dual base ISO" },
+      { value: "Fan", label: "For long recording" },
+    ],
+    highlights: [
+      {
+        title: "Cinema colour",
+        body: "S-Cinetone gives beautiful skin straight out of camera; S-Log3 gives room to grade.",
+        image: "/products/sony-fx3/h1.jpg",
+      },
+      {
+        title: "Built for long shoots",
+        body: "A cooling fan means you can record weddings and events without overheating.",
+        image: "/products/sony-fx3/h2.jpg",
+      },
+      {
+        title: "Pro audio",
+        body: "The XLR handle adds two XLR inputs and a mic holder.",
+        image: "/products/sony-fx3/h3.jpg",
+      },
+      {
+        title: "Rig-ready",
+        body: "Threaded mounting points let you add accessories without a cage.",
+        image: "/products/sony-fx3/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Filmmakers",
+        body: "Full-frame 4K 120p in a small body.",
+      },
+      {
+        title: "Weddings and events",
+        body: "Long recording and clean low light.",
+      },
+      {
+        title: "Gimbal and drone work",
+        body: "Light, compact and stabilised.",
+      },
+      {
+        title: "Music videos and adverts",
+        body: "Cinema colour and slow motion.",
+      },
+    ],
+    notFor:
+      "The FX3 has no viewfinder and only 12.1MP for photos. If you shoot a lot of stills, look at the A7 IV. If you want a viewfinder, look at the A7S III or FX2.",
+    specs: [
+      { label: "Sensor", value: "12.1MP full-frame Exmor R back-illuminated CMOS" },
+      { label: "Processor", value: "BIONZ XR" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "627-point phase-detect AF with Real-time Tracking and eye detection" },
+      { label: "Video", value: "4K up to 120p (full width), 10-bit 4:2:2, All-Intra; 16-bit RAW over HDMI" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone, Cine EI and user LUTs" },
+      { label: "Base ISO", value: "Dual base ISO 800 and 12,800 (S-Log3)" },
+      { label: "Stabilisation", value: "5-axis in-body with Active Mode" },
+      { label: "Viewfinder", value: "None" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type A / SD" },
+      { label: "Audio", value: "3.5mm mic and headphone jacks; XLR handle adds two XLR inputs" },
+      { label: "Cooling", value: "Built-in fan" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 715g with battery and card (body)" },
+    ],
+    specsNote:
+      "Photos: Henry Söderlund, Solomon203, TurnOnTheNight, Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with the XLR handle?",
+        a: "Yes, the FX3 comes with the XLR handle unit. We'll confirm the full box contents when you order.",
+      },
+      {
+        q: "FX3 or FX30?",
+        a: "The FX3 has a full-frame sensor, which is cleaner in low light and gives a shallower look. The FX30 is cheaper, with a Super 35 sensor and more megapixels.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The FX3 uses the Sony NP-FZ100. For long shoots, carry two. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Sony FX3",
+        price: 4_920_000,
+        includes: [
+          "Sony FX3 body",
+          "XLR handle unit",
+          "NP-FZ100 battery, cable and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sony-a1-ii",
+    brand: "Sony",
+    name: "Sony A1 II",
+    category: "Cameras",
+    tagline: "Flagship 50MP camera with 30fps and 8K video",
+    headline: "Speed and detail, with no compromise.",
+    summary:
+      "The A1 II is Sony's flagship camera. Its 50.1MP stacked full-frame sensor shoots at up to 30 frames per second with no viewfinder blackout, and an AI chip recognises and tracks people, animals, birds, insects and vehicles. It has 8.5 stops of in-body stabilisation, records 8K and 4K 120p video, and has two CFexpress Type A / SD slots. It's built for sports, wildlife, news and top commercial work.",
+    image: "/products/sony-a1-ii/main.jpg",
+    hero: "/products/sony-a1-ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/sony-a1-ii/main.jpg",
+        alt: "Sony A1 II with a lens, front three-quarter view",
+      },
+      {
+        src: "/products/sony-a1-ii/g1.jpg",
+        alt: "Top of the Sony A1 II with the dials",
+      },
+      {
+        src: "/products/sony-a1-ii/g2.jpg",
+        alt: "Sony A1 II with the screen tilted out",
+      },
+      {
+        src: "/products/sony-a1-ii/g3.jpg",
+        alt: "Side of the Sony A1 II showing the two card slots",
+      },
+    ],
+    stats: [
+      { value: "50.1MP", label: "Stacked full-frame sensor" },
+      { value: "30fps", label: "Blackout-free burst" },
+      { value: "8K 30p", label: "Video" },
+      { value: "8.5 stops", label: "In-body stabilisation" },
+    ],
+    highlights: [
+      {
+        title: "4-axis screen",
+        body: "The 3.2-inch screen tilts up and down and flips out to the side.",
+        image: "/products/sony-a1-ii/h1.jpg",
+      },
+      {
+        title: "Two fast card slots",
+        body: "Both slots take CFexpress Type A or SD for fast bursts and backups.",
+        image: "/products/sony-a1-ii/h2.jpg",
+      },
+      {
+        title: "Speed and resolution",
+        body: "50.1MP at up to 30fps, with Pre-Capture so you don't miss the moment.",
+        image: "/products/sony-a1-ii/h3.jpg",
+      },
+      {
+        title: "AI autofocus",
+        body: "An AI chip recognises and tracks people, animals, birds, insects and vehicles.",
+        image: "/products/sony-a1-ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Sports and wildlife",
+        body: "30fps and AI tracking.",
+      },
+      {
+        title: "News and events",
+        body: "Fast, reliable and weather-sealed.",
+      },
+      {
+        title: "Commercial and fashion",
+        body: "50MP detail for big prints.",
+      },
+      {
+        title: "High-end video",
+        body: "8K and 4K 120p in 10-bit.",
+      },
+    ],
+    notFor:
+      "The A1 II is expensive and its files are large. If you don't need 30fps or 50MP, the A7 IV or A7R V give great results for much less.",
+    specs: [
+      { label: "Sensor", value: "50.1MP full-frame stacked Exmor RS CMOS" },
+      { label: "Processor", value: "BIONZ XR with AI processing unit" },
+      { label: "Lens mount", value: "Sony E" },
+      { label: "Autofocus", value: "759-point phase-detect AF with AI subject recognition" },
+      { label: "Video", value: "8K up to 30p; 4K up to 120p; 10-bit 4:2:2" },
+      { label: "Log and colour", value: "S-Log3, S-Cinetone and HLG" },
+      { label: "Burst", value: "Up to 30fps blackout-free, with Pre-Capture" },
+      { label: "ISO", value: "100 to 32,000 (expandable to 50 to 102,400)" },
+      { label: "Stabilisation", value: "5-axis in-body, up to 8.5 stops (centre)" },
+      { label: "Viewfinder", value: "0.64-inch 9.44M-dot OLED" },
+      { label: "Screen", value: "3.2-inch 4-axis multi-angle touch screen" },
+      { label: "Card slots", value: "2 x CFexpress Type A / SD" },
+      { label: "Audio", value: "3.5mm mic input and headphone output; full-size HDMI and Ethernet" },
+      { label: "Battery", value: "Sony NP-FZ100" },
+      { label: "Weight", value: "About 743g with battery and card" },
+    ],
+    specsNote:
+      "Photos: Sony. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "It's sold as the body. It takes any Sony E-mount lens; G Master lenses get the most from 50MP at 30fps. Message us to add a lens.",
+      },
+      {
+        q: "Which memory cards should I use?",
+        a: "Use CFexpress Type A cards for 30fps bursts and 8K video. Message us and we'll suggest cards to add.",
+      },
+      {
+        q: "Which battery should I buy as a spare?",
+        a: "The A1 II uses the Sony NP-FZ100. For a full day of sport, carry two. Message us and we'll add a genuine spare to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "Sony A1 II",
+        price: 9_900_000,
+        includes: [
+          "Sony A1 II body",
+          "NP-FZ100 battery, charger, cable, strap and body cap (standard Sony box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-r5-c",
+    brand: "Canon",
+    name: "Canon EOS R5 C (Body)",
+    category: "Camcorders",
+    tagline: "An 8K cinema camera in the size of a stills body.",
+    headline:
+      "Canon's smallest Cinema EOS camera. A 45 MP full-frame sensor, internal 8K RAW, 4K at up to 120P, Dual Pixel autofocus and a built-in cooling fan, with a separate photo mode for full-resolution stills.",
+    summary:
+      "The EOS R5 C looks like a mirrorless stills camera, but inside it works like a Cinema EOS camera. A small fan keeps it cool, so you can record long takes in 8K or 4K without the camera stopping to rest. It records Cinema RAW Light and XF-AVC, shows timecode, and has cinema tools such as false colour. Flip the switch to photo mode and it becomes a 45 MP stills camera. It's a good fit for one-person crews, gimbal work and anyone who shoots both video and photos on the same job.",
+    image: "/products/canon-eos-r5-c/main.jpg",
+    hero: "/products/canon-eos-r5-c/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-r5-c/main.jpg", alt: "Canon EOS R5 C body, front view" },
+      { src: "/products/canon-eos-r5-c/g1.jpg", alt: "Canon EOS R5 C with Canon's RF 5.2mm dual fisheye VR lens" },
+      { src: "/products/canon-eos-r5-c/g2.jpg", alt: "Canon EOS R5 C on a DJI RS 4 Pro gimbal" },
+      { src: "/products/canon-eos-r5-c/g3.jpg", alt: "Canon EOS R5 C rigged on a gimbal, side view" },
+    ],
+    stats: [
+      { value: "8K", label: "RAW, recorded inside" },
+      { value: "45 MP", label: "Full-frame sensor" },
+      { value: "4K 120P", label: "Slow motion" },
+      { value: "770 g", label: "Body weight" },
+    ],
+    highlights: [
+      {
+        title: "8K and 4K, with no overheating stops",
+        body: "A built-in cooling fan lets the R5 C keep recording in 8K and 4K for long takes. Record 12-bit Cinema RAW Light inside the camera, or XF-AVC for smaller files that are easy to edit.",
+        image: "/products/canon-eos-r5-c/h1.jpg",
+      },
+      {
+        title: "Small enough for a gimbal",
+        body: "At about 770 g for the body, it balances on a one-hand gimbal or a small rig. You get cinema recording without a big, heavy camera.",
+        image: "/products/canon-eos-r5-c/h2.jpg",
+      },
+      {
+        title: "Autofocus you can trust",
+        body: "Dual Pixel CMOS AF follows faces and eyes smoothly, so solo shooters can focus on framing. 4K at up to 120P gives you clean slow motion.",
+        image: "/products/canon-eos-r5-c/h3.jpg",
+      },
+      {
+        title: "Video camera and photo camera in one",
+        body: "Switch to photo mode and the R5 C works as a 45 MP full-frame stills camera. Shoot the event film and the photos with one body and one set of RF lenses.",
+        image: "/products/canon-eos-r5-c/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Solo filmmakers", body: "Cinema files and strong autofocus in a small body." },
+      { title: "Gimbal and drone-style work", body: "Light enough to balance on a one-hand gimbal." },
+      { title: "Wedding and event crews", body: "Shoot the film and the photos with one camera." },
+      { title: "Music videos and adverts", body: "8K RAW gives you room to crop and grade." },
+    ],
+    notFor:
+      "This is the body only, so you'll need RF lenses (or EF lenses with Canon's EF-EOS R adapter). It has no in-body image stabiliser, so use stabilised lenses or a gimbal for handheld shots. If you need built-in ND filters and XLR inputs on the body, look at the Canon EOS C70. Spare battery: the Canon LP-E6NH (₦221,500).",
+    specs: [
+      { label: "Sensor", value: "45 MP full-frame CMOS" },
+      { label: "Lens mount", value: "Canon RF (EF lenses with the EF-EOS R adapter)" },
+      { label: "Recording formats", value: "Cinema RAW Light, XF-AVC, MP4" },
+      { label: "Max resolution", value: "8K RAW; 4K up to 120P" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF with face and eye detection" },
+      { label: "Cooling", value: "Built-in fan for long recording" },
+      { label: "Image stabiliser", value: "None in the body (use IS lenses or a gimbal)" },
+      { label: "Modes", value: "Separate video and photo modes" },
+      { label: "Recording media", value: "CFexpress Type B and SD card slots" },
+      { label: "Battery", value: "Canon LP-E6NH" },
+      { label: "Dimensions", value: "About 142 × 101 × 111 mm" },
+      { label: "Weight", value: "About 770 g" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates and bit rates depend on recording format and power source. Photos: Henry Söderlund, 4300streetcar, Solomon203, Wikimedia Commons, CC BY 2.0 / CC BY 4.0 / CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No. This is the body only. It takes Canon RF lenses, and EF lenses fit with Canon's EF-EOS R adapter. Message us if you'd like a lens quoted with it.",
+      },
+      {
+        q: "How is it different from the EOS R5?",
+        a: "The R5 C adds a cooling fan, so it can record video for much longer without overheating, and it adds Cinema EOS tools such as Cinema RAW Light, XF-AVC and timecode. It drops the in-body image stabiliser and is a little bigger and heavier.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "It has a CFexpress Type B slot and an SD slot. Use a fast CFexpress card for 8K RAW and high frame rates. SD cards suit lighter formats and backup recording.",
+      },
+      {
+        q: "Which battery does it use?",
+        a: "The Canon LP-E6NH, the same battery used by many Canon EOS cameras. We sell it for ₦221,500.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS R5 C body",
+        price: 4_300_600,
+        includes: [
+          "1 × Canon EOS R5 C body",
+          "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-c70",
+    brand: "Canon",
+    name: "Canon EOS C70 (Body)",
+    category: "Camcorders",
+    tagline: "Cinema EOS image quality in a compact, run-and-gun body.",
+    headline:
+      "Canon's compact Super 35 cinema camera with an RF mount. A 4K Dual Gain Output sensor with over 16 stops of dynamic range, 4K at up to 120P, built-in ND filters, twin mini-XLR inputs and Dual Pixel autofocus.",
+    summary:
+      "The EOS C70 was the first Cinema EOS camera with Canon's RF mount. Its Super 35 Dual Gain Output (DGO) sensor keeps detail in bright skies and dark shadows at the same time, so high-contrast scenes look natural. Built-in ND filters let you shoot with a wide aperture in bright sun, and two mini-XLR inputs take pro microphones without an extra box. It records to two SD cards and runs on Canon's BP-A batteries. It's a strong choice for documentaries, weddings, church media and corporate video.",
+    image: "/products/canon-eos-c70/main.jpg",
+    hero: "/products/canon-eos-c70/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-c70/main.jpg", alt: "Canon EOS C70 cinema camera with an RF lens, three-quarter view" },
+      { src: "/products/canon-eos-c70/g1.jpg", alt: "Canon EOS C70 body and controls, close-up" },
+    ],
+    stats: [
+      { value: "16+ stops", label: "Dynamic range" },
+      { value: "4K 120P", label: "Slow motion" },
+      { value: "Built-in ND", label: "Up to 10 stops" },
+      { value: "2 × mini-XLR", label: "Pro audio inputs" },
+    ],
+    highlights: [
+      {
+        title: "Detail in highlights and shadows",
+        body: "The Super 35 Dual Gain Output sensor reads each frame at two gain levels and combines them. You get over 16 stops of dynamic range with low noise, so windows, skies and faces all hold detail.",
+        image: "/products/canon-eos-c70/h1.jpg",
+      },
+      {
+        title: "ND filters built in",
+        body: "A motorised ND filter gives 2, 4 or 6 stops, and up to 10 stops in extended mode. You can keep a wide aperture and a cinematic shutter speed outdoors without screw-on filters.",
+        image: "/products/canon-eos-c70/h2.jpg",
+      },
+      {
+        title: "Pro sound without extra boxes",
+        body: "Two mini-XLR inputs with phantom power take pro microphones directly. Record clean, 4-channel audio alongside your footage.",
+        image: "/products/canon-eos-c70/h3.jpg",
+      },
+      {
+        title: "Small, with Cinema EOS tools",
+        body: "The C70 is compact enough for a gimbal or a small rig, yet records 4K at up to 120P to two SD cards, with Dual Pixel autofocus, timecode and HDMI out.",
+        image: "/products/canon-eos-c70/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Documentary makers", body: "Built-in ND, XLR audio and long takes on SD cards." },
+      { title: "Wedding filmmakers", body: "Clean images in mixed light and dim venues." },
+      { title: "Church and corporate media", body: "Pro sound and reliable autofocus for long services." },
+      { title: "Small production teams", body: "Cinema images in a body one person can carry." },
+    ],
+    notFor:
+      "This is the body only, so you'll need RF lenses (or EF lenses with an EF-EOS R adapter). There's no viewfinder; you frame on the flip-out touch screen. For full-frame 6K, look at the Canon EOS C80. Spare batteries: the Canon BP-A30 (₦567,700) and BP-A60 (₦704,700).",
+    specs: [
+      { label: "Sensor", value: "Super 35 4K Dual Gain Output (DGO) CMOS" },
+      { label: "Lens mount", value: "Canon RF" },
+      { label: "Dynamic range", value: "Over 16 stops" },
+      { label: "Max frame rates", value: "4K up to 120P; 2K up to 180P (cropped)" },
+      { label: "Recording formats", value: "XF-AVC, MP4; Cinema RAW Light with firmware update" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF with face detection" },
+      { label: "ND filter", value: "Built-in, 2 / 4 / 6 stops (up to 10 stops in extended mode)" },
+      { label: "Screen", value: "3.5-inch flip-out touch LCD (no viewfinder)" },
+      { label: "Audio", value: "2 × mini-XLR inputs with phantom power, 4-channel recording" },
+      { label: "Outputs", value: "HDMI, timecode in/out" },
+      { label: "Recording media", value: "2 × SD card slots" },
+      { label: "Battery", value: "Canon BP-A30 or BP-A60" },
+      { label: "Weight", value: "About 1170 g (body)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates and bit rates depend on recording format and sensor mode. Photos: Dinkun Chen, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No. This is the body only. It takes Canon RF lenses, and EF lenses fit with Canon's EF-EOS R adapter. Message us if you'd like a lens quoted with it.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "It records to SD cards in two slots. Use fast UHS-II V90 cards for 4K at high frame rates and high bit rates.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "Canon BP-A batteries, the same as the C80, C300 Mark III and XF605. We sell the BP-A30 (₦567,700) and BP-A60 (₦704,700).",
+      },
+      {
+        q: "Can I plug in professional microphones?",
+        a: "Yes. It has two mini-XLR inputs with phantom power. Standard XLR mics connect with mini-XLR adapter cables.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS C70 body",
+        price: 4_500_000,
+        includes: [
+          "1 × Canon EOS C70 body",
+          "Canon battery and power adapter (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-c400",
+    brand: "Canon",
+    name: "Canon EOS C400 (Body)",
+    category: "Camcorders",
+    tagline: "6K full-frame cinema, built for big productions and live work.",
+    headline:
+      "Canon's 6K full-frame Cinema EOS camera with an RF mount. Internal 6K RAW, triple base ISO, 16 stops of dynamic range, built-in ND filters, 12G-SDI and genlock for multi-camera and live production.",
+    summary:
+      "The EOS C400 is built for crews. Its 6K full-frame stacked sensor records Cinema RAW Light inside the camera, and three base ISOs keep the picture clean from bright daylight to dark stages. Built-in ND filters, 12G-SDI, genlock, timecode and network control make it easy to use on a film set or as part of a live, multi-camera show. It's a good fit for drama, adverts, concerts and church productions that need a camera ready for both cinema and live work.",
+    image: "/products/canon-eos-c400/main.jpg",
+    hero: "/products/canon-eos-c400/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-c400/main.jpg", alt: "Canon EOS C400 with a zoom lens, side view" },
+      { src: "/products/canon-eos-c400/g1.jpg", alt: "Canon EOS C400 fully rigged with an RF 24-105mm F2.8 lens" },
+    ],
+    stats: [
+      { value: "6K", label: "Full-frame RAW, recorded inside" },
+      { value: "16 stops", label: "Dynamic range" },
+      { value: "3", label: "Base ISOs" },
+      { value: "12G-SDI", label: "Plus genlock and timecode" },
+    ],
+    highlights: [
+      {
+        title: "6K full-frame RAW inside the camera",
+        body: "A 6K full-frame back-illuminated stacked sensor records Cinema RAW Light internally. You keep the full image for grading, with no external recorder.",
+        image: "/products/canon-eos-c400/h1.jpg",
+      },
+      {
+        title: "Clean in any light",
+        body: "Three base ISOs (800, 3200 and 12800) let you choose the cleanest setting for the scene, from sunny exteriors to dark stages and night streets.",
+        image: "/products/canon-eos-c400/h2.jpg",
+      },
+      {
+        title: "Ready for live, multi-camera shows",
+        body: "12G-SDI, genlock, timecode and network control let the C400 work with switchers and other cameras in a live production or broadcast setup.",
+        image: "/products/canon-eos-c400/h3.jpg",
+      },
+      {
+        title: "Built-in ND and Dual Pixel AF",
+        body: "Built-in ND filters keep your aperture wide in bright light, and Dual Pixel CMOS AF II tracks people smoothly, which helps on gimbals and handheld shots.",
+        image: "/products/canon-eos-c400/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Film and drama crews", body: "6K RAW and full-frame images for the big screen." },
+      { title: "Concert and church productions", body: "Genlock, SDI and clean low-light footage." },
+      { title: "Adverts and music videos", body: "Room to crop and grade in post." },
+      { title: "Rental houses", body: "One camera for cinema jobs and live jobs." },
+    ],
+    notFor:
+      "This is the body only, so you'll need RF lenses (or EF and PL lenses with adapters). It's a bigger, crew-style camera; if you shoot alone and want something lighter, look at the Canon EOS C80. Spare batteries: the Canon BP-A30 (₦567,700) and BP-A60 (₦704,700).",
+    specs: [
+      { label: "Sensor", value: "6K full-frame back-illuminated stacked CMOS" },
+      { label: "Lens mount", value: "Canon RF" },
+      { label: "Recording formats", value: "Cinema RAW Light, XF-AVC, XF-HEVC S, XF-AVC S" },
+      { label: "Max frame rates", value: "6K RAW; 4K up to 120P" },
+      { label: "Dynamic range", value: "16 stops" },
+      { label: "Base ISO", value: "800 / 3200 / 12800" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II" },
+      { label: "ND filter", value: "Built-in, 2 to 10 stops" },
+      { label: "Outputs and connections", value: "12G-SDI, HDMI, timecode, genlock, Ethernet, Wi-Fi" },
+      { label: "Recording media", value: "CFexpress Type B and SD card slots" },
+      { label: "Battery", value: "Canon BP-A series" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates and bit rates depend on recording format and sensor mode. Photos: TurnOnTheNight and TaurusEmerald, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it come with a lens?",
+        a: "No. This is the body only. It takes Canon RF lenses, and EF lenses fit with Canon's EF-EOS R adapter. Message us if you'd like a lens quoted with it.",
+      },
+      {
+        q: "C400 or C80?",
+        a: "Both use a 6K full-frame sensor with triple base ISO. The C80 is smaller and records to SD cards. The C400 adds CFexpress recording, genlock and more connections for crews and live productions.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "It has a CFexpress Type B slot for 6K RAW and high frame rates, and an SD slot for lighter formats and proxies.",
+      },
+      {
+        q: "Which batteries does it use?",
+        a: "Canon BP-A batteries. We sell the BP-A30 (₦567,700) and BP-A60 (₦704,700).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "body",
+        name: "EOS C400 body",
+        price: 9_552_500,
+        includes: [
+          "1 × Canon EOS C400 body",
+          "Standard Canon box contents (confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-powershot-v10",
+    brand: "Canon",
+    name: "Canon PowerShot V10",
+    category: "Cameras",
+    tagline: "A pocket vlogging camera with a built-in stand.",
+    headline:
+      "A small, light vlogging camera with a 1-inch sensor, a wide lens, a flip-up screen, a built-in stand and 4K video. Point it at yourself and start talking.",
+    summary:
+      "The PowerShot V10 is made for vlogs, talking-head videos and social media. Its wide lens fits you and the background in the frame, even at arm's length. Flip up the screen to see yourself, fold out the stand to set it on a table, and record 4K video with clear sound from the built-in stereo microphones. It charges over USB-C and slips into a pocket, so it's easy to carry every day.",
+    image: "/products/canon-powershot-v10/main.jpg",
+    hero: "/products/canon-powershot-v10/hero.jpg",
+    gallery: [
+      { src: "/products/canon-powershot-v10/main.jpg", alt: "Canon PowerShot V10 vlogging camera, front view" },
+      { src: "/products/canon-powershot-v10/g1.jpg", alt: "Canon PowerShot V10 held in the hand, screen flipped up" },
+      { src: "/products/canon-powershot-v10/g2.jpg", alt: "Back of the Canon PowerShot V10 with the screen flipped up" },
+      { src: "/products/canon-powershot-v10/g3.jpg", alt: "Canon PowerShot V10 in the hand, side view" },
+    ],
+    stats: [
+      { value: "1-inch", label: "Sensor" },
+      { value: "4K", label: "Video" },
+      { value: "19 mm", label: "Wide lens (full-frame equivalent)" },
+      { value: "Built-in", label: "Stand" },
+    ],
+    highlights: [
+      {
+        title: "Wide enough for selfies",
+        body: "The wide lens fits your face and the scene behind you in the frame when you hold the camera at arm's length.",
+        image: "/products/canon-powershot-v10/h1.jpg",
+      },
+      {
+        title: "Stand it anywhere",
+        body: "A stand folds out from the body, so you can set the camera on a table or desk and talk to it, with no tripod.",
+        image: "/products/canon-powershot-v10/h2.jpg",
+      },
+      {
+        title: "See yourself while you record",
+        body: "Flip the touch screen up to face you and check your framing as you film.",
+        image: "/products/canon-powershot-v10/h3.jpg",
+      },
+      {
+        title: "Better picture than a phone",
+        body: "A 1-inch sensor gives cleaner pictures in dim rooms than most phone cameras, and the built-in stereo mics pick up your voice clearly.",
+        image: "/products/canon-powershot-v10/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Vloggers and content creators", body: "Small, simple and always ready." },
+      { title: "Talking-head videos", body: "Set it on a table and start recording." },
+      { title: "Online classes and tutorials", body: "Clear picture and sound with no extra kit." },
+      { title: "Travel diaries", body: "Fits in a pocket and charges over USB-C." },
+    ],
+    notFor:
+      "The lens doesn't zoom optically, and there's no viewfinder. The battery is built in, so you can't swap in a spare; carry a USB power bank for long days. If you want a zoom lens and swappable batteries, look at the Canon PowerShot V1.",
+    specs: [
+      { label: "Sensor", value: "1.0-inch-type CMOS" },
+      { label: "Lens", value: "19 mm (full-frame equivalent), f/2.8" },
+      { label: "Video", value: "4K up to 30P; Full HD" },
+      { label: "Screen", value: "Flip-up touch screen" },
+      { label: "Stand", value: "Built-in fold-out stand" },
+      { label: "Audio", value: "Built-in stereo microphones" },
+      { label: "Battery", value: "Built-in, charges over USB-C" },
+      { label: "Weight", value: "About 211 g" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Photos: Kyu3, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Can I change the battery?",
+        a: "No. The battery is built in. Charge it over USB-C, and use a power bank to keep going on long shoots.",
+      },
+      {
+        q: "Can I use it as a webcam?",
+        a: "Yes. Connect it to your computer over USB-C to use it as a webcam for video calls and live streams.",
+      },
+      {
+        q: "What memory card do I need?",
+        a: "A microSD card. For 4K video, use a fast card rated U3 or V30.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "PowerShot V10",
+        price: 650_000,
+        includes: [
+          "1 × Canon PowerShot V10",
+          "Standard Canon box contents (confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-powershot-sx740-hs",
+    brand: "Canon",
+    name: "Canon PowerShot SX740 HS",
+    category: "Cameras",
+    tagline: "A 40× zoom that fits in your pocket.",
+    headline:
+      "A pocket camera with a 40× optical zoom (24–960 mm), 4K video, a flip-up screen for selfies and Wi-Fi and Bluetooth for sending photos to your phone.",
+    summary:
+      "The PowerShot SX740 HS gets you close to things your phone can't reach. Its 40× zoom goes from a wide 24 mm for groups and rooms to 960 mm for stage shows, sports and wildlife. It shoots 20.3 MP photos and 4K video, and the screen flips up so you can take selfies and vlog. Send photos to your phone over Wi-Fi and Bluetooth, then share them straight away.",
+    image: "/products/canon-powershot-sx740-hs/main.jpg",
+    hero: "/products/canon-powershot-sx740-hs/hero.jpg",
+    gallery: [
+      { src: "/products/canon-powershot-sx740-hs/main.jpg", alt: "Canon PowerShot SX740 HS compact zoom camera, three-quarter view" },
+      { src: "/products/canon-powershot-sx740-hs/g1.jpg", alt: "Canon PowerShot SX740 HS, front three-quarter view" },
+      { src: "/products/canon-powershot-sx740-hs/g2.jpg", alt: "Canon PowerShot SX740 HS from the top, lens extended" },
+      { src: "/products/canon-powershot-sx740-hs/g3.jpg", alt: "Canon PowerShot SX740 HS with the screen flipped up" },
+    ],
+    stats: [
+      { value: "40×", label: "Optical zoom" },
+      { value: "24–960 mm", label: "Full-frame equivalent" },
+      { value: "4K", label: "Video" },
+      { value: "20.3 MP", label: "Photos" },
+    ],
+    highlights: [
+      {
+        title: "From wide to very far",
+        body: "The 40× zoom covers 24 to 960 mm. Shoot a whole room, then zoom in on a face across a hall, a bird in a tree or a player on the pitch.",
+        image: "/products/canon-powershot-sx740-hs/h1.jpg",
+      },
+      {
+        title: "Small enough for a pocket",
+        body: "All that zoom folds into a body that fits in a jacket pocket or small bag, so you can carry it everywhere.",
+        image: "/products/canon-powershot-sx740-hs/h2.jpg",
+      },
+      {
+        title: "Flip-up screen for selfies",
+        body: "The 3-inch screen flips up 180° so you can see yourself for selfies, group shots and simple vlogs.",
+        image: "/products/canon-powershot-sx740-hs/h3.jpg",
+      },
+      {
+        title: "4K video and easy sharing",
+        body: "Record 4K video, shoot bursts at up to 10 frames per second, and send photos to your phone over Wi-Fi and Bluetooth.",
+        image: "/products/canon-powershot-sx740-hs/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Travel and holidays", body: "One small camera for wide views and far details." },
+      { title: "Family events and school shows", body: "Zoom in from the back of the hall." },
+      { title: "Wildlife and sport fans", body: "960 mm reach in a pocket camera." },
+      { title: "First-time camera buyers", body: "Simple to use, with auto modes that work." },
+    ],
+    notFor:
+      "It has a small 1/2.3-inch sensor, so photos in dim light won't be as clean as a camera with a bigger sensor. There's no viewfinder and the screen isn't a touch screen. For better low-light video and a built-in stand for vlogging, look at the Canon PowerShot V10.",
+    specs: [
+      { label: "Sensor", value: "20.3 MP 1/2.3-inch-type CMOS" },
+      { label: "Processor", value: "DIGIC 8" },
+      { label: "Lens", value: "40× optical zoom, 24–960 mm (full-frame equivalent)" },
+      { label: "Video", value: "4K up to 30P; Full HD" },
+      { label: "Continuous shooting", value: "Up to 10 fps" },
+      { label: "Screen", value: "3-inch LCD that flips up 180°" },
+      { label: "Wireless", value: "Wi-Fi and Bluetooth" },
+      { label: "Battery", value: "Canon NB-13L" },
+      { label: "Weight", value: "About 299 g (with battery and card)" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Photos: Greyfiveys, 42-BRT, eric2b01.ec, بدارين, Chi Ho Chan from Hong Kong, Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is it good for vlogging?",
+        a: "For simple vlogs, yes. The screen flips up so you can see yourself, and it records 4K. It has no microphone input, so for serious vlogging with an external mic, look at the PowerShot V1.",
+      },
+      {
+        q: "Which battery does it use?",
+        a: "The Canon NB-13L. One comes in the box; a spare is handy for long days.",
+      },
+      {
+        q: "What memory card do I need?",
+        a: "An SD card. For 4K video, use a fast card rated U3 or V30.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "PowerShot SX740 HS",
+        price: 1_000_000,
+        includes: [
+          "1 × Canon PowerShot SX740 HS",
+          "Canon NB-13L battery and charger (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-powershot-v1",
+    brand: "Canon",
+    name: "Canon PowerShot V1",
+    category: "Cameras",
+    tagline: "A compact vlogging camera with a big sensor and a zoom.",
+    headline:
+      "A pocketable creator camera with a 1.4-inch sensor, a wide 16–50 mm zoom, 4K video, a cooling fan for long recording, built-in ND and mic and headphone jacks.",
+    summary:
+      "The PowerShot V1 is for creators who've outgrown their phone. Its large 1.4-inch sensor gives cleaner pictures in dim rooms, and the 16–50 mm zoom goes wide enough for selfies and walk-and-talk videos. A small fan keeps it cool on long recordings, a built-in ND filter helps outdoors, and Dual Pixel autofocus keeps your face sharp. Plug in a microphone and headphones, flip the screen round, and you're ready to film.",
+    image: "/products/canon-powershot-v1/main.jpg",
+    hero: "/products/canon-powershot-v1/hero.jpg",
+    gallery: [
+      { src: "/products/canon-powershot-v1/main.jpg", alt: "Canon PowerShot V1 compact vlogging camera" },
+      { src: "/products/canon-powershot-v1/g1.jpg", alt: "Canon PowerShot V1 on display, front view" },
+    ],
+    stats: [
+      { value: "1.4-inch", label: "Sensor" },
+      { value: "16–50 mm", label: "Zoom (full-frame equivalent)" },
+      { value: "4K", label: "Video" },
+      { value: "Fan", label: "For long recording" },
+    ],
+    highlights: [
+      {
+        title: "Big sensor, small camera",
+        body: "A 1.4-inch-type sensor is much larger than a phone sensor, so your videos look cleaner in dim rooms and have softer backgrounds.",
+        image: "/products/canon-powershot-v1/h1.jpg",
+      },
+      {
+        title: "Wide zoom for selfies",
+        body: "The 16–50 mm zoom fits you and the scene in the frame at arm's length, then zooms in for closer shots.",
+        image: "/products/canon-powershot-v1/h2.jpg",
+      },
+      {
+        title: "Records for longer",
+        body: "A built-in cooling fan helps the V1 keep recording 4K for long takes, such as interviews, classes and live streams.",
+        image: "/products/canon-powershot-v1/h3.jpg",
+      },
+      {
+        title: "Ready for better sound",
+        body: "Plug in a microphone and headphones, flip the touch screen to face you, and let Dual Pixel autofocus keep you sharp.",
+        image: "/products/canon-powershot-v1/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "YouTubers and vloggers", body: "Better picture than a phone in a pocket body." },
+      { title: "Interviews and talking heads", body: "Long recording, mic input and reliable AF." },
+      { title: "Travel creators", body: "A wide zoom and a small, light camera." },
+      { title: "Teachers and coaches", body: "Simple setup for classes and tutorials." },
+    ],
+    notFor:
+      "There's no viewfinder, so you frame on the screen. The lens is fixed, so you can't swap it for others. For interchangeable lenses, look at a Canon EOS R mirrorless camera. Spare battery: the Canon LP-E17 (₦121,400).",
+    specs: [
+      { label: "Sensor", value: "1.4-inch-type CMOS, 22.3 MP" },
+      { label: "Lens", value: "16–50 mm (full-frame equivalent), f/2.8–4.5" },
+      { label: "Video", value: "4K up to 60P (depends on mode)" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF II" },
+      { label: "ND filter", value: "Built-in" },
+      { label: "Cooling", value: "Built-in fan" },
+      { label: "Screen", value: "3-inch vari-angle touch screen" },
+      { label: "Audio", value: "Microphone and headphone jacks" },
+      { label: "Battery", value: "Canon LP-E17" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Frame rates depend on recording mode. Photos: Kyu3a, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "V1 or V10?",
+        a: "The V10 is smaller and cheaper, with a fixed wide lens, a built-in stand and a built-in battery. The V1 has a bigger sensor, a zoom lens, a cooling fan, a mic jack and a swappable LP-E17 battery.",
+      },
+      {
+        q: "Which battery does it use?",
+        a: "The Canon LP-E17, the same battery used by several Canon EOS cameras. We sell it for ₦121,400.",
+      },
+      {
+        q: "Can I plug in an external microphone?",
+        a: "Yes. It has a 3.5 mm microphone jack and a headphone jack, so you can use a wired mic or a wireless kit such as the DJI Mic or Rode Wireless.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "PowerShot V1",
+        price: 1_471_700,
+        includes: [
+          "1 × Canon PowerShot V1",
+          "Canon LP-E17 battery (standard Canon box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-rc-ip100",
+    brand: "Canon",
+    name: "Canon RC-IP100 Remote Camera Controller",
+    category: "Camcorders",
+    tagline: "One desk to run all your Canon PTZ cameras.",
+    headline:
+      "Canon's IP controller for its PTZ cameras. A joystick, a touch screen and dials for zoom, focus and iris let one operator run a multi-camera live show.",
+    summary:
+      "The RC-IP100 puts your PTZ cameras at your fingertips. Move each camera with the joystick, zoom smoothly, and set focus, iris and colour with real dials instead of a mouse. Save camera positions as presets and recall them with one touch during a church service, a conference or a live stream. It connects over your network, so cameras can be far across the hall.",
+    image: "/products/canon-rc-ip100/main.jpg",
+    hero: "/products/canon-rc-ip100/hero.jpg",
+    gallery: [
+      { src: "/products/canon-rc-ip100/main.jpg", alt: "Canon RC-IP100 remote camera controller with joystick and touch screen" },
+      { src: "/products/canon-rc-ip100/g1.jpg", alt: "Canon RC-IP100 joystick and control dials, close-up" },
+    ],
+    stats: [
+      { value: "Joystick", label: "Pan, tilt and zoom" },
+      { value: "Touch screen", label: "Camera menus and presets" },
+      { value: "IP", label: "Controls cameras over the network" },
+      { value: "PoE+", label: "Power over the network cable" },
+    ],
+    highlights: [
+      {
+        title: "Smooth, precise camera moves",
+        body: "The joystick pans, tilts and zooms with fine control, so on-air moves look smooth and deliberate.",
+        image: "/products/canon-rc-ip100/h1.jpg",
+      },
+      {
+        title: "Real dials for picture settings",
+        body: "Set focus, iris, gain and colour with physical controls, and match several cameras quickly during a live show.",
+        image: "/products/canon-rc-ip100/h2.jpg",
+      },
+      {
+        title: "Presets at one touch",
+        body: "Save shots such as the pulpit, the choir or the stage, and recall them from the touch screen when you need them.",
+        image: "/products/canon-rc-ip100/h3.jpg",
+      },
+      {
+        title: "Runs over your network",
+        body: "Cameras connect over IP, so they can be anywhere on your network. The controller can take power from a PoE+ switch.",
+        image: "/products/canon-rc-ip100/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Churches", body: "One operator runs every camera in the hall." },
+      { title: "Conference and event venues", body: "Fast preset recalls for speakers and panels." },
+      { title: "Live streaming studios", body: "Smooth, broadcast-style camera moves." },
+      { title: "Schools and lecture halls", body: "Simple control of fixed PTZ cameras." },
+    ],
+    notFor:
+      "This is a controller only; it doesn't include any cameras. It's made for Canon's PTZ cameras, such as the CR-N300. Message us before you buy if you plan to control cameras from other brands.",
+    specs: [
+      { label: "Type", value: "IP remote camera controller for Canon PTZ cameras" },
+      { label: "Controls", value: "Joystick for pan, tilt and zoom; dials for focus, iris and picture settings" },
+      { label: "Screen", value: "Touch screen for camera menus and presets" },
+      { label: "Connection", value: "IP (Ethernet)" },
+      { label: "Power", value: "PoE+ or AC adapter" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Photos: TaurusEmerald, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box and which cameras it supports.",
+    faqs: [
+      {
+        q: "Does it come with cameras?",
+        a: "No. This is the controller only. Pair it with Canon PTZ cameras such as the CR-N300 (₦4,100,000).",
+      },
+      {
+        q: "How does it connect to the cameras?",
+        a: "Over your network, using standard Ethernet cables and a network switch. A PoE+ switch can also power the controller.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "RC-IP100 controller",
+        price: 2_983_700,
+        includes: [
+          "1 × Canon RC-IP100 remote camera controller",
+          "Standard Canon box contents (confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "canon-cr-n300",
+    brand: "Canon",
+    name: "Canon CR-N300 4K PTZ Camera",
+    category: "Camcorders",
+    tagline: "A 4K PTZ camera for churches, classrooms and live streams.",
+    headline:
+      "A compact 4K pan-tilt-zoom camera with a 20× optical zoom, Canon autofocus, HDMI out and IP streaming. Power and control it over one network cable.",
+    summary:
+      "The CR-N300 lets you film a service, a lecture or a meeting without a camera operator standing in the room. Mount it on a wall or ceiling, or set it on a table, then pan, tilt and zoom from a controller, a computer or a phone. The 20× zoom gets close-ups of a speaker from the back of the hall, and Canon's autofocus keeps them sharp. Stream straight from the camera over your network, or send HDMI to a switcher.",
+    image: "/products/canon-cr-n300/main.jpg",
+    hero: "/products/canon-cr-n300/hero.jpg",
+    gallery: [
+      { src: "/products/canon-cr-n300/main.jpg", alt: "Canon CR-N300 4K PTZ camera" },
+      { src: "/products/canon-cr-n300/g1.jpg", alt: "Canon CR-N300 on a table, side view" },
+    ],
+    stats: [
+      { value: "4K", label: "Video" },
+      { value: "20×", label: "Optical zoom" },
+      { value: "PoE+", label: "Power over the network cable" },
+      { value: "IP + HDMI", label: "Stream or switch" },
+    ],
+    highlights: [
+      {
+        title: "Close-ups from across the hall",
+        body: "The 20× optical zoom frames a speaker, a pastor or a singer tightly, even when the camera is mounted at the back of the room.",
+        image: "/products/canon-cr-n300/h1.jpg",
+      },
+      {
+        title: "Sharp 4K with Canon autofocus",
+        body: "Records and streams 4K, and hybrid autofocus keeps your subject sharp as the camera moves and zooms.",
+        image: "/products/canon-cr-n300/h2.jpg",
+      },
+      {
+        title: "One cable for power and control",
+        body: "With a PoE+ switch, one network cable carries power, control and video, so installs are neat and simple.",
+        image: "/products/canon-cr-n300/h3.jpg",
+      },
+      {
+        title: "Works with your live setup",
+        body: "Send HDMI to a switcher, or stream over IP. Control it from the Canon RC-IP100 controller, a computer or a web browser.",
+        image: "/products/canon-cr-n300/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Church media teams", body: "Film services without a camera in the aisle." },
+      { title: "Schools and lecture halls", body: "Record and stream classes automatically." },
+      { title: "Conference rooms", body: "Clear 4K video for hybrid meetings." },
+      { title: "Live streaming studios", body: "Multiple angles from one operator." },
+    ],
+    notFor:
+      "This is the camera only. To run several cameras smoothly with a joystick, add the Canon RC-IP100 controller (₦2,983,700). For PoE+ power you need a PoE+ network switch or injector.",
+    specs: [
+      { label: "Sensor", value: "1/2.3-inch-type CMOS" },
+      { label: "Video", value: "4K UHD up to 30P; Full HD" },
+      { label: "Zoom", value: "20× optical" },
+      { label: "Autofocus", value: "Hybrid AF" },
+      { label: "Outputs", value: "HDMI; IP streaming over Ethernet" },
+      { label: "Power", value: "PoE+ or AC adapter" },
+      { label: "Control", value: "Canon RC-IP100 controller, web browser or Canon software" },
+    ],
+    specsNote:
+      "Specifications are Canon's. Some streaming features may need a licence or firmware update. Photos: Solomon203 and TaurusEmerald, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Do I need a controller?",
+        a: "No, you can control it from a computer or web browser. For live shows with several cameras, the Canon RC-IP100 joystick controller (₦2,983,700) is much faster.",
+      },
+      {
+        q: "Can it stream directly to YouTube or Facebook?",
+        a: "It can stream over your network. Message us with your streaming setup and we'll confirm the best way to connect it.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "CR-N300 PTZ camera",
+        price: 4_100_000,
+        includes: [
+          "1 × Canon CR-N300 4K PTZ camera",
+          "Standard Canon box contents (confirmed when you order)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "panasonic-ag-cx350",
+    brand: "Panasonic",
+    name: "Panasonic AG-CX350 4K Camcorder",
+    category: "Camcorders",
+    tagline: "A 4K handheld camcorder built for news, events and live streaming.",
+    headline:
+      "Panasonic's 1-inch 4K camcorder with a 20× optical zoom, 10-bit 4K 60p recording, a 5-axis stabiliser, XLR audio, 3G-SDI and built-in live streaming.",
+    summary:
+      "The AG-CX350 is a do-it-all camcorder for one-person crews. Its 1-inch sensor and 20× zoom (24.5–490 mm equivalent) cover wide shots and tight close-ups without changing lenses, and the 5-axis stabiliser keeps handheld shots steady. Record 10-bit 4K 60p to two card slots, plug in two XLR microphones, and send video out over SDI or HDMI. It can also stream straight from the camera over your network, which makes it a favourite for churches, events and news teams.",
+    image: "/products/panasonic-ag-cx350/main.jpg",
+    hero: "/products/panasonic-ag-cx350/hero.jpg",
+    gallery: [
+      { src: "/products/panasonic-ag-cx350/main.jpg", alt: "Panasonic AG-CX350 4K camcorder, front three-quarter view" },
+      { src: "/products/panasonic-ag-cx350/g1.jpg", alt: "Back of the Panasonic AG-CX350 with its viewfinder and ports" },
+      { src: "/products/panasonic-ag-cx350/g2.jpg", alt: "Front of the Panasonic AG-CX350 showing the 20× zoom lens" },
+      { src: "/products/panasonic-ag-cx350/g3.jpg", alt: "Panasonic AG-CX350, side view with lens hood and microphone" },
+    ],
+    stats: [
+      { value: "20×", label: "Optical zoom" },
+      { value: "4K 60p", label: "10-bit recording" },
+      { value: "1-inch", label: "Sensor" },
+      { value: "2 × XLR", label: "Pro audio inputs" },
+    ],
+    highlights: [
+      {
+        title: "One lens from wide to close",
+        body: "The 20× zoom covers 24.5 to 490 mm (35 mm equivalent), with separate rings for zoom, focus and iris. i.Zoom stretches it further: about 32× in Full HD and 24× in 4K.",
+        image: "/products/panasonic-ag-cx350/h1.jpg",
+      },
+      {
+        title: "10-bit 4K and steady handheld shots",
+        body: "Record 10-bit 4K 60p in HEVC, with V-Log and HLG for grading and HDR. The 5-axis hybrid stabiliser smooths out handheld shooting.",
+        image: "/products/panasonic-ag-cx350/h2.jpg",
+      },
+      {
+        title: "Stream straight from the camera",
+        body: "Stream live over the network from the camera, including in 4K, with SRT support. NDI|HX is also available, so it fits into IP live production.",
+        image: "/products/panasonic-ag-cx350/h3.jpg",
+      },
+      {
+        title: "Pro sound and outputs",
+        body: "Two XLR inputs with 48 V phantom power, 3G-SDI, HDMI (4K 60p out), timecode and two card slots with relay and simultaneous recording.",
+        image: "/products/panasonic-ag-cx350/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Church media teams", body: "Zoom, XLR sound and live streaming in one camera." },
+      { title: "News and ENG crews", body: "Fast to set up and steady handheld." },
+      { title: "Event and conference videographers", body: "Long takes with backup recording." },
+      { title: "Documentary makers", body: "One lens for every shot of the day." },
+    ],
+    notFor:
+      "The lens is built in and can't be changed. For shallow, cinematic depth of field, a large-sensor cinema camera such as the Canon EOS C70 suits better.",
+    specs: [
+      { label: "Sensor", value: "1.0-type MOS, about 15.03 MP" },
+      { label: "Lens", value: "20× optical zoom, F2.8–4.5, 24.5–490 mm (35 mm equivalent), 67 mm filter" },
+      { label: "i.Zoom", value: "About 32× (FHD) / 24× (UHD)" },
+      { label: "ND filter", value: "Clear, 1/4, 1/16, 1/64" },
+      { label: "Stabiliser", value: "5-axis hybrid image stabiliser" },
+      { label: "Recording", value: "Up to 4K 60p 10-bit (HEVC); V-Log and HLG" },
+      { label: "Slow motion", value: "Variable frame rate 1–60 fps; Full HD super slow 120 fps" },
+      { label: "Recording media", value: "2 × card slots (microP2 / SDXC UHS-II), relay, simultaneous and background recording" },
+      { label: "Audio", value: "2 × XLR inputs with 48 V phantom power" },
+      { label: "Outputs and connections", value: "3G-SDI (BNC), HDMI Type A (4K 60p 4:2:2 10-bit), timecode (BNC), Gigabit Ethernet" },
+      { label: "Streaming", value: "IP streaming up to 4K, SRT, unicast and multicast; NDI|HX (may need an upgrade licence)" },
+      { label: "Screen", value: "3.2-type touch LCD, about 1.62 million dots" },
+      { label: "Viewfinder", value: "0.39-type OLED, about 2.36 million dots" },
+      { label: "Dimensions", value: "About 180 × 173 × 311 mm" },
+      { label: "Weight", value: "About 1.9 kg (body); about 2.3 kg ready to shoot" },
+    ],
+    specsNote:
+      "Specifications and photos are Panasonic's. Message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What's in the box?",
+        a: "Panasonic lists a battery (AG-VBR59), a charger (AG-BRD50), an AC adaptor and cable, a microphone holder kit, a shoulder strap, an eyecup, a lens hood and a grip belt. Message us to confirm with your order.",
+      },
+      {
+        q: "What memory cards do I need?",
+        a: "SDXC UHS-II cards (or microP2 cards). For 10-bit 4K 60p, use fast V60 or V90 cards.",
+      },
+      {
+        q: "Can I live stream with it?",
+        a: "Yes. It streams over the network straight from the camera, including SRT, and can also send SDI or HDMI to a switcher.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "AG-CX350",
+        price: 5_100_000,
+        includes: [
+          "1 × Panasonic AG-CX350 camcorder",
+          "Battery AG-VBR59, charger AG-BRD50, AC adaptor and accessories (standard Panasonic box contents; confirmed when you order)",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
