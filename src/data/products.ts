@@ -25980,6 +25980,587 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "godox-tt520",
+    brand: "Godox",
+    name: "Godox TT520",
+    category: "Lighting",
+    tagline: "A low-cost manual flash that fits almost any camera",
+    headline: "A simple manual flash on AA batteries, with a wireless trigger to fire it off the camera.",
+    summary:
+      "The TT520 is a manual-only flash. You set the power yourself, from 1/128 to full. It has a single-contact hot shoe, so it fits Canon, Nikon, Sony, Fujifilm, Panasonic, Olympus and other cameras. A 433MHz receiver is built in, so you can fire it off the camera with the small RT transmitter. Choose the newer TT520 III or the older TT520 II.",
+    image: "/products/godox-tt520/main.jpg",
+    hero: "/products/godox-tt520/hero.jpg",
+    gallery: [
+      { src: "/products/godox-tt520/main.jpg", alt: "Two Godox TT520 III flashes with the RT transmitter" },
+      { src: "/products/godox-tt520/g1.jpg", alt: "Godox TT520 III on a camera, rear screen showing 1/64 power" },
+      { src: "/products/godox-tt520/g2.jpg", alt: "Godox TT520 III flashes on two different cameras" },
+      { src: "/products/godox-tt520/g3.jpg", alt: "Godox TT520 II with its main features" },
+    ],
+    stats: [
+      { value: "GN33", label: "ISO 100, metres (III)" },
+      { value: "1/128–1/1", label: "Manual power" },
+      { value: "433MHz", label: "Built-in receiver" },
+      { value: "4 × AA", label: "Batteries" },
+    ],
+    highlights: [
+      {
+        title: "Fire it off the camera",
+        body: "The built-in 433MHz receiver works with the RT transmitter on 16 channels. The TT520 III reaches about 15 m. It also has S1 and S2 optical slave modes.",
+        image: "/products/godox-tt520/h1.jpg",
+      },
+      {
+        title: "Bounce the light",
+        body: "On the TT520 III the head turns 0° to 330° and tilts -7° to 120°, so you can bounce light off a wall or ceiling.",
+        image: "/products/godox-tt520/h2.jpg",
+      },
+      {
+        title: "Fits most cameras",
+        body: "The single-contact hot shoe works with Canon, Nikon, Sony, Fujifilm, Panasonic, Olympus and more.",
+        image: "/products/godox-tt520/h3.jpg",
+      },
+      {
+        title: "Ready to use",
+        body: "The TT520 III comes with the RT transmitter, a mini stand and a storage bag.",
+        image: "/products/godox-tt520/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Beginners", body: "Manual power teaches you how flash works." },
+      { title: "Tight budgets", body: "A cheap first flash with a trigger." },
+      { title: "Mixed camera brands", body: "One flash for most hot shoes." },
+    ],
+    notFor:
+      "Anyone who wants automatic TTL exposure or high-speed sync. The TT520 is manual only.",
+    specs: [
+      { label: "Versions", value: "TT520 III (newer) and TT520 II" },
+      { label: "Guide number", value: "About 33 (ISO 100, metres), TT520 III" },
+      { label: "Flash modes", value: "Manual, S1 and S2 optical slave" },
+      { label: "Power output", value: "1/128 to 1/1, in 1/3-stop steps on the TT520 III" },
+      { label: "Head movement", value: "Tilt -7° to 120°, swivel 0° to 330° (TT520 III)" },
+      { label: "Wireless", value: "433MHz, 16 channels, with the RT transmitter" },
+      { label: "Range", value: "About 15 m (TT520 III)" },
+      { label: "Flash duration", value: "1/510 to 1/31000 s (TT520 III), 1/300 to 1/20000 s (TT520 II)" },
+      { label: "Power", value: "4 × AA, Ni-MH recommended" },
+      { label: "Full-power flashes", value: "About 400 on Ni-MH (TT520 III)" },
+      { label: "Recycle time", value: "About 1.8 s on Ni-MH (TT520 III)" },
+      { label: "Weight", value: "About 304 g (TT520 III)" },
+    ],
+    faqs: [
+      {
+        q: "Will it work on my camera?",
+        a: "It fits most cameras with a standard hot shoe, including Canon, Nikon, Sony, Fujifilm, Panasonic and Olympus. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "What's the difference between the II and the III?",
+        a: "The TT520 III is the newer model and comes with the RT transmitter, a mini stand and a bag. Both are manual flashes with the same 433MHz wireless system.",
+      },
+      {
+        q: "Does it do TTL?",
+        a: "No. You set the power by hand. If you want TTL, look at the Godox TT685II or V860III.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "tt520-ii",
+        name: "Godox TT520 II",
+        price: 85_000,
+        includes: ["Godox TT520 II flash"],
+      },
+      {
+        id: "tt520-iii",
+        name: "Godox TT520 III",
+        price: 95_000,
+        badge: "Newer",
+        includes: ["Godox TT520 III flash", "RT transmitter", "Mini stand", "Storage bag"],
+      },
+    ],
+  },
+  {
+    slug: "godox-tt685ii",
+    brand: "Godox",
+    name: "Godox TT685II",
+    category: "Lighting",
+    tagline: "A TTL flash on AA batteries with Godox wireless built in",
+    headline: "A GN60 TTL flash with high-speed sync and the Godox 2.4G X system, running on four AA batteries.",
+    summary:
+      "The TT685II does TTL, manual and multi flash, with high-speed sync up to 1/8000s. It runs on four AA batteries. The Godox 2.4G wireless system is built in, so it can control other Godox flashes or be fired by them. It comes in versions for Canon, Nikon, Sony, Fujifilm and Olympus/Panasonic, so tell us which camera you use.",
+    image: "/products/godox-tt685ii/main.jpg",
+    hero: "/products/godox-tt685ii/hero.jpg",
+    gallery: [
+      { src: "/products/godox-tt685ii/main.jpg", alt: "Godox TT685II flash head, front view" },
+      { src: "/products/godox-tt685ii/g1.jpg", alt: "Godox TT685II-S, rear view with screen and buttons" },
+      { src: "/products/godox-tt685ii/g2.jpg", alt: "Godox TT685II-N, rear screen and controls" },
+      { src: "/products/godox-tt685ii/g3.jpg", alt: "Godox TT685II with mini stand and protection case" },
+    ],
+    stats: [
+      { value: "GN60", label: "ISO 100, 200mm" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "2.4G", label: "Built-in wireless" },
+      { value: "4 × AA", label: "Batteries" },
+    ],
+    highlights: [
+      {
+        title: "Wide bounce angle",
+        body: "The head tilts from -7° to 120° and turns 330°, so you can bounce light where you want it, on or off the camera.",
+        image: "/products/godox-tt685ii/h1.jpg",
+      },
+      {
+        title: "Quick-release lock",
+        body: "A twist lock holds the flash firmly on the hot shoe and lets you take it off fast.",
+        image: "/products/godox-tt685ii/h2.jpg",
+      },
+      {
+        title: "Built-in Godox wireless",
+        body: "Use it as a transmitter or receiver on the Godox 2.4G X system, up to 100 m. It works with X-series triggers like the XPro.",
+        image: "/products/godox-tt685ii/h3.jpg",
+      },
+      {
+        title: "Faster with a power pack",
+        body: "Plug in the PB960 power pack (sold separately) for faster recycling and more flashes.",
+        image: "/products/godox-tt685ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Events and weddings", body: "TTL keeps up when the light changes." },
+      { title: "Off-camera lighting", body: "Works as a Godox 2.4G master or slave." },
+      { title: "AA battery users", body: "Easy to find and swap on the go." },
+    ],
+    notFor:
+      "Anyone who wants a built-in lithium battery. For that, look at the Godox V860III.",
+    specs: [
+      { label: "Versions", value: "TT685II C (Canon), N (Nikon), S (Sony), F (Fujifilm), O (Olympus/Panasonic)" },
+      { label: "Guide number", value: "About 60 (ISO 100, metres, 200mm)" },
+      { label: "Flash modes", value: "TTL, manual and multi (up to 100 times, 199Hz)" },
+      { label: "Sync", value: "High-speed sync up to 1/8000s, first and second curtain" },
+      { label: "Power output", value: "1/1 to 1/128" },
+      { label: "Zoom", value: "20 to 200mm, auto or manual" },
+      { label: "Head movement", value: "Swivel 0° to 330°, tilt -7° to 120°" },
+      { label: "Flash duration", value: "1/300 to 1/20000 s" },
+      { label: "Wireless", value: "Godox 2.4G, transmitter or receiver, 32 channels, about 100 m" },
+      { label: "Power", value: "4 × AA, Ni-MH recommended" },
+      { label: "Full-power flashes", value: "About 330" },
+      { label: "Recycle time", value: "0.1 to 2.6 s on Ni-MH" },
+      { label: "Size", value: "64 × 76 × 190 mm" },
+      { label: "Weight", value: "405 g without batteries, 489 g with" },
+    ],
+    faqs: [
+      {
+        q: "Which version do I need?",
+        a: "The one for your camera brand: C for Canon, N for Nikon, S for Sony, F for Fujifilm, O for Olympus and Panasonic. Tell us your camera when you order.",
+      },
+      {
+        q: "Can it trigger other Godox lights?",
+        a: "Yes. Set it as the transmitter to control other Godox flashes and strobes in groups over the 2.4G system.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Godox TT685II",
+        price: 200_000,
+        includes: ["Godox TT685II flash", "Mini stand", "Protection case", "Instruction manual"],
+      },
+    ],
+    specsNote: "Photos: Benlisquare, TurnOnTheNight, Wikimedia Commons, CC BY-SA 4.0.",
+  },
+  {
+    slug: "godox-v850",
+    brand: "Godox",
+    name: "Godox V850",
+    category: "Lighting",
+    tagline: "A manual flash with a lithium battery and Godox wireless",
+    headline: "A 76Ws manual flash with a rechargeable battery, about 450 full-power flashes and the Godox 2.4G system built in.",
+    summary:
+      "The V850 is a manual-only flash. You set the power yourself, in 22 steps from 1/1 to 1/128. It runs on a rechargeable Li-ion battery, the same one used by the V1 and V860III. The Godox 2.4G wireless system is built in, so it can fire other Godox flashes or be fired by them. Choose the newer V850III or the older V850II.",
+    image: "/products/godox-v850/main.jpg",
+    hero: "/products/godox-v850/hero.jpg",
+    gallery: [
+      { src: "/products/godox-v850/main.jpg", alt: "Godox V850III flash on a stand" },
+      { src: "/products/godox-v850/g1.jpg", alt: "Godox V850III rear screen and controls" },
+      { src: "/products/godox-v850/g2.jpg", alt: "Godox V850III head tilting down to -7°" },
+      { src: "/products/godox-v850/g3.jpg", alt: "Godox V850III with battery, charger, bag and stand" },
+      { src: "/products/godox-v850/g4.jpg", alt: "Photographer using a Godox V850II on a Nikon Zf" },
+    ],
+    stats: [
+      { value: "76Ws", label: "Power (III)" },
+      { value: "GN60", label: "ISO 100, 200mm" },
+      { value: "450", label: "Full-power flashes (III)" },
+      { value: "1.5 s", label: "Recycle time (III)" },
+    ],
+    highlights: [
+      {
+        title: "Easy controls",
+        body: "The V850III has a clear screen and simple buttons for setting the power by hand.",
+        image: "/products/godox-v850/h1.jpg",
+      },
+      {
+        title: "Shared battery",
+        body: "The V850III's Li-ion battery also fits the Godox V1 and V860III, so you can share spares.",
+        image: "/products/godox-v850/h2.jpg",
+      },
+      {
+        title: "Built-in Godox wireless",
+        body: "Use it as a transmitter or receiver on the Godox 2.4G X system, up to 100 m. High-speed sync up to 1/8000s works with an optional transmitter.",
+        image: "/products/godox-v850/h3.jpg",
+      },
+      {
+        title: "Everything in the box",
+        body: "The V850III comes with the battery, a charger, a mini stand and a protection bag.",
+        image: "/products/godox-v850/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Off-camera lighting", body: "A strong slave flash for Godox setups." },
+      { title: "Manual shooters", body: "You choose the power, every time." },
+      { title: "Long shoots", body: "A lithium battery that lasts and recharges." },
+    ],
+    notFor:
+      "Anyone who wants automatic TTL exposure. The V850 is manual only. For TTL, look at the Godox V860III.",
+    specs: [
+      { label: "Versions", value: "V850III (newer) and V850II" },
+      { label: "Power", value: "76Ws (V850III)" },
+      { label: "Guide number", value: "About 60 (ISO 100, metres, 200mm)" },
+      { label: "Flash modes", value: "Manual, 22 steps from 1/1 to 1/128" },
+      { label: "Zoom", value: "20 to 200mm, manual" },
+      { label: "Head movement", value: "Swivel 0° to 330°, tilt -7° to 120° (V850III)" },
+      { label: "Flash duration", value: "1/300 to 1/20000 s (V850III)" },
+      { label: "Wireless", value: "Godox 2.4G, transmitter or receiver, 32 channels, about 100 m (V850III)" },
+      { label: "Battery", value: "7.2V 2600mAh Li-ion (V850III)" },
+      { label: "Full-power flashes", value: "About 450 (V850III)" },
+      { label: "Recycle time", value: "About 1.5 s (V850III)" },
+      { label: "Size", value: "199 × 71.5 × 60 mm (V850III)" },
+      { label: "Weight", value: "390 g without battery, 500 g with (V850III)" },
+    ],
+    faqs: [
+      {
+        q: "Will it work on my camera?",
+        a: "Tell us which camera you use when you order and we'll confirm it fits.",
+      },
+      {
+        q: "What's the difference between the II and the III?",
+        a: "The V850III is the newer model. Both are manual flashes. The V850III uses the same battery as the V1 and V860III.",
+      },
+      {
+        q: "Does it do TTL?",
+        a: "No. You set the power by hand. If you want TTL, look at the Godox V860III.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "v850-iii",
+        name: "Godox V850III",
+        price: 180_000,
+        badge: "Newer",
+        includes: ["Godox V850III flash", "Li-ion battery", "Battery charger", "Charger cable", "Mini stand", "Protection bag"],
+      },
+      {
+        id: "v850-ii",
+        name: "Godox V850II",
+        price: 200_000,
+        includes: ["Godox V850II flash"],
+      },
+    ],
+    specsNote: "Photos: TurnOnTheNight, Wikimedia Commons, CC BY-SA 4.0.",
+  },
+  {
+    slug: "godox-v860iii",
+    brand: "Godox",
+    name: "Godox V860III",
+    category: "Lighting",
+    tagline: "A TTL flash with a lithium battery and a modelling lamp",
+    headline: "A 76Ws TTL flash with HSS to 1/8000s, 480 full-power flashes per charge and a 1.5 s recycle.",
+    summary:
+      "The V860III does TTL, manual and multi flash, with high-speed sync up to 1/8000s. A switch moves you between TTL and manual in one step. It runs on a rechargeable Li-ion battery and has a dimmable LED modelling lamp to preview your light. The Godox 2.4G wireless system is built in. It comes in versions for Canon, Nikon, Sony, Fujifilm, Olympus/Panasonic and Pentax, so tell us which camera you use.",
+    image: "/products/godox-v860iii/main.jpg",
+    hero: "/products/godox-v860iii/hero.jpg",
+    gallery: [
+      { src: "/products/godox-v860iii/main.jpg", alt: "Godox V860III with the modelling lamp on" },
+      { src: "/products/godox-v860iii/g1.jpg", alt: "Godox V860III modelling lamp, close up" },
+      { src: "/products/godox-v860iii/g2.jpg", alt: "Godox V860III head tilting up and down" },
+      { src: "/products/godox-v860iii/g3.jpg", alt: "Godox V860III with an XPro trigger" },
+    ],
+    stats: [
+      { value: "76Ws", label: "Power" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "480", label: "Full-power flashes" },
+      { value: "1.5 s", label: "Recycle time" },
+    ],
+    highlights: [
+      {
+        title: "Modelling lamp",
+        body: "A dimmable LED lamp with 10 levels lets you see where the light falls before you shoot.",
+        image: "/products/godox-v860iii/h1.jpg",
+      },
+      {
+        title: "Quick TTL switch",
+        body: "A switch on the back moves you between TTL and manual in one step.",
+        image: "/products/godox-v860iii/h2.jpg",
+      },
+      {
+        title: "Built-in Godox wireless",
+        body: "Use it as a transmitter or receiver on the Godox 2.4G X system, up to 100 m. It works with Godox X-series triggers like the XPro.",
+        image: "/products/godox-v860iii/h3.jpg",
+      },
+      {
+        title: "Everything in the box",
+        body: "Comes with the Li-ion battery, a charger, a USB battery charger, a mini stand and a protection case.",
+        image: "/products/godox-v860iii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Event photographers", body: "TTL, fast recycling and 480 shots a charge." },
+      { title: "Wedding photographers", body: "Bounce and swivel for soft light." },
+      { title: "Off-camera setups", body: "Works as a wireless master or slave." },
+    ],
+    notFor:
+      "Anyone who wants a soft round head. For that, look at the Godox V1 or V1 Pro.",
+    specs: [
+      { label: "Versions", value: "V860III C (Canon), N (Nikon), S (Sony), F (Fujifilm), O (Olympus/Panasonic), P (Pentax)" },
+      { label: "Power", value: "76Ws" },
+      { label: "Guide number", value: "About 60 (ISO 100, metres, 200mm)" },
+      { label: "Flash modes", value: "TTL, manual and multi (up to 100 times, 199Hz)" },
+      { label: "Sync", value: "High-speed sync up to 1/8000s, first and second curtain" },
+      { label: "Zoom", value: "20 to 200mm, auto or manual" },
+      { label: "Head movement", value: "Swivel 0° to 330°, tilt -7° to 120°" },
+      { label: "Flash duration", value: "1/300 to 1/20000 s" },
+      { label: "Wireless", value: "Godox 2.4G, transmitter or receiver, about 100 m" },
+      { label: "Battery", value: "7.2V Li-ion" },
+      { label: "Full-power flashes", value: "About 480" },
+      { label: "Recycle time", value: "About 1.5 s" },
+      { label: "Size", value: "195 × 75 × 59 mm" },
+      { label: "Weight", value: "410 g without battery, 530 g with" },
+    ],
+    faqs: [
+      {
+        q: "Which version do I need?",
+        a: "The one for your camera brand: C for Canon, N for Nikon, S for Sony, F for Fujifilm, O for Olympus and Panasonic, P for Pentax. Tell us your camera when you order.",
+      },
+      {
+        q: "Can I share batteries with other Godox flashes?",
+        a: "Yes. The battery also fits the Godox V1 and V850III.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Godox V860III",
+        price: 300_000,
+        includes: ["Godox V860III flash", "Li-ion battery", "Charger", "USB battery charger", "USB cable", "Mini stand", "Protection case", "Instruction manual"],
+      },
+    ],
+  },
+  {
+    slug: "godox-v1-pro",
+    brand: "Godox",
+    name: "Godox V1 Pro",
+    category: "Lighting",
+    tagline: "A round-head flash with a detachable fill light",
+    headline: "A 76Ws round-head TTL flash that fires up to 100 full-power flashes in a row, with a clip-off sub flash.",
+    summary:
+      "The V1 Pro has a round head for soft, even light. It does TTL and manual with high-speed sync up to 1/8000s. The SU-1 sub flash clips on the front, so one flash can bounce light and add fill at the same time. It runs on a 2980mAh Li-ion battery, about 500 full-power flashes per charge. Choose the Canon or Sony version.",
+    image: "/products/godox-v1-pro/main.jpg",
+    hero: "/products/godox-v1-pro/hero.jpg",
+    gallery: [
+      { src: "/products/godox-v1-pro/main.jpg", alt: "Godox V1 Pro with its battery charging" },
+      { src: "/products/godox-v1-pro/g1.jpg", alt: "Godox V1 Pro-S, rear view with screen and buttons" },
+      { src: "/products/godox-v1-pro/g2.jpg", alt: "Portrait lit with the Godox V1 Pro" },
+      { src: "/products/godox-v1-pro/g3.jpg", alt: "Godox V1 Pro box contents" },
+    ],
+    stats: [
+      { value: "76Ws", label: "Power" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "500", label: "Full-power flashes" },
+      { value: "1.3 s", label: "Recycle time" },
+    ],
+    highlights: [
+      {
+        title: "Two lights in one",
+        body: "Clip the SU-1 sub flash on the front. Bounce the main head off a wall and the sub flash adds fill to the face.",
+        image: "/products/godox-v1-pro/h1.jpg",
+      },
+      {
+        title: "Magnetic accessories",
+        body: "The round head takes the Godox AK-R1 accessory kit (sold separately) for shaping and colouring the light.",
+        image: "/products/godox-v1-pro/h2.jpg",
+      },
+      {
+        title: "More power on long shoots",
+        body: "Fire up to 100 full-power flashes in a row. Add the PB960 power pack (sold separately) for even more.",
+        image: "/products/godox-v1-pro/h3.jpg",
+      },
+      {
+        title: "Built-in Godox wireless",
+        body: "Use it as a transmitter or receiver on the Godox 2.4G X system, 32 channels, up to 100 m.",
+        image: "/products/godox-v1-pro/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding photographers", body: "Soft light and lots of shots per charge." },
+      { title: "Event photographers", body: "Fast recycle and up to 100 flashes in a row." },
+      { title: "Portraits", body: "Round head plus sub flash for fill." },
+    ],
+    notFor:
+      "Shooters on a tight budget. The V860III gives TTL and the same power for less.",
+    specs: [
+      { label: "Versions", value: "V1 Pro C (Canon) and V1 Pro S (Sony)" },
+      { label: "Power", value: "76Ws" },
+      { label: "Flash modes", value: "TTL, manual and multi (up to 100 times, 199Hz)" },
+      { label: "Sync", value: "High-speed sync up to 1/8000s, first and second curtain" },
+      { label: "Zoom", value: "28 to 105mm, auto or manual" },
+      { label: "Head movement", value: "Swivel 0° to 330°, tilt -7° to 120°" },
+      { label: "Flash duration", value: "1/300 to 1/20000 s" },
+      { label: "Wireless", value: "Godox 2.4G, transmitter or receiver, 32 channels, about 100 m" },
+      { label: "Modelling lamp", value: "2 W LED" },
+      { label: "Battery", value: "7.2V 2980mAh Li-ion" },
+      { label: "Full-power flashes", value: "About 500" },
+      { label: "Recycle time", value: "About 1.3 s" },
+    ],
+    faqs: [
+      {
+        q: "Which version do I need?",
+        a: "Pick V1 Pro-C for Canon or V1 Pro-S for Sony. Tell us your camera when you order.",
+      },
+      {
+        q: "How is it different from the V1?",
+        a: "The V1 Pro adds the clip-off SU-1 sub flash, a bigger battery and up to 100 full-power flashes in a row.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "v1-pro-c",
+        name: "Godox V1 Pro-C (Canon)",
+        price: 390_000,
+        includes: ["Godox V1 Pro-C flash", "SU-1 sub flash", "Li-ion battery", "Charger", "USB-C cable", "Flash stand", "Storage bag"],
+      },
+      {
+        id: "v1-pro-s",
+        name: "Godox V1 Pro-S (Sony)",
+        price: 390_000,
+        includes: ["Godox V1 Pro-S flash", "SU-1 sub flash", "Li-ion battery", "Charger", "USB-C cable", "Flash stand", "Storage bag"],
+      },
+    ],
+    specsNote: "Photos: TurnOnTheNight, Wikimedia Commons, CC BY-SA 4.0.",
+  },
+  {
+    slug: "godox-v100",
+    brand: "Godox",
+    name: "Godox V100",
+    category: "Lighting",
+    tagline: "A 100Ws round-head flash with a touchscreen",
+    headline: "A 100Ws round-head flash with a colour touchscreen and 70 to 100 full-power flashes in a row.",
+    summary:
+      "The V100 is a round-head TTL flash with 100Ws at full power. You set it on a 2.3-inch colour touchscreen, with power from 1/1 to 1/256. It has the clip-off SU-1 sub flash from the V1 Pro, high-speed sync up to 1/8000s and the Godox 2.4G wireless system. Choose the Nikon or Sony version.",
+    image: "/products/godox-v100/main.jpg",
+    hero: "/products/godox-v100/hero.jpg",
+    gallery: [
+      { src: "/products/godox-v100/main.jpg", alt: "Godox V100 flashes on display, rear touchscreen" },
+      { src: "/products/godox-v100/g1.jpg", alt: "Godox V100 round-head flash" },
+      { src: "/products/godox-v100/g2.jpg", alt: "Godox V100 box contents" },
+      { src: "/products/godox-v100/g3.jpg", alt: "Portrait lit with bounce flash from the Godox V100" },
+    ],
+    stats: [
+      { value: "100Ws", label: "Power" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "400", label: "Full-power flashes" },
+      { value: "2.3 in", label: "Touchscreen" },
+    ],
+    highlights: [
+      {
+        title: "Sub flash for fill",
+        body: "Clip the SU-1 sub flash on the front. Bounce the main head and the sub flash lights the face.",
+        image: "/products/godox-v100/h1.jpg",
+      },
+      {
+        title: "Built for long shoots",
+        body: "It can fire 70 to 100 full-power flashes in a row.",
+        image: "/products/godox-v100/h2.jpg",
+      },
+      {
+        title: "Spare batteries",
+        body: "It runs on a 7.2V 2980mAh Li-ion battery. Extra batteries and chargers are sold separately.",
+        image: "/products/godox-v100/h3.jpg",
+      },
+      {
+        title: "Faster with a power pack",
+        body: "Plug in the PB960 power pack (sold separately) and full-power recycle drops to as fast as 0.8 s.",
+        image: "/products/godox-v100/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Weddings and events", body: "More power for bouncing in big rooms." },
+      { title: "Portraits", body: "Round head plus sub flash for soft fill." },
+      { title: "Off-camera setups", body: "Works as a wireless master or slave." },
+    ],
+    notFor:
+      "Anyone who wants a light, small flash. With the battery it weighs about 616 g.",
+    specs: [
+      { label: "Versions", value: "V100 N (Nikon) and V100 S (Sony)" },
+      { label: "Power", value: "100Ws" },
+      { label: "Flash modes", value: "TTL, manual and multi (up to 100 times, 100Hz)" },
+      { label: "Power output", value: "1/1 to 1/256" },
+      { label: "Sync", value: "High-speed sync up to 1/8000s, first and second curtain" },
+      { label: "Zoom", value: "28 to 105mm, auto or manual" },
+      { label: "Head movement", value: "Swivel 0° to 330°, tilt -7° to 120°" },
+      { label: "Flash duration", value: "1/300 to 1/20000 s" },
+      { label: "Screen", value: "2.3-inch colour touchscreen" },
+      { label: "Wireless", value: "Godox 2.4G, transmitter or receiver, 32 channels, about 100 m" },
+      { label: "Modelling lamp", value: "2 W LED" },
+      { label: "Battery", value: "7.2V 2980mAh Li-ion" },
+      { label: "Full-power flashes", value: "About 400" },
+      { label: "Recycle time", value: "About 1.7 s" },
+      { label: "Weight", value: "About 496 g without battery, 616 g with" },
+    ],
+    faqs: [
+      {
+        q: "Which version do I need?",
+        a: "Pick V100-N for Nikon or V100-S for Sony. Tell us your camera when you order.",
+      },
+      {
+        q: "How is it different from the V1 Pro?",
+        a: "The V100 has more power (100Ws against 76Ws), a colour touchscreen and power down to 1/256.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "v100-n",
+        name: "Godox V100-N (Nikon)",
+        price: 450_000,
+        includes: ["Godox V100-N flash", "Li-ion battery", "Adapter", "USB-C cable", "Mini stand", "Storage bag"],
+      },
+      {
+        id: "v100-s",
+        name: "Godox V100-S (Sony)",
+        price: 450_000,
+        includes: ["Godox V100-S flash", "Li-ion battery", "Adapter", "USB-C cable", "Mini stand", "Storage bag"],
+      },
+    ],
+    specsNote: "Photos: TurnOnTheNight, Wikimedia Commons, CC BY-SA 4.0.",
+  },
 ];
 
 export function getProduct(slug: string) {
