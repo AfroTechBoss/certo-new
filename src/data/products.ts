@@ -27989,6 +27989,985 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "sony-fe-50mm-f18",
+    brand: "Sony",
+    name: "Sony FE 50mm F1.8",
+    category: "Lenses",
+    tagline: "A small, light 50mm prime for Sony cameras",
+    headline: "A bright f/1.8 lens for soft backgrounds, at a low price.",
+    summary:
+      "The FE 50mm F1.8 is Sony's lowest-cost 50mm prime. It weighs just 186 g and fits any Sony E-mount camera. On a full-frame body it gives a natural view. On an APS-C body like the a6400 it acts like a 75mm portrait lens. The f/1.8 aperture lets in lots of light and blurs the background.",
+    image: "/products/sony-fe-50mm-f18/main.jpg",
+    hero: "/products/sony-fe-50mm-f18/hero.jpg",
+    gallery: [
+      { src: "/products/sony-fe-50mm-f18/main.jpg", alt: "Sony FE 50mm F1.8 lens" },
+      { src: "/products/sony-fe-50mm-f18/g1.jpg", alt: "Sony FE 50mm F1.8, side view" },
+    ],
+    stats: [
+      { value: "f/1.8", label: "Max aperture" },
+      { value: "186 g", label: "Weight" },
+      { value: "0.45 m", label: "Closest focus" },
+      { value: "49 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "Soft backgrounds",
+        body: "The f/1.8 aperture and 7 rounded blades give smooth background blur for portraits.",
+        image: "/products/sony-fe-50mm-f18/g1.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "At 186 g and 68.6 × 59.5 mm, it is easy to carry all day.",
+        image: "/products/sony-fe-50mm-f18/hero.jpg",
+      },
+      {
+        title: "Full frame or APS-C",
+        body: "It covers full frame. On an APS-C camera it works like a 75mm lens, a classic portrait length.",
+        image: "/products/sony-fe-50mm-f18/main.jpg",
+      },
+      {
+        title: "Good in low light",
+        body: "f/1.8 lets in much more light than a kit zoom, so you can keep your ISO lower indoors.",
+        image: "/products/sony-fe-50mm-f18/g1.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portraits", body: "Soft backgrounds and a flattering view." },
+      { title: "Low light", body: "Indoors, events and evenings." },
+      { title: "A first prime", body: "A cheap step up from the kit lens." },
+      { title: "Travel", body: "Small enough to always carry." },
+    ],
+    notFor:
+      "Anyone who needs a zoom, or close-up macro shots. The closest focus is 0.45 m.",
+    specs: [
+      { label: "Mount", value: "Sony E (full frame)" },
+      { label: "Focal length", value: "50mm (about 75mm on APS-C)" },
+      { label: "Max aperture", value: "f/1.8" },
+      { label: "Lens construction", value: "6 elements in 5 groups, 1 aspherical" },
+      { label: "Aperture blades", value: "7, circular" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Max magnification", value: "0.14×" },
+      { label: "Filter size", value: "49 mm" },
+      { label: "Stabilisation", value: "None in the lens" },
+      { label: "Size", value: "68.6 × 59.5 mm" },
+      { label: "Weight", value: "186 g" },
+    ],
+    specsNote:
+      "Photos: Commonists, Wikimedia Commons, CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits any Sony E-mount camera, full frame or APS-C, such as the a7 series, the a6000 series and the ZV-E10. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Does it have stabilisation?",
+        a: "No. If your camera has in-body stabilisation, that still works with this lens.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "fe-50-f18",
+        name: "Sony FE 50mm F1.8",
+        price: 480_000,
+        includes: ["Sony FE 50mm F1.8 lens", "(standard Sony box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "sony-e-pz-18-105mm-f4-g-oss",
+    brand: "Sony",
+    name: "Sony E PZ 18-105mm F4 G OSS",
+    category: "Lenses",
+    tagline: "A power zoom for Sony APS-C cameras",
+    headline: "Wide to zoom at f/4 the whole way, with smooth power zoom for video.",
+    summary:
+      "The E PZ 18-105mm F4 G OSS is a zoom for Sony APS-C cameras like the a6400 and ZV-E10. It covers about 27–157.5mm in full-frame terms. The f/4 aperture stays the same across the whole zoom range. Power zoom gives smooth zooms for video, and OSS keeps the image steady.",
+    image: "/products/sony-e-pz-18-105mm-f4-g-oss/main.jpg",
+    hero: "/products/sony-e-pz-18-105mm-f4-g-oss/hero.jpg",
+    gallery: [
+      { src: "/products/sony-e-pz-18-105mm-f4-g-oss/main.jpg", alt: "Sony E PZ 18-105mm F4 G OSS on a Sony a6000" },
+      { src: "/products/sony-e-pz-18-105mm-f4-g-oss/g1.jpg", alt: "Sony E PZ 18-105mm F4 G OSS on a Sony camera" },
+    ],
+    stats: [
+      { value: "18–105mm", label: "Focal length" },
+      { value: "f/4", label: "Constant aperture" },
+      { value: "OSS", label: "Optical stabilisation" },
+      { value: "72 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "Smooth power zoom",
+        body: "The motor zoom moves at an even speed, so zooms in video look smooth.",
+        image: "/products/sony-e-pz-18-105mm-f4-g-oss/g1.jpg",
+      },
+      {
+        title: "f/4 all the way",
+        body: "The aperture stays at f/4 from 18mm to 105mm, so exposure doesn't change as you zoom.",
+        image: "/products/sony-e-pz-18-105mm-f4-g-oss/hero.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "Optical SteadyShot (OSS) reduces shake for handheld photos and video.",
+        image: "/products/sony-e-pz-18-105mm-f4-g-oss/main.jpg",
+      },
+      {
+        title: "One lens for most jobs",
+        body: "About 27–157.5mm in full-frame terms covers wide rooms through to portraits and events.",
+        image: "/products/sony-e-pz-18-105mm-f4-g-oss/g1.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Video makers", body: "Smooth power zoom and steady footage." },
+      { title: "Events", body: "Wide to tight without changing lenses." },
+      { title: "Travel", body: "One lens for most scenes." },
+      { title: "Kit lens upgrade", body: "Longer reach and a constant f/4." },
+    ],
+    notFor:
+      "Full-frame shooters. This lens is made for APS-C, so a full-frame camera will crop the image.",
+    specs: [
+      { label: "Mount", value: "Sony E (APS-C)" },
+      { label: "Focal length", value: "18–105mm (about 27–157.5mm full-frame equivalent)" },
+      { label: "Max aperture", value: "f/4, constant" },
+      { label: "Lens construction", value: "16 elements in 12 groups" },
+      { label: "Zoom", value: "Power zoom" },
+      { label: "Stabilisation", value: "Optical SteadyShot (OSS)" },
+      { label: "Closest focus", value: "0.45 m at 18mm" },
+      { label: "Filter size", value: "72 mm" },
+    ],
+    specsNote:
+      "Photos: Khairil Yusof (CC BY 2.0) and Macflies (CC BY-SA 4.0), Wikimedia Commons. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Sony E-mount cameras. It is made for APS-C bodies like the a6000 series and ZV-E10. On a full-frame body it works in crop mode.",
+      },
+      {
+        q: "Is it good for video?",
+        a: "Yes. The power zoom gives smooth, even zooms, and OSS helps with handheld shots.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "e-pz-18-105-f4",
+        name: "Sony E PZ 18-105mm F4 G OSS",
+        price: 880_000,
+        includes: ["Sony E PZ 18-105mm F4 G OSS lens", "(standard Sony box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "sony-fe-16-35mm-f4-za-oss",
+    brand: "Sony",
+    name: "Sony Vario-Tessar T* FE 16-35mm F4 ZA OSS",
+    category: "Lenses",
+    tagline: "A wide ZEISS zoom for Sony full-frame cameras",
+    headline: "Wide views for landscapes, buildings and rooms, with stabilisation built in.",
+    summary:
+      "The FE 16-35mm F4 ZA OSS is a wide-angle zoom made with ZEISS. It fits Sony E-mount cameras and covers full frame. The f/4 aperture stays the same as you zoom. OSS steadies handheld shots, and it focuses as close as 0.28 m. It weighs 518 g.",
+    image: "/products/sony-fe-16-35mm-f4-za-oss/main.jpg",
+    hero: "/products/sony-fe-16-35mm-f4-za-oss/hero.jpg",
+    gallery: [
+      { src: "/products/sony-fe-16-35mm-f4-za-oss/main.jpg", alt: "Sony FE 16-35mm F4 ZA OSS lens" },
+      { src: "/products/sony-fe-16-35mm-f4-za-oss/g1.jpg", alt: "Sony a7 II with the FE 16-35mm F4 ZA OSS" },
+      { src: "/products/sony-fe-16-35mm-f4-za-oss/g2.jpg", alt: "Sony a7 II with a wide-angle lens" },
+      { src: "/products/sony-fe-16-35mm-f4-za-oss/g3.jpg", alt: "Sony camera gear with the FE 16-35mm F4" },
+    ],
+    stats: [
+      { value: "16–35mm", label: "Focal length" },
+      { value: "f/4", label: "Constant aperture" },
+      { value: "OSS", label: "Optical stabilisation" },
+      { value: "518 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Go wide",
+        body: "16mm fits big landscapes, tall buildings and small rooms into one frame.",
+        image: "/products/sony-fe-16-35mm-f4-za-oss/h1.jpg",
+      },
+      {
+        title: "ZEISS optics",
+        body: "A ZEISS Vario-Tessar T* design with 12 elements in 10 groups.",
+        image: "/products/sony-fe-16-35mm-f4-za-oss/h2.jpg",
+      },
+      {
+        title: "Steady handheld",
+        body: "Optical SteadyShot (OSS) helps when you shoot without a tripod.",
+        image: "/products/sony-fe-16-35mm-f4-za-oss/h3.jpg",
+      },
+      {
+        title: "Get close",
+        body: "It focuses down to 0.28 m, so you can put a near subject in front of a wide scene.",
+        image: "/products/sony-fe-16-35mm-f4-za-oss/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Landscapes", body: "Wide views with a steady f/4." },
+      { title: "Property and interiors", body: "Fit whole rooms in." },
+      { title: "Travel", body: "Streets, buildings and city views." },
+      { title: "Vlogging", body: "Wide enough to film yourself." },
+    ],
+    notFor:
+      "Anyone who needs a fast lens for low light or strong background blur. It stops at f/4.",
+    specs: [
+      { label: "Mount", value: "Sony E (full frame)" },
+      { label: "Focal length", value: "16–35mm (about 24–52.5mm on APS-C)" },
+      { label: "Max aperture", value: "f/4, constant" },
+      { label: "Lens construction", value: "12 elements in 10 groups" },
+      { label: "Stabilisation", value: "Optical SteadyShot (OSS)" },
+      { label: "Closest focus", value: "0.28 m" },
+      { label: "Max magnification", value: "0.19×" },
+      { label: "Weight", value: "518 g" },
+    ],
+    specsNote:
+      "Photos: Falcon® Photography, Wikimedia Commons, CC BY-SA 2.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits any Sony E-mount camera, full frame or APS-C, such as the a7 series, the a6000 series and the ZV-E10. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Is f/4 bright enough?",
+        a: "For landscapes, buildings and daylight, yes. OSS also helps in dim light. For dark events, a faster lens is better.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "fe-16-35-f4",
+        name: "Sony Vario-Tessar T* FE 16-35mm F4 ZA OSS",
+        price: 1_600_000,
+        includes: ["Sony Vario-Tessar T* FE 16-35mm F4 ZA OSS lens", "(standard Sony box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "sony-fe-24-70mm-f28-gm",
+    brand: "Sony",
+    name: "Sony FE 24-70mm F2.8 GM",
+    category: "Lenses",
+    tagline: "Sony's pro standard zoom, G Master quality",
+    headline: "A bright f/2.8 zoom for weddings, events and everyday pro work.",
+    summary:
+      "The FE 24-70mm F2.8 GM is a G Master zoom for Sony full-frame cameras. It covers wide to short telephoto at f/2.8 all the way. This is the first version (SEL2470GM). It has 18 elements in 13 groups and weighs 886 g. It has no stabilisation in the lens, so it relies on your camera's in-body stabilisation if it has one.",
+    image: "/products/sony-fe-24-70mm-f28-gm/main.jpg",
+    hero: "/products/sony-fe-24-70mm-f28-gm/hero.jpg",
+    gallery: [
+      { src: "/products/sony-fe-24-70mm-f28-gm/main.jpg", alt: "Sony FE 24-70mm F2.8 GM lens" },
+      { src: "/products/sony-fe-24-70mm-f28-gm/g1.jpg", alt: "Sony FE 24-70mm F2.8 GM, side view" },
+      { src: "/products/sony-fe-24-70mm-f28-gm/g2.jpg", alt: "Sony FE 24-70mm F2.8 GM, lens markings" },
+      { src: "/products/sony-fe-24-70mm-f28-gm/g3.jpg", alt: "Sony a9 with the FE 24-70mm F2.8 GM" },
+    ],
+    stats: [
+      { value: "24–70mm", label: "Focal length" },
+      { value: "f/2.8", label: "Constant aperture" },
+      { value: "0.38 m", label: "Closest focus" },
+      { value: "886 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Inside the lens",
+        body: "18 elements in 13 groups, built to Sony's top G Master standard.",
+        image: "/products/sony-fe-24-70mm-f28-gm/h1.jpg",
+      },
+      {
+        title: "Built for pros",
+        body: "A solid lens made for daily work at weddings, events and shoots.",
+        image: "/products/sony-fe-24-70mm-f28-gm/h2.jpg",
+      },
+      {
+        title: "f/2.8 all the way",
+        body: "Bright at every focal length, so you can shoot in dim rooms and blur backgrounds.",
+        image: "/products/sony-fe-24-70mm-f28-gm/h3.jpg",
+      },
+      {
+        title: "Wide to portrait",
+        body: "24mm for groups and rooms, 70mm for portraits, in one lens.",
+        image: "/products/sony-fe-24-70mm-f28-gm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Weddings", body: "One lens for most of the day." },
+      { title: "Events", body: "Bright f/2.8 indoors." },
+      { title: "Portraits", body: "70mm at f/2.8." },
+      { title: "Video", body: "A versatile zoom for filming." },
+    ],
+    notFor:
+      "Anyone who wants a light lens. At 886 g it is heavy. It also has no stabilisation in the lens.",
+    specs: [
+      { label: "Version", value: "First version (SEL2470GM)" },
+      { label: "Mount", value: "Sony E (full frame)" },
+      { label: "Focal length", value: "24–70mm (about 36–105mm on APS-C)" },
+      { label: "Max aperture", value: "f/2.8, constant" },
+      { label: "Lens construction", value: "18 elements in 13 groups" },
+      { label: "Stabilisation", value: "None in the lens" },
+      { label: "Closest focus", value: "0.38 m" },
+      { label: "Max magnification", value: "0.24×" },
+      { label: "Filter size", value: "82 mm" },
+      { label: "Size", value: "87.6 × 136 mm" },
+      { label: "Weight", value: "886 g" },
+    ],
+    specsNote:
+      "Photos: Esquilo (CC BY-SA 3.0), PantheraLeo1359531 (CC BY 4.0), Sony Europe (CC BY 4.0) and TAKA@P.P.R.S (CC BY-SA 2.0), Wikimedia Commons. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits any Sony E-mount camera, full frame or APS-C, such as the a7 series, the a6000 series and the ZV-E10. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Is this the GM II?",
+        a: "No. This is the first version (SEL2470GM). Message us if you want the newer GM II instead.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "fe-24-70-gm",
+        name: "Sony FE 24-70mm F2.8 GM",
+        price: 2_200_000,
+        includes: ["Sony FE 24-70mm F2.8 GM lens", "(standard Sony box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "sony-fe-70-200mm-f28-gm-oss",
+    brand: "Sony",
+    name: "Sony FE 70-200mm F2.8 GM OSS",
+    category: "Lenses",
+    tagline: "Sony's pro telephoto zoom, with stabilisation",
+    headline: "A bright f/2.8 telephoto for sport, weddings and portraits.",
+    summary:
+      "The FE 70-200mm F2.8 GM OSS is a G Master telephoto zoom for Sony full-frame cameras. It stays at f/2.8 through the whole zoom range. Optical SteadyShot (OSS) helps with handheld shots. An 11-blade circular aperture gives smooth background blur. This is the first version, not the GM II.",
+    image: "/products/sony-fe-70-200mm-f28-gm-oss/main.jpg",
+    hero: "/products/sony-fe-70-200mm-f28-gm-oss/hero.jpg",
+    gallery: [
+      { src: "/products/sony-fe-70-200mm-f28-gm-oss/main.jpg", alt: "Sony FE 70-200mm F2.8 GM OSS lenses in a shop display" },
+    ],
+    stats: [
+      { value: "70–200mm", label: "Focal length" },
+      { value: "f/2.8", label: "Constant aperture" },
+      { value: "OSS", label: "Optical stabilisation" },
+      { value: "11", label: "Aperture blades" },
+    ],
+    highlights: [
+      {
+        title: "Reach the action",
+        body: "70–200mm brings far subjects close at sport, stage and wedding events.",
+        image: "/products/sony-fe-70-200mm-f28-gm-oss/hero.jpg",
+      },
+      {
+        title: "f/2.8 all the way",
+        body: "Bright at every focal length, for fast shutter speeds indoors.",
+        image: "/products/sony-fe-70-200mm-f28-gm-oss/main.jpg",
+      },
+      {
+        title: "Steady handheld",
+        body: "Optical SteadyShot (OSS) helps keep long shots sharp without a tripod.",
+        image: "/products/sony-fe-70-200mm-f28-gm-oss/hero.jpg",
+      },
+      {
+        title: "Smooth blur",
+        body: "An 11-blade circular aperture gives soft, round background blur.",
+        image: "/products/sony-fe-70-200mm-f28-gm-oss/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Sport", body: "Fast shutter speeds at f/2.8." },
+      { title: "Weddings", body: "Candid shots from a distance." },
+      { title: "Portraits", body: "Strong background blur at 200mm." },
+      { title: "Stage and events", body: "Reach from the back of the room." },
+    ],
+    notFor:
+      "Anyone who wants a light or small lens. This is a big pro telephoto.",
+    specs: [
+      { label: "Version", value: "First version (SEL70200GM)" },
+      { label: "Mount", value: "Sony E (full frame)" },
+      { label: "Focal length", value: "70–200mm (about 105–300mm on APS-C)" },
+      { label: "Max aperture", value: "f/2.8, constant" },
+      { label: "Stabilisation", value: "Optical SteadyShot (OSS)" },
+      { label: "Aperture blades", value: "11, circular" },
+      { label: "Closest focus", value: "0.96 m" },
+    ],
+    specsNote:
+      "Photos: Solomon203, Wikimedia Commons, CC BY-SA 4.0. Specifications are Sony's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits any Sony E-mount camera, full frame or APS-C, such as the a7 series, the a6000 series and the ZV-E10. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Is this the GM II?",
+        a: "No. This is the first version (SEL70200GM). Message us if you want the newer GM II instead.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "fe-70-200-gm",
+        name: "Sony FE 70-200mm F2.8 GM OSS",
+        price: 2_400_000,
+        includes: ["Sony FE 70-200mm F2.8 GM OSS lens", "(standard Sony box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "nikon-af-50mm-f18d",
+    brand: "Nikon",
+    name: "Nikon AF Nikkor 50mm f/1.8D",
+    category: "Lenses",
+    tagline: "Nikon's classic low-cost 50mm prime",
+    headline: "A tiny, bright f/1.8 lens for portraits and low light.",
+    summary:
+      "The AF Nikkor 50mm f/1.8D is a small, light 50mm prime for Nikon F-mount cameras. It weighs about 155 g. The f/1.8 aperture lets in lots of light and blurs the background. It has no focus motor inside, so it only autofocuses on cameras with a built-in focus motor, like the D7000 series, D750 and D850.",
+    image: "/products/nikon-af-50mm-f18d/main.jpg",
+    hero: "/products/nikon-af-50mm-f18d/hero.jpg",
+    gallery: [
+      { src: "/products/nikon-af-50mm-f18d/main.jpg", alt: "Nikon AF Nikkor 50mm f/1.8D lens" },
+      { src: "/products/nikon-af-50mm-f18d/g1.jpg", alt: "Nikon AF Nikkor 50mm f/1.8D with a lens hood" },
+      { src: "/products/nikon-af-50mm-f18d/g2.jpg", alt: "Nikon AF Nikkor 50mm f/1.8D, front view" },
+      { src: "/products/nikon-af-50mm-f18d/g3.jpg", alt: "Nikon AF Nikkor 50mm f/1.8D focus scale" },
+    ],
+    stats: [
+      { value: "f/1.8", label: "Max aperture" },
+      { value: "About 155 g", label: "Weight" },
+      { value: "0.45 m", label: "Closest focus" },
+      { value: "52 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "Soft backgrounds",
+        body: "f/1.8 blurs the background behind your subject.",
+        image: "/products/nikon-af-50mm-f18d/h1.jpg",
+      },
+      {
+        title: "Tiny and light",
+        body: "About 155 g, so it hardly adds weight to your bag.",
+        image: "/products/nikon-af-50mm-f18d/h2.jpg",
+      },
+      {
+        title: "Portrait length on DX",
+        body: "On a DX camera it works like a 75mm lens, a classic portrait length.",
+        image: "/products/nikon-af-50mm-f18d/h3.jpg",
+      },
+      {
+        title: "Good in low light",
+        body: "f/1.8 lets in much more light than a kit zoom.",
+        image: "/products/nikon-af-50mm-f18d/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portraits", body: "Soft backgrounds for a low price." },
+      { title: "Low light", body: "Indoors and evenings." },
+      { title: "Full-frame Nikon DSLRs", body: "Natural 50mm view." },
+      { title: "Tight budgets", body: "A cheap first prime." },
+    ],
+    notFor:
+      "Owners of the D3000 and D5000 series. These cameras have no focus motor, so this lens will only focus by hand. Pick the AF-S 50mm f/1.8G instead.",
+    specs: [
+      { label: "Mount", value: "Nikon F (FX, full frame)" },
+      { label: "Focal length", value: "50mm (about 75mm on DX)" },
+      { label: "Aperture range", value: "f/1.8 to f/22" },
+      { label: "Lens construction", value: "6 elements in 5 groups" },
+      { label: "Aperture blades", value: "7" },
+      { label: "Autofocus", value: "Driven by the camera body (no motor in the lens)" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Filter size", value: "52 mm" },
+      { label: "Weight", value: "About 155 g" },
+    ],
+    specsNote:
+      "Photos: Mk2010 (CC BY-SA 4.0), Revital Salomon (CC BY-SA 4.0), P.hammer (CC BY-SA 3.0), Joydeep (CC BY-SA 3.0), Phiarc (CC BY-SA 3.0) and Jastrow (CC BY 2.5), Wikimedia Commons. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it autofocus on my camera?",
+        a: "Only on Nikon bodies with a built-in focus motor, such as the D7000 series, D200, D300, D610, D750 and D850. On the D3000 and D5000 series you must focus by hand. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "What's the difference from the 50mm f/1.8G?",
+        a: "The f/1.8G has its own focus motor, so it autofocuses on every Nikon DSLR. The f/1.8D is smaller and cheaper.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "af-50-f18d",
+        name: "Nikon AF Nikkor 50mm f/1.8D",
+        price: 450_000,
+        includes: ["Nikon AF Nikkor 50mm f/1.8D lens", "(standard Nikon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "nikon-af-s-50mm-f18g",
+    brand: "Nikon",
+    name: "Nikon AF-S Nikkor 50mm f/1.8G",
+    category: "Lenses",
+    tagline: "A bright 50mm that autofocuses on every Nikon DSLR",
+    headline: "Soft backgrounds and quiet autofocus, for any Nikon F-mount camera.",
+    summary:
+      "The AF-S Nikkor 50mm f/1.8G is a light 50mm prime with its own Silent Wave Motor. That means it autofocuses on every Nikon DSLR, including the D3500 and D5600. The f/1.8 aperture lets in lots of light and blurs the background. On a DX camera it works like a 75mm portrait lens.",
+    image: "/products/nikon-af-s-50mm-f18g/main.jpg",
+    hero: "/products/nikon-af-s-50mm-f18g/hero.jpg",
+    gallery: [
+      { src: "/products/nikon-af-s-50mm-f18g/main.jpg", alt: "Nikon AF-S Nikkor 50mm f/1.8G lens" },
+      { src: "/products/nikon-af-s-50mm-f18g/g1.jpg", alt: "Nikon AF-S Nikkor 50mm f/1.8G with hood, side view" },
+      { src: "/products/nikon-af-s-50mm-f18g/g2.jpg", alt: "Nikon AF-S Nikkor 50mm f/1.8G with hood" },
+      { src: "/products/nikon-af-s-50mm-f18g/g3.jpg", alt: "Nikon D600 with a 50mm f/1.8G lens" },
+    ],
+    stats: [
+      { value: "f/1.8", label: "Max aperture" },
+      { value: "About 185 g", label: "Weight" },
+      { value: "0.45 m", label: "Closest focus" },
+      { value: "58 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "Autofocus on any Nikon DSLR",
+        body: "The built-in Silent Wave Motor (SWM) focuses quickly and quietly, even on the D3000 and D5000 series.",
+        image: "/products/nikon-af-s-50mm-f18g/h1.jpg",
+      },
+      {
+        title: "Soft backgrounds",
+        body: "f/1.8 separates your subject from the background.",
+        image: "/products/nikon-af-s-50mm-f18g/h2.jpg",
+      },
+      {
+        title: "Portrait length on DX",
+        body: "On a DX camera it works like a 75mm lens.",
+        image: "/products/nikon-af-s-50mm-f18g/h3.jpg",
+      },
+      {
+        title: "Manual touch-up",
+        body: "M/A mode lets you turn the focus ring at any time to fine-tune focus.",
+        image: "/products/nikon-af-s-50mm-f18g/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portraits", body: "Soft backgrounds and sharp eyes." },
+      { title: "Low light", body: "Indoors and evenings." },
+      { title: "Beginner Nikon users", body: "Works on entry-level DSLRs." },
+      { title: "Full frame", body: "A natural 50mm view." },
+    ],
+    notFor:
+      "Anyone who needs a zoom, or close-up macro shots. The closest focus is 0.45 m.",
+    specs: [
+      { label: "Mount", value: "Nikon F (FX, full frame)" },
+      { label: "Focal length", value: "50mm (about 75mm on DX)" },
+      { label: "Aperture range", value: "f/1.8 to f/16" },
+      { label: "Lens construction", value: "7 elements in 6 groups, 1 aspherical" },
+      { label: "Autofocus", value: "Silent Wave Motor (SWM), M/A mode" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Max magnification", value: "0.15×" },
+      { label: "Filter size", value: "58 mm" },
+      { label: "Weight", value: "About 185 g" },
+    ],
+    specsNote:
+      "Photos: Lechatjaune and Frankie Fouganthin, Wikimedia Commons, CC BY-SA 3.0. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Nikon F-mount DSLRs, such as the D3500, D5600, D7500, D750 and D850. It also works on Nikon Z mirrorless cameras with the FTZ adapter. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "What's the difference from the 50mm f/1.8D?",
+        a: "The f/1.8G has its own focus motor, so it autofocuses on every Nikon DSLR. The f/1.8D only autofocuses on bodies with a built-in motor.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "af-s-50-f18g",
+        name: "Nikon AF-S Nikkor 50mm f/1.8G",
+        price: 500_000,
+        includes: ["Nikon AF-S Nikkor 50mm f/1.8G lens", "(standard Nikon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "nikon-af-s-dx-35mm-f18g",
+    brand: "Nikon",
+    name: "Nikon AF-S DX Nikkor 35mm f/1.8G",
+    category: "Lenses",
+    tagline: "The everyday prime for Nikon DX cameras",
+    headline: "A natural view and soft backgrounds, on any Nikon DX camera.",
+    summary:
+      "The AF-S DX Nikkor 35mm f/1.8G is a small prime made for Nikon DX (APS-C) cameras. On these cameras it gives a natural view, like a 50mm on full frame. The f/1.8 aperture is great in low light and blurs the background. It has its own focus motor, so it autofocuses on every Nikon DSLR. It weighs 200 g.",
+    image: "/products/nikon-af-s-dx-35mm-f18g/main.jpg",
+    hero: "/products/nikon-af-s-dx-35mm-f18g/hero.jpg",
+    gallery: [
+      { src: "/products/nikon-af-s-dx-35mm-f18g/main.jpg", alt: "Nikon AF-S DX Nikkor 35mm f/1.8G lens" },
+      { src: "/products/nikon-af-s-dx-35mm-f18g/g1.jpg", alt: "Nikon AF-S DX Nikkor 35mm f/1.8G, side view" },
+      { src: "/products/nikon-af-s-dx-35mm-f18g/g2.jpg", alt: "Nikon AF-S DX Nikkor 35mm f/1.8G, angled view" },
+      { src: "/products/nikon-af-s-dx-35mm-f18g/g3.jpg", alt: "Nikon AF-S DX Nikkor 35mm f/1.8G with HB-46 hood" },
+    ],
+    stats: [
+      { value: "f/1.8", label: "Max aperture" },
+      { value: "200 g", label: "Weight" },
+      { value: "0.30 m", label: "Closest focus" },
+      { value: "52 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "A natural view",
+        body: "On a DX camera, 35mm looks close to what your eyes see.",
+        image: "/products/nikon-af-s-dx-35mm-f18g/h1.jpg",
+      },
+      {
+        title: "Good in low light",
+        body: "f/1.8 lets in much more light than the kit lens.",
+        image: "/products/nikon-af-s-dx-35mm-f18g/h2.jpg",
+      },
+      {
+        title: "Autofocus on any Nikon DSLR",
+        body: "The built-in Silent Wave Motor focuses on every Nikon DSLR, including the D3500 and D5600.",
+        image: "/products/nikon-af-s-dx-35mm-f18g/h3.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "At 200 g and 70 × 52.5 mm, it is easy to carry every day.",
+        image: "/products/nikon-af-s-dx-35mm-f18g/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Everyday shooting", body: "Street, family and travel." },
+      { title: "Low light", body: "Indoors and evenings." },
+      { title: "Food and products", body: "Focuses as close as 0.30 m." },
+      { title: "Kit lens upgrade", body: "A big step up in light." },
+    ],
+    notFor:
+      "Full-frame shooters. This lens is made for DX, so a full-frame camera will crop the image.",
+    specs: [
+      { label: "Mount", value: "Nikon F (DX, APS-C)" },
+      { label: "Focal length", value: "35mm (about 52.5mm full-frame equivalent)" },
+      { label: "Max aperture", value: "f/1.8" },
+      { label: "Lens construction", value: "8 elements in 6 groups, 1 aspherical" },
+      { label: "Aperture blades", value: "7" },
+      { label: "Autofocus", value: "Silent Wave Motor (SWM)" },
+      { label: "Closest focus", value: "0.30 m" },
+      { label: "Max magnification", value: "0.16×" },
+      { label: "Filter size", value: "52 mm" },
+      { label: "Size", value: "70 × 52.5 mm" },
+      { label: "Weight", value: "200 g" },
+    ],
+    specsNote:
+      "Photos: Luke Nadeau (CC BY 2.0), Ajepbah (CC BY-SA 3.0), Fletcher6 (CC BY-SA 3.0) and TAKA@P.P.R.S (CC BY-SA 2.0), Wikimedia Commons. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Nikon F-mount DSLRs. It is made for DX (APS-C) bodies like the D3500, D5600 and D7500. On a full-frame body it works in DX crop mode. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "35mm or 50mm?",
+        a: "On a DX camera, 35mm gives a natural everyday view. 50mm is tighter, better for portraits.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "af-s-dx-35-f18g",
+        name: "Nikon AF-S DX Nikkor 35mm f/1.8G",
+        price: 500_000,
+        includes: ["Nikon AF-S DX Nikkor 35mm f/1.8G lens", "(standard Nikon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "nikon-af-s-70-300mm-vr",
+    brand: "Nikon",
+    name: "Nikon AF-S VR Zoom-Nikkor 70-300mm f/4.5-5.6G IF-ED",
+    category: "Lenses",
+    tagline: "A stabilised telephoto zoom for Nikon cameras",
+    headline: "Get closer to sport, wildlife and kids, with VR to keep shots steady.",
+    summary:
+      "The AF-S VR 70-300mm f/4.5-5.6G is a telephoto zoom for Nikon F-mount cameras. It covers full frame. On a DX camera it reaches about 450mm in full-frame terms. VR II stabilisation steadies handheld shots, and the Silent Wave Motor focuses quietly. It weighs 745 g.",
+    image: "/products/nikon-af-s-70-300mm-vr/main.jpg",
+    hero: "/products/nikon-af-s-70-300mm-vr/hero.jpg",
+    gallery: [
+      { src: "/products/nikon-af-s-70-300mm-vr/main.jpg", alt: "Nikon AF-S VR 70-300mm f/4.5-5.6G lens" },
+      { src: "/products/nikon-af-s-70-300mm-vr/g1.jpg", alt: "Nikon AF-S VR 70-300mm with lens cap and hood" },
+      { src: "/products/nikon-af-s-70-300mm-vr/g2.jpg", alt: "Nikon D700 with the AF-S VR 70-300mm" },
+      { src: "/products/nikon-af-s-70-300mm-vr/g3.jpg", alt: "Nikon AF-S VR 70-300mm, side view" },
+    ],
+    stats: [
+      { value: "70–300mm", label: "Focal length" },
+      { value: "VR II", label: "Stabilisation" },
+      { value: "745 g", label: "Weight" },
+      { value: "67 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "Long reach",
+        body: "300mm brings far subjects close. On DX it works like 105–450mm.",
+        image: "/products/nikon-af-s-70-300mm-vr/h1.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "VR II stabilisation helps keep handheld telephoto shots sharp.",
+        image: "/products/nikon-af-s-70-300mm-vr/h2.jpg",
+      },
+      {
+        title: "Quiet focus",
+        body: "The Silent Wave Motor (SWM) and internal focusing (IF) focus quickly and quietly.",
+        image: "/products/nikon-af-s-70-300mm-vr/h3.jpg",
+      },
+      {
+        title: "Clear images",
+        body: "2 ED glass elements help reduce colour fringing.",
+        image: "/products/nikon-af-s-70-300mm-vr/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Sport", body: "Kids' games and matches." },
+      { title: "Wildlife", body: "Birds and animals at a distance." },
+      { title: "Events", body: "Speeches and stage from the back." },
+      { title: "Portraits", body: "Tight shots with soft backgrounds." },
+    ],
+    notFor:
+      "Low-light indoor sport. The aperture is f/4.5 to f/5.6, so it needs good light for fast action.",
+    specs: [
+      { label: "Mount", value: "Nikon F (FX, full frame)" },
+      { label: "Focal length", value: "70–300mm (about 105–450mm on DX)" },
+      { label: "Aperture range", value: "f/4.5–5.6 to f/32" },
+      { label: "Lens construction", value: "17 elements in 12 groups, 2 ED" },
+      { label: "Aperture blades", value: "9" },
+      { label: "Stabilisation", value: "VR II" },
+      { label: "Autofocus", value: "Silent Wave Motor (SWM), internal focusing" },
+      { label: "Closest focus", value: "1.5 m" },
+      { label: "Filter size", value: "67 mm" },
+      { label: "Size", value: "80 × 143.5 mm" },
+      { label: "Weight", value: "745 g" },
+    ],
+    specsNote:
+      "Photos: FASTILY (CC BY-SA 4.0), yoppy (CC BY 2.0), いのやん@ヨシ (CC BY 2.1 JP) and Trainler (CC BY-SA 3.0), Wikimedia Commons. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Nikon F-mount DSLRs, such as the D3500, D5600, D7500, D750 and D850. It also works on Nikon Z mirrorless cameras with the FTZ adapter. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Is this the newer AF-P 70-300mm?",
+        a: "No. This is the AF-S VR model, which works on all Nikon DSLRs. Message us if you want a different 70-300mm.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "af-s-70-300-vr",
+        name: "Nikon AF-S VR Zoom-Nikkor 70-300mm f/4.5-5.6G IF-ED",
+        price: 500_000,
+        includes: ["Nikon AF-S VR Zoom-Nikkor 70-300mm f/4.5-5.6G IF-ED lens", "(standard Nikon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "nikon-af-s-dx-18-140mm-vr",
+    brand: "Nikon",
+    name: "Nikon AF-S DX Nikkor 18-140mm f/3.5-5.6G ED VR",
+    category: "Lenses",
+    tagline: "One lens for almost everything, on Nikon DX cameras",
+    headline: "Wide to telephoto in one lens, with 4 stops of VR.",
+    summary:
+      "The AF-S DX Nikkor 18-140mm f/3.5-5.6G ED VR is an all-in-one zoom for Nikon DX (APS-C) cameras. It covers about 27–210mm in full-frame terms. That means wide rooms and landscapes through to portraits and far subjects. VR stabilisation gives up to 4 stops of shake reduction. It weighs 490 g.",
+    image: "/products/nikon-af-s-dx-18-140mm-vr/main.jpg",
+    hero: "/products/nikon-af-s-dx-18-140mm-vr/hero.jpg",
+    gallery: [
+      { src: "/products/nikon-af-s-dx-18-140mm-vr/main.jpg", alt: "Nikon AF-S DX Nikkor 18-140mm f/3.5-5.6G ED VR lens" },
+      { src: "/products/nikon-af-s-dx-18-140mm-vr/g1.jpg", alt: "Nikon D7500 with the AF-S DX 18-140mm VR" },
+      { src: "/products/nikon-af-s-dx-18-140mm-vr/g2.jpg", alt: "Nikon AF-S DX 18-140mm VR, side view" },
+      { src: "/products/nikon-af-s-dx-18-140mm-vr/g3.jpg", alt: "Nikon AF-S DX 18-140mm VR, front view" },
+    ],
+    stats: [
+      { value: "18–140mm", label: "Focal length" },
+      { value: "4 stops", label: "VR (CIPA)" },
+      { value: "490 g", label: "Weight" },
+      { value: "67 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "One lens, many jobs",
+        body: "About 27–210mm in full-frame terms, so you rarely need to change lenses.",
+        image: "/products/nikon-af-s-dx-18-140mm-vr/h1.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "VR gives up to 4 stops of shake reduction (CIPA standard).",
+        image: "/products/nikon-af-s-dx-18-140mm-vr/h2.jpg",
+      },
+      {
+        title: "Sharp and clear",
+        body: "1 ED and 1 aspherical element in a 17-element design.",
+        image: "/products/nikon-af-s-dx-18-140mm-vr/h3.jpg",
+      },
+      {
+        title: "Close focus",
+        body: "It focuses as close as 0.45 m.",
+        image: "/products/nikon-af-s-dx-18-140mm-vr/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Travel", body: "One lens for the whole trip." },
+      { title: "Family and events", body: "Wide groups to tight faces." },
+      { title: "Kit lens upgrade", body: "Much more reach than 18-55mm." },
+      { title: "Video", body: "VR helps with handheld clips." },
+    ],
+    notFor:
+      "Low-light shooting without flash. The aperture is f/3.5 to f/5.6. Full-frame shooters should also look elsewhere, as this is a DX lens.",
+    specs: [
+      { label: "Mount", value: "Nikon F (DX, APS-C)" },
+      { label: "Focal length", value: "18–140mm (about 27–210mm full-frame equivalent)" },
+      { label: "Aperture range", value: "f/3.5–5.6 to f/22–38" },
+      { label: "Lens construction", value: "17 elements in 12 groups, 1 ED, 1 aspherical" },
+      { label: "Aperture blades", value: "7" },
+      { label: "Stabilisation", value: "VR, up to 4.0 stops (CIPA)" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Filter size", value: "67 mm" },
+      { label: "Size", value: "78 × 97 mm" },
+      { label: "Weight", value: "490 g" },
+    ],
+    specsNote:
+      "Photos: Carlos Valenzuela, Ato 01 and Jud McCranie, Wikimedia Commons, CC BY-SA 4.0. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Nikon F-mount DSLRs. It is made for DX (APS-C) bodies like the D3500, D5600 and D7500. On a full-frame body it works in DX crop mode. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Is it better than the 18-55mm kit lens?",
+        a: "It reaches much further (140mm against 55mm) and has strong VR, so one lens covers far more.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "af-s-dx-18-140-vr",
+        name: "Nikon AF-S DX Nikkor 18-140mm f/3.5-5.6G ED VR",
+        price: 980_000,
+        includes: ["Nikon AF-S DX Nikkor 18-140mm f/3.5-5.6G ED VR lens", "(standard Nikon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "nikon-af-s-24-120mm-f4g-vr",
+    brand: "Nikon",
+    name: "Nikon AF-S Nikkor 24-120mm f/4G ED VR",
+    category: "Lenses",
+    tagline: "A full-frame everyday zoom at f/4",
+    headline: "Wide to short telephoto at f/4, with VR II, for Nikon full-frame cameras.",
+    summary:
+      "The AF-S Nikkor 24-120mm f/4G ED VR is a do-it-all zoom for Nikon full-frame (FX) cameras. It goes from wide 24mm to 120mm for portraits. The f/4 aperture stays the same as you zoom. VR II steadies handheld shots, and Nano Crystal Coat reduces flare. It weighs 710 g.",
+    image: "/products/nikon-af-s-24-120mm-f4g-vr/main.jpg",
+    hero: "/products/nikon-af-s-24-120mm-f4g-vr/hero.jpg",
+    gallery: [
+      { src: "/products/nikon-af-s-24-120mm-f4g-vr/main.jpg", alt: "Nikon AF-S Nikkor 24-120mm f/4G ED VR lens" },
+      { src: "/products/nikon-af-s-24-120mm-f4g-vr/g1.jpg", alt: "Nikon AF-S 24-120mm f/4G ED VR, rear view" },
+      { src: "/products/nikon-af-s-24-120mm-f4g-vr/g2.jpg", alt: "Nikon AF-S 24-120mm f/4G ED VR, side view" },
+      { src: "/products/nikon-af-s-24-120mm-f4g-vr/g3.jpg", alt: "Nikon AF-S 24-120mm f/4G ED VR with its hood" },
+    ],
+    stats: [
+      { value: "24–120mm", label: "Focal length" },
+      { value: "f/4", label: "Constant aperture" },
+      { value: "VR II", label: "Stabilisation" },
+      { value: "77 mm", label: "Filter size" },
+    ],
+    highlights: [
+      {
+        title: "f/4 all the way",
+        body: "The aperture stays at f/4 from 24mm to 120mm, so exposure doesn't change as you zoom.",
+        image: "/products/nikon-af-s-24-120mm-f4g-vr/h1.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "VR II stabilisation helps with handheld shots in lower light.",
+        image: "/products/nikon-af-s-24-120mm-f4g-vr/h2.jpg",
+      },
+      {
+        title: "Less flare",
+        body: "Nano Crystal Coat cuts flare and ghosting, with 2 ED and 3 aspherical elements.",
+        image: "/products/nikon-af-s-24-120mm-f4g-vr/h3.jpg",
+      },
+      {
+        title: "One lens for most jobs",
+        body: "Rooms, landscapes, events and portraits without changing lenses.",
+        image: "/products/nikon-af-s-24-120mm-f4g-vr/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Events", body: "Wide to tight in one lens." },
+      { title: "Travel", body: "One zoom for most scenes." },
+      { title: "Weddings", body: "A flexible second lens." },
+      { title: "Full-frame upgrade", body: "A step up from kit zooms." },
+    ],
+    notFor:
+      "Anyone who wants a light lens or strong background blur. It weighs 710 g and stops at f/4.",
+    specs: [
+      { label: "Mount", value: "Nikon F (FX, full frame)" },
+      { label: "Focal length", value: "24–120mm (about 36–180mm on DX)" },
+      { label: "Max aperture", value: "f/4, constant" },
+      { label: "Lens construction", value: "17 elements in 13 groups, 2 ED, 3 aspherical" },
+      { label: "Coating", value: "Nano Crystal Coat" },
+      { label: "Aperture blades", value: "9" },
+      { label: "Stabilisation", value: "VR II" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Filter size", value: "77 mm" },
+      { label: "Size", value: "84 × 103 mm" },
+      { label: "Weight", value: "710 g" },
+    ],
+    specsNote:
+      "Photos: Jacek Halicki (CC BY-SA 4.0), Luke Ma (CC BY 2.0) and TomW712 (CC BY-SA 3.0), Wikimedia Commons. Specifications are Nikon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Nikon F-mount DSLRs, such as the D3500, D5600, D7500, D750 and D850. It also works on Nikon Z mirrorless cameras with the FTZ adapter. Tell us your camera when you order and we'll confirm.",
+      },
+      {
+        q: "Does it work on a DX camera?",
+        a: "Yes. On a DX body it works like a 36–180mm lens.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "af-s-24-120-f4",
+        name: "Nikon AF-S Nikkor 24-120mm f/4G ED VR",
+        price: 1_000_000,
+        includes: ["Nikon AF-S Nikkor 24-120mm f/4G ED VR lens", "(standard Nikon box contents; confirmed when you order)"],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
