@@ -27075,6 +27075,920 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "canon-ef-s-18-55mm-f35-56-is-stm",
+    brand: "Canon",
+    name: "Canon EF-S 18-55mm f/3.5-5.6 IS STM",
+    category: "Lenses",
+    tagline: "The everyday zoom for Canon APS-C cameras",
+    headline: "A light, quiet kit zoom with image stabilisation, for Canon APS-C DSLRs.",
+    summary:
+      "This is Canon's standard zoom for its APS-C DSLRs. It covers wide to short telephoto, about 29-88mm in full-frame terms. The STM motor focuses smoothly and quietly, which helps when you film. Image stabilisation helps you get sharp shots in low light. At about 205 g, it's easy to carry all day.",
+    image: "/products/canon-ef-s-18-55mm-f35-56-is-stm/main.jpg",
+    hero: "/products/canon-ef-s-18-55mm-f35-56-is-stm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-s-18-55mm-f35-56-is-stm/main.jpg", alt: "Canon EF-S 18-55mm f/3.5-5.6 IS STM lens" },
+      { src: "/products/canon-ef-s-18-55mm-f35-56-is-stm/g1.jpg", alt: "Side view of the EF-S 18-55mm IS STM" },
+      { src: "/products/canon-ef-s-18-55mm-f35-56-is-stm/g2.jpg", alt: "EF-S 18-55mm IS STM seen from the front" },
+      { src: "/products/canon-ef-s-18-55mm-f35-56-is-stm/g3.jpg", alt: "Canon EOS 850D with the EF-S 18-55mm IS STM" },
+    ],
+    stats: [
+      { value: "18-55mm", label: "Focal length" },
+      { value: "f/3.5-5.6", label: "Max aperture" },
+      { value: "4 stops", label: "Image stabiliser" },
+      { value: "205 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Quiet focus for video",
+        body: "The STM stepping motor focuses smoothly and almost silently, so the camera mic picks up less noise.",
+        image: "/products/canon-ef-s-18-55mm-f35-56-is-stm/h1.jpg",
+      },
+      {
+        title: "Steady shots",
+        body: "The built-in Image Stabilizer gives up to 4 stops of shake correction, so you can use slower shutter speeds by hand.",
+        image: "/products/canon-ef-s-18-55mm-f35-56-is-stm/h2.jpg",
+      },
+      {
+        title: "Close-ups too",
+        body: "It focuses down to 0.25 m and gives up to 0.36x magnification, good for food, flowers and small products.",
+        image: "/products/canon-ef-s-18-55mm-f35-56-is-stm/h3.jpg",
+      },
+      {
+        title: "Small and light",
+        body: "At about 205 g and 75 mm long, it keeps your camera light enough to carry everywhere.",
+        image: "/products/canon-ef-s-18-55mm-f35-56-is-stm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Beginners", body: "A good first lens for learning." },
+      { title: "Content creators", body: "Quiet focus for vlogs and video." },
+      { title: "Travel", body: "Light, with a useful zoom range." },
+      { title: "Spare kit lens", body: "Replace a lost or damaged kit lens." },
+    ],
+    notFor:
+      "It doesn't fit full-frame Canon DSLRs such as the 6D or 5D. For blurry backgrounds and low light, add the Canon EF 50mm f/1.8 STM.",
+    specs: [
+      { label: "Mount", value: "Canon EF-S (APS-C)" },
+      { label: "Focal length", value: "18-55mm (about 29-88mm full-frame equivalent)" },
+      { label: "Max aperture", value: "f/3.5-5.6" },
+      { label: "Lens construction", value: "13 elements in 11 groups" },
+      { label: "Aperture blades", value: "7" },
+      { label: "Closest focus", value: "0.25 m" },
+      { label: "Max magnification", value: "0.36x" },
+      { label: "Image stabiliser", value: "Yes, up to 4 stops" },
+      { label: "Focus motor", value: "STM (stepping motor)" },
+      { label: "Filter size", value: "58 mm" },
+      { label: "Size", value: "69.0 × 75.2 mm" },
+      { label: "Weight", value: "About 205 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Photos: Vera de Kok, Dinkun Chen, Wikimedia Commons, CC BY-SA 3.0 / CC BY-SA 4.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Canon APS-C DSLRs, such as the EOS 2000D, 4000D, 250D, 850D, 90D and 7D Mark II. It does not fit full-frame DSLRs like the 6D or 5D. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Is this the newest 18-55mm?",
+        a: "Canon also makes a newer EF-S 18-55mm f/4-5.6 IS STM. This listing is the f/3.5-5.6 IS STM. Ask us if you want the other version.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF-S 18-55mm f/3.5-5.6 IS STM",
+        price: 180_000,
+        includes: ["Canon EF-S 18-55mm f/3.5-5.6 IS STM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-50mm-f18-stm",
+    brand: "Canon",
+    name: "Canon EF 50mm f/1.8 STM",
+    category: "Lenses",
+    tagline: "The small prime that blurs the background",
+    headline: "A bright f/1.8 lens for portraits, low light and soft backgrounds, at a small price.",
+    summary:
+      "The 50mm f/1.8 STM is a small, light prime lens. The wide f/1.8 aperture lets in lots of light and gives a soft, blurry background behind your subject. The STM motor focuses smoothly and quietly. It fits every Canon EOS DSLR, and works on EOS R cameras with an adapter.",
+    image: "/products/canon-ef-50mm-f18-stm/main.jpg",
+    hero: "/products/canon-ef-50mm-f18-stm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-50mm-f18-stm/main.jpg", alt: "Canon EF 50mm f/1.8 STM lens" },
+      { src: "/products/canon-ef-50mm-f18-stm/g1.jpg", alt: "Front of the EF 50mm f/1.8 STM" },
+      { src: "/products/canon-ef-50mm-f18-stm/g2.jpg", alt: "Side view of the EF 50mm f/1.8 STM" },
+      { src: "/products/canon-ef-50mm-f18-stm/g3.jpg", alt: "EF 50mm f/1.8 STM showing the AF/MF switch" },
+    ],
+    stats: [
+      { value: "50mm", label: "Focal length" },
+      { value: "f/1.8", label: "Max aperture" },
+      { value: "0.35 m", label: "Closest focus" },
+      { value: "160 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Soft, blurry backgrounds",
+        body: "The f/1.8 aperture makes your subject stand out from a soft background. Great for portraits.",
+        image: "/products/canon-ef-50mm-f18-stm/h1.jpg",
+      },
+      {
+        title: "Good in low light",
+        body: "A bright aperture lets you shoot indoors and at night with less noise and faster shutter speeds.",
+        image: "/products/canon-ef-50mm-f18-stm/h2.jpg",
+      },
+      {
+        title: "Quiet STM focus",
+        body: "The stepping motor focuses smoothly and quietly, which suits video.",
+        image: "/products/canon-ef-50mm-f18-stm/h3.jpg",
+      },
+      {
+        title: "Tiny and light",
+        body: "About 160 g and under 4 cm long. It barely adds weight to your bag.",
+        image: "/products/canon-ef-50mm-f18-stm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portraits", body: "Natural look with a blurred background." },
+      { title: "Events indoors", body: "Works well in dim halls and churches." },
+      { title: "Product photos", body: "Sharp detail for online shops." },
+      { title: "Learning", body: "A classic first prime lens." },
+    ],
+    notFor:
+      "It has no zoom and no image stabiliser. On an APS-C camera it acts like an 80mm lens, so step back for group photos.",
+    specs: [
+      { label: "Mount", value: "Canon EF (full-frame, also fits APS-C)" },
+      { label: "Focal length", value: "50mm" },
+      { label: "Max aperture", value: "f/1.8" },
+      { label: "Min aperture", value: "f/22" },
+      { label: "Lens construction", value: "6 elements in 5 groups" },
+      { label: "Aperture blades", value: "7" },
+      { label: "Closest focus", value: "0.35 m" },
+      { label: "Max magnification", value: "0.21x" },
+      { label: "Focus motor", value: "STM (stepping motor)" },
+      { label: "Filter size", value: "49 mm" },
+      { label: "Size", value: "69.2 × 39.3 mm" },
+      { label: "Weight", value: "About 160 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Product photos: Canon. Photo: Geognerd, Wikimedia Commons, CC BY-SA 4.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits every Canon EOS DSLR, full-frame and APS-C. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter, with full autofocus. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Does it come with a lens hood?",
+        a: "No. The matching Canon hood is the ES-68, sold separately.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF 50mm f/1.8 STM",
+        price: 280_000,
+        includes: ["Canon EF 50mm f/1.8 STM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-s-18-200mm-f35-56-is",
+    brand: "Canon",
+    name: "Canon EF-S 18-200mm f/3.5-5.6 IS",
+    category: "Lenses",
+    tagline: "One lens from wide to far",
+    headline: "An 11x zoom with image stabilisation, so you can leave the other lenses at home.",
+    summary:
+      "The 18-200mm goes from wide angle to long telephoto in one lens, about 29-320mm in full-frame terms. It suits travel and events where you can't keep changing lenses. Image stabilisation of up to 4 stops helps keep long shots sharp by hand. It fits Canon APS-C DSLRs.",
+    image: "/products/canon-ef-s-18-200mm-f35-56-is/main.jpg",
+    hero: "/products/canon-ef-s-18-200mm-f35-56-is/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-s-18-200mm-f35-56-is/main.jpg", alt: "Canon EF-S 18-200mm f/3.5-5.6 IS lens" },
+      { src: "/products/canon-ef-s-18-200mm-f35-56-is/g1.jpg", alt: "EF-S 18-200mm IS standing upright" },
+      { src: "/products/canon-ef-s-18-200mm-f35-56-is/g2.jpg", alt: "EF-S 18-200mm IS close-up" },
+      { src: "/products/canon-ef-s-18-200mm-f35-56-is/g3.jpg", alt: "Canon EOS 60D with the EF-S 18-200mm IS" },
+    ],
+    stats: [
+      { value: "18-200mm", label: "Focal length" },
+      { value: "11x", label: "Zoom range" },
+      { value: "4 stops", label: "Image stabiliser" },
+      { value: "595 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "One lens does it all",
+        body: "Shoot a wide group photo, then zoom in for a close-up from across the room, without changing lenses.",
+        image: "/products/canon-ef-s-18-200mm-f35-56-is/h1.jpg",
+      },
+      {
+        title: "Steady long shots",
+        body: "The Image Stabilizer gives up to 4 stops of shake correction, which helps most at 200mm.",
+        image: "/products/canon-ef-s-18-200mm-f35-56-is/h2.jpg",
+      },
+      {
+        title: "Fast to use",
+        body: "Fewer lens changes means fewer missed moments, and less dust on your sensor.",
+        image: "/products/canon-ef-s-18-200mm-f35-56-is/h3.jpg",
+      },
+      {
+        title: "Travel ready",
+        body: "One lens instead of two or three keeps your bag smaller.",
+        image: "/products/canon-ef-s-18-200mm-f35-56-is/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Travel", body: "One lens for the whole trip." },
+      { title: "Events", body: "Wide and close-up shots from one spot." },
+      { title: "Family photos", body: "Kids, sports days and outings." },
+      { title: "Upgrading a kit lens", body: "Much more reach than an 18-55mm." },
+    ],
+    notFor:
+      "It doesn't fit full-frame Canon DSLRs. For blurred backgrounds or low light, a bright prime like the EF 50mm f/1.8 STM does better.",
+    specs: [
+      { label: "Mount", value: "Canon EF-S (APS-C)" },
+      { label: "Focal length", value: "18-200mm (about 29-320mm full-frame equivalent)" },
+      { label: "Max aperture", value: "f/3.5-5.6" },
+      { label: "Lens construction", value: "16 elements in 12 groups" },
+      { label: "Aperture blades", value: "6" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Max magnification", value: "0.24x" },
+      { label: "Image stabiliser", value: "Yes, up to 4 stops" },
+      { label: "Filter size", value: "72 mm" },
+      { label: "Size", value: "78.6 × 102 mm" },
+      { label: "Weight", value: "About 595 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Photos: Jlochoap, Yannick Bammert, Johannes Gilger, Wikimedia Commons, public domain / CC BY 2.0 / CC BY-SA 2.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Canon APS-C DSLRs, such as the EOS 2000D, 4000D, 250D, 850D, 90D and 7D Mark II. It does not fit full-frame DSLRs like the 6D or 5D. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF-S 18-200mm f/3.5-5.6 IS",
+        price: 380_000,
+        includes: ["Canon EF-S 18-200mm f/3.5-5.6 IS lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-50mm-f14-usm",
+    brand: "Canon",
+    name: "Canon EF 50mm f/1.4 USM",
+    category: "Lenses",
+    tagline: "A brighter 50mm for low light and portraits",
+    headline: "An f/1.4 prime with fast USM focus and full-time manual focus.",
+    summary:
+      "The 50mm f/1.4 USM lets in even more light than an f/1.8 lens. That means softer backgrounds and cleaner shots in dim rooms. The USM motor focuses fast, and you can turn the focus ring at any time to fine-tune. It fits every Canon EOS DSLR, and works on EOS R cameras with an adapter.",
+    image: "/products/canon-ef-50mm-f14-usm/main.jpg",
+    hero: "/products/canon-ef-50mm-f14-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-50mm-f14-usm/main.jpg", alt: "Canon EF 50mm f/1.4 USM lens" },
+      { src: "/products/canon-ef-50mm-f14-usm/g1.jpg", alt: "Front and rear of the EF 50mm f/1.4 USM" },
+      { src: "/products/canon-ef-50mm-f14-usm/g2.jpg", alt: "Canon EOS 40D with the EF 50mm f/1.4 USM" },
+      { src: "/products/canon-ef-50mm-f14-usm/g3.jpg", alt: "Canon EOS 5D Mark II with the EF 50mm f/1.4 USM" },
+    ],
+    stats: [
+      { value: "50mm", label: "Focal length" },
+      { value: "f/1.4", label: "Max aperture" },
+      { value: "8", label: "Aperture blades" },
+      { value: "290 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Very bright f/1.4",
+        body: "Shoot in dim churches, halls and at night, and get a soft, creamy background.",
+        image: "/products/canon-ef-50mm-f14-usm/h1.jpg",
+      },
+      {
+        title: "Fast USM focus",
+        body: "The ultrasonic motor focuses quickly and quietly.",
+        image: "/products/canon-ef-50mm-f14-usm/h2.jpg",
+      },
+      {
+        title: "Manual focus any time",
+        body: "Turn the focus ring even in autofocus mode to fine-tune your focus.",
+        image: "/products/canon-ef-50mm-f14-usm/h3.jpg",
+      },
+      {
+        title: "Fits every EOS DSLR",
+        body: "Works on full-frame and APS-C Canon DSLRs. On APS-C it acts like an 80mm portrait lens.",
+        image: "/products/canon-ef-50mm-f14-usm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Portrait photographers", body: "Soft backgrounds and natural perspective." },
+      { title: "Wedding and event shooters", body: "Bright aperture for dark venues." },
+      { title: "Street photography", body: "Small and quick to focus." },
+      { title: "Upgrading from f/1.8", body: "More light and smoother blur." },
+    ],
+    notFor:
+      "It has no image stabiliser and no zoom. If you shoot mainly video, the quieter EF 50mm f/1.8 STM may suit you better.",
+    specs: [
+      { label: "Mount", value: "Canon EF (full-frame, also fits APS-C)" },
+      { label: "Focal length", value: "50mm" },
+      { label: "Max aperture", value: "f/1.4" },
+      { label: "Lens construction", value: "7 elements in 6 groups" },
+      { label: "Aperture blades", value: "8" },
+      { label: "Closest focus", value: "0.45 m" },
+      { label: "Max magnification", value: "0.15x" },
+      { label: "Focus motor", value: "USM, with full-time manual focus" },
+      { label: "Filter size", value: "58 mm" },
+      { label: "Size", value: "73.8 × 50.5 mm" },
+      { label: "Weight", value: "About 290 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Photos: Charles Lanteigne, Ashley Pomeroy, Markus Grossalber, Jannis Andrija Schnitzer, warrenski, Wikimedia Commons, CC BY-SA 3.0 / CC BY 2.0 / CC BY-SA 2.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits every Canon EOS DSLR, full-frame and APS-C. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter, with full autofocus. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "f/1.4 USM or f/1.8 STM?",
+        a: "The f/1.4 lets in more light and gives softer backgrounds. The f/1.8 STM is smaller, lighter, cheaper and quieter for video.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF 50mm f/1.4 USM",
+        price: 600_000,
+        includes: ["Canon EF 50mm f/1.4 USM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-s-10-22mm-f35-45-usm",
+    brand: "Canon",
+    name: "Canon EF-S 10-22mm f/3.5-4.5 USM",
+    category: "Lenses",
+    tagline: "Go wide on your Canon APS-C camera",
+    headline: "An ultra-wide zoom for rooms, buildings, landscapes and big groups.",
+    summary:
+      "The 10-22mm is an ultra-wide zoom for Canon APS-C DSLRs. It gives about 16-35mm in full-frame terms, so you can fit a whole room or building in the frame. The ring USM motor focuses fast and quietly, and you can adjust focus by hand at any time.",
+    image: "/products/canon-ef-s-10-22mm-f35-45-usm/main.jpg",
+    hero: "/products/canon-ef-s-10-22mm-f35-45-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-s-10-22mm-f35-45-usm/main.jpg", alt: "Canon EF-S 10-22mm f/3.5-4.5 USM with its hood" },
+      { src: "/products/canon-ef-s-10-22mm-f35-45-usm/g1.jpg", alt: "Canon EF-S 10-22mm f/3.5-4.5 USM lens" },
+      { src: "/products/canon-ef-s-10-22mm-f35-45-usm/g2.jpg", alt: "EF-S 10-22mm with its lens hood" },
+      { src: "/products/canon-ef-s-10-22mm-f35-45-usm/g3.jpg", alt: "Canon EOS 400D with the EF-S 10-22mm and other lenses" },
+    ],
+    stats: [
+      { value: "10-22mm", label: "Focal length" },
+      { value: "16-35mm", label: "Full-frame equivalent" },
+      { value: "0.24 m", label: "Closest focus" },
+      { value: "385 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Fit more in the frame",
+        body: "Shoot small rooms, tall buildings and wide landscapes without stepping back.",
+        image: "/products/canon-ef-s-10-22mm-f35-45-usm/h1.jpg",
+      },
+      {
+        title: "Fast, quiet focus",
+        body: "The ring USM motor focuses quickly. Full-time manual focus lets you fine-tune by hand.",
+        image: "/products/canon-ef-s-10-22mm-f35-45-usm/h2.jpg",
+      },
+      {
+        title: "Focus up close",
+        body: "Get as close as 0.24 m for dramatic wide-angle shots.",
+        image: "/products/canon-ef-s-10-22mm-f35-45-usm/h3.jpg",
+      },
+      {
+        title: "Made for APS-C",
+        body: "Designed for Canon's APS-C DSLRs, so it stays small and light.",
+        image: "/products/canon-ef-s-10-22mm-f35-45-usm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Real estate", body: "Bright, wide shots of rooms and homes." },
+      { title: "Landscapes", body: "Big skies and wide views." },
+      { title: "Architecture", body: "Whole buildings in one frame." },
+      { title: "Vlogging", body: "Wide view when you hold the camera at arm's length." },
+    ],
+    notFor:
+      "It doesn't fit full-frame Canon DSLRs. For full-frame, look at the Canon EF 16-35mm f/2.8L III USM.",
+    specs: [
+      { label: "Mount", value: "Canon EF-S (APS-C)" },
+      { label: "Focal length", value: "10-22mm (about 16-35mm full-frame equivalent)" },
+      { label: "Max aperture", value: "f/3.5-4.5" },
+      { label: "Lens construction", value: "13 elements in 10 groups" },
+      { label: "Aperture blades", value: "6" },
+      { label: "Closest focus", value: "0.24 m" },
+      { label: "Max magnification", value: "0.17x" },
+      { label: "Focus motor", value: "Ring USM, with full-time manual focus" },
+      { label: "Filter size", value: "77 mm" },
+      { label: "Size", value: "83.5 × 89.8 mm" },
+      { label: "Weight", value: "About 385 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Photos: Charles Lanteigne, Matt Biddulph, Dinkun Chen, Eirik Solheim, Wikimedia Commons, CC BY-SA 3.0 / CC BY-SA 2.0 / CC BY-SA 4.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Canon APS-C DSLRs, such as the EOS 2000D, 4000D, 250D, 850D, 90D and 7D Mark II. It does not fit full-frame DSLRs like the 6D or 5D. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Does it have image stabilisation?",
+        a: "No. At wide angles, camera shake shows much less, so most people don't miss it.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF-S 10-22mm f/3.5-4.5 USM",
+        price: 800_000,
+        includes: ["Canon EF-S 10-22mm f/3.5-4.5 USM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-24-70mm-f4l-is-usm",
+    brand: "Canon",
+    name: "Canon EF 24-70mm f/4L IS USM",
+    category: "Lenses",
+    tagline: "A light L-series zoom with a macro mode",
+    headline: "Canon L quality, image stabilisation and close-up focusing in one everyday zoom.",
+    summary:
+      "The 24-70mm f/4L IS is a weather-sealed L-series zoom for full-frame Canon cameras. It covers wide to short telephoto. It has up to 4 stops of image stabilisation, and a macro mode that focuses as close as 0.2 m for 0.7x close-ups. It is lighter than the f/2.8 version.",
+    image: "/products/canon-ef-24-70mm-f4l-is-usm/main.jpg",
+    hero: "/products/canon-ef-24-70mm-f4l-is-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-24-70mm-f4l-is-usm/main.jpg", alt: "Canon EF 24-70mm f/4L IS USM with the EW-83L hood" },
+      { src: "/products/canon-ef-24-70mm-f4l-is-usm/g1.jpg", alt: "Canon EOS 6D with the EF 24-70mm f/4L IS USM" },
+      { src: "/products/canon-ef-24-70mm-f4l-is-usm/g2.jpg", alt: "EF 24-70mm f/4L IS USM on an EOS 6D, with hood" },
+      { src: "/products/canon-ef-24-70mm-f4l-is-usm/g3.jpg", alt: "EF 24-70mm f/4L IS USM on an EOS 6D, top view" },
+    ],
+    stats: [
+      { value: "24-70mm", label: "Focal length" },
+      { value: "f/4", label: "Constant aperture" },
+      { value: "0.7x", label: "Macro mode" },
+      { value: "600 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Steady shots",
+        body: "The Image Stabilizer gives up to 4 stops of shake correction. Hybrid IS also helps at close range.",
+        image: "/products/canon-ef-24-70mm-f4l-is-usm/h1.jpg",
+      },
+      {
+        title: "Built-in macro mode",
+        body: "Switch to macro to focus as close as 0.2 m and get up to 0.7x magnification.",
+        image: "/products/canon-ef-24-70mm-f4l-is-usm/h2.jpg",
+      },
+      {
+        title: "L-series build",
+        body: "Dust- and water-resistant sealing for work outdoors.",
+        image: "/products/canon-ef-24-70mm-f4l-is-usm/h3.jpg",
+      },
+      {
+        title: "Constant f/4",
+        body: "The aperture stays at f/4 as you zoom, so your exposure doesn't change.",
+        image: "/products/canon-ef-24-70mm-f4l-is-usm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Events", body: "One zoom for most of the day." },
+      { title: "Travel", body: "Light for an L lens." },
+      { title: "Product and food", body: "Macro mode for close details." },
+      { title: "Video", body: "Stabilised and constant aperture." },
+    ],
+    notFor:
+      "If you need f/2.8 for very dark venues or more background blur, a brighter lens will do better.",
+    specs: [
+      { label: "Mount", value: "Canon EF (full-frame, also fits APS-C)" },
+      { label: "Focal length", value: "24-70mm" },
+      { label: "Max aperture", value: "f/4 (constant)" },
+      { label: "Lens construction", value: "15 elements in 12 groups" },
+      { label: "Aperture blades", value: "9" },
+      { label: "Closest focus", value: "0.38 m (0.2 m in macro mode)" },
+      { label: "Max magnification", value: "0.7x (macro mode)" },
+      { label: "Image stabiliser", value: "Yes, up to 4 stops, Hybrid IS" },
+      { label: "Focus motor", value: "Ring USM" },
+      { label: "Weather sealing", value: "Yes" },
+      { label: "Filter size", value: "77 mm" },
+      { label: "Size", value: "83.4 × 93 mm" },
+      { label: "Weight", value: "About 600 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Photos: Hust BugaMama, Duke of W4, tomohisa suna, Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits every Canon EOS DSLR, full-frame and APS-C. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter, with full autofocus. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Does it come with a hood?",
+        a: "Yes. It uses the Canon EW-83L hood.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF 24-70mm f/4L IS USM",
+        price: 1_700_000,
+        includes: ["Canon EF 24-70mm f/4L IS USM lens", "Lens hood EW-83L", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-100mm-f28l-macro-is-usm",
+    brand: "Canon",
+    name: "Canon EF 100mm f/2.8L Macro IS USM",
+    category: "Lenses",
+    tagline: "Life-size close-ups and sharp portraits",
+    headline: "Canon's L-series macro lens, with 1:1 close-ups and Hybrid IS.",
+    summary:
+      "The 100mm f/2.8L Macro shows tiny things at life size (1:1). Use it for rings, jewellery, insects, flowers and product details. It also makes a sharp portrait lens. Hybrid IS helps steady close-up shots by hand. It is sealed against dust and water.",
+    image: "/products/canon-ef-100mm-f28l-macro-is-usm/main.jpg",
+    hero: "/products/canon-ef-100mm-f28l-macro-is-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-100mm-f28l-macro-is-usm/main.jpg", alt: "Canon EF 100mm f/2.8L Macro IS USM lens" },
+      { src: "/products/canon-ef-100mm-f28l-macro-is-usm/g1.jpg", alt: "EF 100mm f/2.8L Macro IS USM, front view" },
+      { src: "/products/canon-ef-100mm-f28l-macro-is-usm/g2.jpg", alt: "EF 100mm f/2.8L Macro IS USM switches" },
+      { src: "/products/canon-ef-100mm-f28l-macro-is-usm/g3.jpg", alt: "EF 100mm f/2.8L Macro IS USM with its hood" },
+    ],
+    stats: [
+      { value: "1:1", label: "Life-size macro" },
+      { value: "f/2.8", label: "Max aperture" },
+      { value: "0.3 m", label: "Closest focus" },
+      { value: "625 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Life-size close-ups",
+        body: "Focus as close as 0.3 m for 1.0x magnification. Small details fill the whole frame.",
+        image: "/products/canon-ef-100mm-f28l-macro-is-usm/h1.jpg",
+      },
+      {
+        title: "Hybrid IS",
+        body: "Corrects both tilt and shift shake, so close-ups by hand come out sharper.",
+        image: "/products/canon-ef-100mm-f28l-macro-is-usm/h2.jpg",
+      },
+      {
+        title: "A great portrait lens",
+        body: "100mm and f/2.8 give flattering faces and soft backgrounds.",
+        image: "/products/canon-ef-100mm-f28l-macro-is-usm/h3.jpg",
+      },
+      {
+        title: "L-series build",
+        body: "Dust- and water-resistant, with a fast, quiet ring USM motor.",
+        image: "/products/canon-ef-100mm-f28l-macro-is-usm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding photographers", body: "Ring shots and small details." },
+      { title: "Product photographers", body: "Jewellery, watches and cosmetics." },
+      { title: "Nature", body: "Insects and flowers." },
+      { title: "Portraits", body: "Sharp, flattering headshots." },
+    ],
+    notFor:
+      "It is a fixed 100mm lens. On an APS-C camera it acts like 160mm, so it's tight for indoor portraits.",
+    specs: [
+      { label: "Mount", value: "Canon EF (full-frame, also fits APS-C)" },
+      { label: "Focal length", value: "100mm" },
+      { label: "Max aperture", value: "f/2.8" },
+      { label: "Lens construction", value: "15 elements in 12 groups" },
+      { label: "Aperture blades", value: "9" },
+      { label: "Closest focus", value: "0.3 m" },
+      { label: "Max magnification", value: "1.0x (life size)" },
+      { label: "Image stabiliser", value: "Hybrid IS" },
+      { label: "Focus motor", value: "Ring USM" },
+      { label: "Weather sealing", value: "Yes" },
+      { label: "Filter size", value: "67 mm" },
+      { label: "Size", value: "77.7 × 123 mm" },
+      { label: "Weight", value: "About 625 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Product photo: Canon. Photos: Lucasbosch, Dinkun Chen, Wikimedia Commons, CC BY-SA 3.0 / CC BY-SA 4.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits every Canon EOS DSLR, full-frame and APS-C. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter, with full autofocus. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Is this the L IS version?",
+        a: "Yes. This is the EF 100mm f/2.8L Macro IS USM. Canon also made a cheaper non-L EF 100mm f/2.8 Macro USM without IS. Ask us if you want that one.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF 100mm f/2.8L Macro IS USM",
+        price: 2_300_000,
+        includes: ["Canon EF 100mm f/2.8L Macro IS USM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-16-35mm-f28l-iii-usm",
+    brand: "Canon",
+    name: "Canon EF 16-35mm f/2.8L III USM",
+    category: "Lenses",
+    tagline: "Canon's bright pro wide-angle zoom",
+    headline: "An f/2.8 L-series ultra-wide zoom for full-frame Canon cameras.",
+    summary:
+      "The 16-35mm f/2.8L III is Canon's top wide-angle zoom for EF cameras. The f/2.8 aperture works in low light and for night skies. The front and rear have a fluorine coating that helps keep off dust, water and fingerprints. It is sealed against dust and water.",
+    image: "/products/canon-ef-16-35mm-f28l-iii-usm/main.jpg",
+    hero: "/products/canon-ef-16-35mm-f28l-iii-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-16-35mm-f28l-iii-usm/main.jpg", alt: "Canon EF 16-35mm f/2.8L III USM lens" },
+      { src: "/products/canon-ef-16-35mm-f28l-iii-usm/g1.jpg", alt: "EF 16-35mm f/2.8L III USM on display" },
+      { src: "/products/canon-ef-16-35mm-f28l-iii-usm/g2.jpg", alt: "Cutaway of the EF 16-35mm f/2.8L III USM" },
+    ],
+    stats: [
+      { value: "16-35mm", label: "Focal length" },
+      { value: "f/2.8", label: "Constant aperture" },
+      { value: "0.28 m", label: "Closest focus" },
+      { value: "790 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Bright f/2.8",
+        body: "A constant f/2.8 aperture for dark venues, night scenes and the night sky.",
+        image: "/products/canon-ef-16-35mm-f28l-iii-usm/h1.jpg",
+      },
+      {
+        title: "Wide view",
+        body: "16mm on full frame fits whole rooms, buildings and big crowds in the frame.",
+        image: "/products/canon-ef-16-35mm-f28l-iii-usm/h2.jpg",
+      },
+      {
+        title: "Fluorine coating",
+        body: "Front and rear elements resist dust, water and smudges and are easy to clean.",
+        image: "/products/canon-ef-16-35mm-f28l-iii-usm/h3.jpg",
+      },
+      {
+        title: "L-series build",
+        body: "Dust- and water-resistant design with a fast ring USM motor.",
+        image: "/products/canon-ef-16-35mm-f28l-iii-usm/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and events", body: "Wide venue shots in low light." },
+      { title: "Real estate", body: "Full rooms in one frame." },
+      { title: "Landscapes and night skies", body: "Wide and bright." },
+      { title: "Video", body: "Wide shots for gimbals and interviews." },
+    ],
+    notFor:
+      "It has no image stabiliser and takes large 82 mm filters. On APS-C cameras, the EF-S 10-22mm gives a wider view for less.",
+    specs: [
+      { label: "Mount", value: "Canon EF (full-frame, also fits APS-C)" },
+      { label: "Focal length", value: "16-35mm" },
+      { label: "Max aperture", value: "f/2.8 (constant)" },
+      { label: "Lens construction", value: "16 elements in 11 groups" },
+      { label: "Aperture blades", value: "9" },
+      { label: "Closest focus", value: "0.28 m" },
+      { label: "Max magnification", value: "0.25x" },
+      { label: "Image stabiliser", value: "No" },
+      { label: "Focus motor", value: "Ring USM" },
+      { label: "Weather sealing", value: "Yes, with fluorine coating" },
+      { label: "Filter size", value: "82 mm" },
+      { label: "Size", value: "88.5 × 127.5 mm" },
+      { label: "Weight", value: "About 790 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Product photo: Canon. Photos: Norio Nakayama, Morio, Wikimedia Commons, CC BY-SA 2.0 / CC BY-SA 3.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits every Canon EOS DSLR, full-frame and APS-C. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter, with full autofocus. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Is this the Mark III?",
+        a: "Yes. This is the f/2.8L III USM, the latest EF version. Ask us if you want the older Mark II.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF 16-35mm f/2.8L III USM",
+        price: 2_500_000,
+        includes: ["Canon EF 16-35mm f/2.8L III USM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-rf-28-70mm-f2l-usm",
+    brand: "Canon",
+    name: "Canon RF 28-70mm F2L USM",
+    category: "Lenses",
+    tagline: "A zoom as bright as a prime",
+    headline: "An f/2 L-series zoom for Canon EOS R full-frame mirrorless cameras.",
+    summary:
+      "The RF 28-70mm F2L USM is a zoom with a constant f/2 aperture. That's brighter than most zooms, so you get soft backgrounds and clean low-light shots across the whole range. It has a Nano USM motor, a customisable control ring and weather sealing. It is big and heavy, at about 1430 g.",
+    image: "/products/canon-rf-28-70mm-f2l-usm/main.jpg",
+    hero: "/products/canon-rf-28-70mm-f2l-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-rf-28-70mm-f2l-usm/main.jpg", alt: "Canon RF 28-70mm F2L USM lens" },
+    ],
+    stats: [
+      { value: "28-70mm", label: "Focal length" },
+      { value: "f/2", label: "Constant aperture" },
+      { value: "9", label: "Aperture blades" },
+      { value: "1430 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "f/2 at every focal length",
+        body: "Get prime-like background blur and low-light power, with the ease of a zoom.",
+        image: "/products/canon-rf-28-70mm-f2l-usm/h1.jpg",
+      },
+      {
+        title: "Control ring",
+        body: "Set the ring to change aperture, shutter speed, ISO or exposure compensation.",
+        image: "/products/canon-rf-28-70mm-f2l-usm/main.jpg",
+      },
+      {
+        title: "Nano USM focus",
+        body: "Fast, quiet autofocus for photos and video.",
+        image: "/products/canon-rf-28-70mm-f2l-usm/main.jpg",
+      },
+      {
+        title: "L-series build",
+        body: "Dust- and water-resistant design for work in tough conditions.",
+        image: "/products/canon-rf-28-70mm-f2l-usm/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding photographers", body: "One bright lens for most of the day." },
+      { title: "Portraits", body: "Soft backgrounds at any focal length." },
+      { title: "Events in dim venues", body: "f/2 lets in lots of light." },
+      { title: "EOS R users", body: "Made for the RF mount." },
+    ],
+    notFor:
+      "It only fits Canon EOS R mirrorless cameras, not EF DSLRs. It has no image stabiliser and is heavy, so a lighter zoom suits travel better.",
+    specs: [
+      { label: "Mount", value: "Canon RF (full-frame mirrorless)" },
+      { label: "Focal length", value: "28-70mm" },
+      { label: "Max aperture", value: "f/2 (constant)" },
+      { label: "Lens construction", value: "19 elements in 13 groups" },
+      { label: "Aperture blades", value: "9" },
+      { label: "Closest focus", value: "0.39 m" },
+      { label: "Max magnification", value: "0.18x" },
+      { label: "Image stabiliser", value: "No" },
+      { label: "Focus motor", value: "Nano USM" },
+      { label: "Weather sealing", value: "Yes" },
+      { label: "Filter size", value: "95 mm" },
+      { label: "Size", value: "103.8 × 139.8 mm" },
+      { label: "Weight", value: "About 1430 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Product photo: Canon.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits Canon EOS R full-frame mirrorless cameras, such as the EOS R, RP, R8, R6, R6 Mark II, R5 and R3. It does not fit EF DSLRs. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Is this the F2L or the F2.8?",
+        a: "This listing is the RF 28-70mm F2L USM. Canon also makes a smaller RF 28-70mm F2.8 IS STM. Ask us if you want that one.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "RF 28-70mm F2L USM",
+        price: 3_841_000,
+        includes: ["Canon RF 28-70mm F2L USM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
+  {
+    slug: "canon-ef-70-200mm-f28l-is-iii-usm",
+    brand: "Canon",
+    name: "Canon EF 70-200mm f/2.8L IS III USM",
+    category: "Lenses",
+    tagline: "The classic pro telephoto zoom",
+    headline: "Canon's f/2.8 L-series telephoto zoom with image stabilisation, for events, sport and portraits.",
+    summary:
+      "The 70-200mm f/2.8L IS III is a pro telephoto zoom. It lets you shoot from the back of a church or the side of a pitch. The f/2.8 aperture gives soft backgrounds and works in low light. Image stabilisation helps keep shots sharp by hand. It has weather sealing and a fluorine coating on the front and rear.",
+    image: "/products/canon-ef-70-200mm-f28l-is-iii-usm/main.jpg",
+    hero: "/products/canon-ef-70-200mm-f28l-is-iii-usm/hero.jpg",
+    gallery: [
+      { src: "/products/canon-ef-70-200mm-f28l-is-iii-usm/main.jpg", alt: "Canon EF 70-200mm f/2.8L IS III USM lens" },
+      { src: "/products/canon-ef-70-200mm-f28l-is-iii-usm/g1.jpg", alt: "EF 70-200mm f/2.8L IS III USM on a white background" },
+      { src: "/products/canon-ef-70-200mm-f28l-is-iii-usm/g2.jpg", alt: "Canon EOS 5D Mark IV with the EF 70-200mm f/2.8L IS III USM" },
+      { src: "/products/canon-ef-70-200mm-f28l-is-iii-usm/g3.jpg", alt: "EF 70-200mm f/2.8L IS III USM on a Canon EOS 5D Mark IV" },
+    ],
+    stats: [
+      { value: "70-200mm", label: "Focal length" },
+      { value: "f/2.8", label: "Constant aperture" },
+      { value: "3.5 stops", label: "Image stabiliser" },
+      { value: "1480 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Reach from a distance",
+        body: "Shoot faces from across a hall, stage or field without getting in the way.",
+        image: "/products/canon-ef-70-200mm-f28l-is-iii-usm/h1.jpg",
+      },
+      {
+        title: "Bright f/2.8",
+        body: "Soft backgrounds and fast shutter speeds, even indoors.",
+        image: "/products/canon-ef-70-200mm-f28l-is-iii-usm/h2.jpg",
+      },
+      {
+        title: "Image stabiliser",
+        body: "Up to 3.5 stops of shake correction for sharp shots by hand.",
+        image: "/products/canon-ef-70-200mm-f28l-is-iii-usm/h3.jpg",
+      },
+      {
+        title: "Built for hard work",
+        body: "Dust- and water-resistant, with a fluorine coating on the front and rear elements.",
+        image: "/products/canon-ef-70-200mm-f28l-is-iii-usm/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding photographers", body: "Ceremony shots from the back." },
+      { title: "Sports", body: "Fast focus at a distance." },
+      { title: "Portraits", body: "Flattering compression and blur." },
+      { title: "Church and stage", body: "Speakers and performers from afar." },
+    ],
+    notFor:
+      "It is big and heavy, at about 1.48 kg. For tight indoor spaces, a 24-70mm is easier to use.",
+    specs: [
+      { label: "Mount", value: "Canon EF (full-frame, also fits APS-C)" },
+      { label: "Focal length", value: "70-200mm" },
+      { label: "Max aperture", value: "f/2.8 (constant)" },
+      { label: "Lens construction", value: "23 elements in 19 groups" },
+      { label: "Aperture blades", value: "8" },
+      { label: "Closest focus", value: "1.2 m" },
+      { label: "Max magnification", value: "0.21x" },
+      { label: "Image stabiliser", value: "Yes, up to 3.5 stops" },
+      { label: "Focus motor", value: "Ring USM" },
+      { label: "Weather sealing", value: "Yes, with fluorine coating" },
+      { label: "Filter size", value: "77 mm" },
+      { label: "Size", value: "88.8 × 199 mm" },
+      { label: "Weight", value: "About 1480 g" },
+    ],
+    specsNote:
+      "Figures are Canon's. Product photo: Canon. Photos: Katie Chan, Johannes Maximilian, Dinkun Chen, Wikimedia Commons, CC BY-SA 4.0.",
+    faqs: [
+      {
+        q: "Will it fit my camera?",
+        a: "It fits every Canon EOS DSLR, full-frame and APS-C. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter, with full autofocus. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Is this the Mark III?",
+        a: "Yes. This is the f/2.8L IS III USM, the latest EF version. Ask us if you want the older Mark II.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "EF 70-200mm f/2.8L IS III USM",
+        price: 5_200_000,
+        includes: ["Canon EF 70-200mm f/2.8L IS III USM lens", "Front and rear lens caps"],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
