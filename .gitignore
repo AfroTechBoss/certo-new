@@ -47,3 +47,6 @@ next-env.d.ts
 /.open-next
 /.wrangler
 .dev.vars*
+
+# Product photos are served from Cloudflare R2 (images.certo.ng); local copies only feed the upload script
+/public/products

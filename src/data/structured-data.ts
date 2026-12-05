@@ -87,7 +87,7 @@ export function productJsonLd(p: Product) {
         brand: { "@type": "Brand", name: p.brand },
         image: [p.image, ...p.gallery.map((g) => g.src)]
           .filter((src, i, all) => all.indexOf(src) === i)
-          .map((src) => site.url + src),
+          .map((src) => (src.startsWith("http") ? src : site.url + src)),
         additionalProperty: p.specs.map((s) => ({ "@type": "PropertyValue", name: s.label, value: s.value })),
         offers:
           p.variants.length === 1

@@ -1,6 +1,4 @@
 import { ImageResponse } from "next/og";
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import { getProduct, products } from "@/data/products";
 import { site } from "@/data/site";
 
@@ -16,8 +14,11 @@ export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
 }
 
-function photoBase64(file: string) {
-  return readFile(join(process.cwd(), "public", file), "base64");
+// Product photos are served from R2 (images.certo.ng), so fetch them at build time.
+async function photoBase64(url: string) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`OG photo ${url}: ${res.status}`);
+  return Buffer.from(await res.arrayBuffer()).toString("base64");
 }
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {

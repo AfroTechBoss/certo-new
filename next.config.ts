@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Product images are pre-sized in public/products, so serve them as-is
+  // Product images are pre-sized and served from R2 (images.certo.ng) as-is
   // instead of through Vercel's image optimizer (which has a usage quota).
   images: { unoptimized: true },
   turbopack: {

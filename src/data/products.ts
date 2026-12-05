@@ -33,7 +33,20 @@ const a3 = "/products/air-3s";
 const fl = "/products/flip";
 const m4 = "/products/mini-4-pro";
 
-export const products: Product[] = [
+/** Product photos live in Cloudflare R2 (bucket certo-images), served from this host, not from public/. */
+export const IMG_BASE = "https://images.certo.ng";
+const cdn = (src: string) => (src.startsWith("/products/") ? IMG_BASE + src : src);
+function withCdn(list: Product[]): Product[] {
+  return list.map((p) => ({
+    ...p,
+    image: cdn(p.image),
+    hero: cdn(p.hero),
+    gallery: p.gallery.map((g) => ({ ...g, src: cdn(g.src) })),
+    highlights: p.highlights.map((h) => ({ ...h, image: cdn(h.image) })),
+  }));
+}
+
+export const products: Product[] = withCdn([
   {
     slug: "dji-mini-5-pro",
     brand: "DJI",
@@ -30390,7 +30403,7 @@ export const products: Product[] = [
       },
     ],
   },
-];
+]);
 
 export function getProduct(slug: string) {
   return products.find((p) => p.slug === slug);

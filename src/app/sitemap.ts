@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "weekly" as const,
       priority: 0.8,
-      images: [...new Set([p.image, ...p.gallery.map((g) => g.src)])].map((src) => site.url + src),
+      images: [...new Set([p.image, ...p.gallery.map((g) => g.src)])].map((src) => (src.startsWith("http") ? src : site.url + src)),
     })),
   ];
 }
