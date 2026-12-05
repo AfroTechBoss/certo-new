@@ -19886,7 +19886,7 @@ export const products: Product[] = [
       {
         id: "kit-18-45",
         name: "Canon EOS R10 18-45mm STM kit",
-        price: 1_350_000,
+        price: 1_470_000,
         includes: ["Canon EOS R10 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
       },
       {

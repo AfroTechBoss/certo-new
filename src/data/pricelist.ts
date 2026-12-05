@@ -26,7 +26,7 @@ export const priceList: PriceCategory[] = [
           ["Canon EOS R50 V Kit", 1_250_300, "canon-eos-r50-v"],
           ["Canon EOS R50 Content Creator Kit", 1_319_000, "canon-eos-r50"],
           ["Canon EOS R10 body", 1_370_000, "canon-eos-r10"],
-          ["Canon EOS R10 18-45mm STM kit", 1_350_000, "canon-eos-r10"],
+          ["Canon EOS R10 18-45mm STM kit", 1_470_000, "canon-eos-r10"],
           ["Canon EOS R10 18-150mm kit", 1_855_000, "canon-eos-r10"],
           ["Canon EOS R8 body", 1_250_000, "canon-eos-r8"],
           ["Canon EOS R8 24-50mm STM kit", 1_970_000, "canon-eos-r8"],
