@@ -251,9 +251,9 @@ export const priceList: PriceCategory[] = [
       {
         name: "Adapters & extenders",
         items: [
-          ["Canon EF-M mount adapter", 180_000],
-          ["Canon R series adapter", 215_000],
-          ["Canon R mount adapter", 240_900],
+          ["Canon EF-M mount adapter", 180_000, "canon-mount-adapter-ef-eos-m"],
+          ["Canon R series adapter", 215_000, "canon-mount-adapter-ef-eos-r"],
+          ["Canon R mount adapter", 240_900, "canon-mount-adapter-ef-eos-r"],
           ["Canon EF Extender 1.4x III", 731_500],
           ["Canon RF Extender 2x", 741_500],
         ],

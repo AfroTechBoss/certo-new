@@ -28968,6 +28968,178 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "canon-mount-adapter-ef-eos-m",
+    brand: "Canon",
+    name: "Canon Mount Adapter EF-EOS M",
+    category: "Lenses",
+    tagline: "Use Canon EF and EF-S lenses on EOS M cameras",
+    headline: "Put your EF and EF-S lenses on a Canon EOS M camera, with full autofocus.",
+    summary:
+      "The Canon Mount Adapter EF-EOS M lets you fit Canon EF and EF-S lenses to EOS M mirrorless cameras, like the M50, M6 and M200. It has no glass inside, so image quality is not changed. Autofocus, image stabilisation and aperture control all keep working. It has a removable tripod foot for heavy lenses.",
+    image: "/products/canon-mount-adapter-ef-eos-m/main.jpg",
+    hero: "/products/canon-mount-adapter-ef-eos-m/hero.jpg",
+    gallery: [
+      { src: "/products/canon-mount-adapter-ef-eos-m/main.jpg", alt: "Canon Mount Adapter EF-EOS M, front view" },
+      { src: "/products/canon-mount-adapter-ef-eos-m/g1.jpg", alt: "Canon Mount Adapter EF-EOS M, rear view with contacts" },
+      { src: "/products/canon-mount-adapter-ef-eos-m/g2.jpg", alt: "Canon Mount Adapter EF-EOS M with its cap on" },
+      { src: "/products/canon-mount-adapter-ef-eos-m/g3.jpg", alt: "Canon EF-EOS M adapter close-up" },
+    ],
+    stats: [
+      { value: "EF / EF-S", label: "Lenses it takes" },
+      { value: "EF-M", label: "Camera mount" },
+      { value: "No glass", label: "Image quality kept" },
+      { value: "Removable", label: "Tripod foot" },
+    ],
+    highlights: [
+      {
+        title: "Full lens control",
+        body: "Autofocus, image stabilisation and aperture all work through the adapter's electronic contacts.",
+        image: "/products/canon-mount-adapter-ef-eos-m/h1.jpg",
+      },
+      {
+        title: "No loss in quality",
+        body: "There is no glass inside, so your lens performs as it was made to.",
+        image: "/products/canon-mount-adapter-ef-eos-m/h2.jpg",
+      },
+      {
+        title: "Huge lens choice",
+        body: "Opens up Canon's big range of EF and EF-S lenses, new and used.",
+        image: "/products/canon-mount-adapter-ef-eos-m/h3.jpg",
+      },
+      {
+        title: "Tripod foot",
+        body: "The removable foot balances big lenses on a tripod.",
+        image: "/products/canon-mount-adapter-ef-eos-m/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "EOS M owners", body: "Use lenses from your old Canon DSLR." },
+      { title: "Telephoto shooters", body: "Fit long EF zooms to a small body." },
+      { title: "Upgraders", body: "Keep your EF lenses when you go mirrorless." },
+      { title: "Video", body: "Use fast EF primes for soft backgrounds." },
+    ],
+    notFor:
+      "Canon EOS R (RF-mount) cameras. For those, pick the Mount Adapter EF-EOS R.",
+    specs: [
+      { label: "Lens side", value: "Canon EF and EF-S" },
+      { label: "Camera side", value: "Canon EF-M (EOS M series)" },
+      { label: "Optics", value: "None (no glass)" },
+      { label: "Electronic contacts", value: "Yes: autofocus, IS and aperture work" },
+      { label: "Tripod foot", value: "Removable" },
+      { label: "Weight", value: "About 110 g" },
+    ],
+    specsNote:
+      "Photos: Katie Chan, Hymerx and GodeNehler (CC BY-SA 4.0), Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will autofocus still work?",
+        a: "Yes. Autofocus, image stabilisation and aperture control all work. Very old EF lenses may focus a little slower on some cameras.",
+      },
+      {
+        q: "Does it change the focal length?",
+        a: "No. There is no glass inside, so the lens keeps its focal length. EOS M cameras are APS-C, so the view is about 1.6x tighter, the same as on an APS-C Canon DSLR.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ef-eos-m",
+        name: "Canon Mount Adapter EF-EOS M",
+        price: 180_000,
+        includes: ["Canon Mount Adapter EF-EOS M", "(standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-mount-adapter-ef-eos-r",
+    brand: "Canon",
+    name: "Canon Mount Adapter EF-EOS R",
+    category: "Lenses",
+    tagline: "Use Canon EF and EF-S lenses on EOS R cameras",
+    headline: "Keep your Canon EF lenses when you move to an EOS R mirrorless camera.",
+    summary:
+      "The Canon Mount Adapter EF-EOS R lets you fit Canon EF and EF-S lenses to EOS R mirrorless cameras, like the R6, R8, R10 and R50. It has no glass inside, so image quality is not changed. Autofocus, image stabilisation and aperture control all keep working. It is weather-sealed to match Canon's pro lenses.",
+    image: "/products/canon-mount-adapter-ef-eos-r/main.jpg",
+    hero: "/products/canon-mount-adapter-ef-eos-r/hero.jpg",
+    gallery: [
+      { src: "/products/canon-mount-adapter-ef-eos-r/main.jpg", alt: "Canon Mount Adapter EF-EOS R" },
+      { src: "/products/canon-mount-adapter-ef-eos-r/g1.jpg", alt: "Canon Mount Adapter EF-EOS R, lens side" },
+      { src: "/products/canon-mount-adapter-ef-eos-r/g2.jpg", alt: "Canon EOS R with the EF-EOS R adapter fitted" },
+    ],
+    stats: [
+      { value: "EF / EF-S", label: "Lenses it takes" },
+      { value: "RF", label: "Camera mount" },
+      { value: "No glass", label: "Image quality kept" },
+      { value: "About 110 g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Full lens control",
+        body: "Autofocus, image stabilisation and aperture all work through the adapter's electronic contacts.",
+        image: "/products/canon-mount-adapter-ef-eos-r/h1.jpg",
+      },
+      {
+        title: "No loss in quality",
+        body: "There is no glass inside, so your lens performs as it was made to.",
+        image: "/products/canon-mount-adapter-ef-eos-r/h2.jpg",
+      },
+      {
+        title: "Weather-sealed",
+        body: "Built to resist dust and water drops, like Canon's L lenses.",
+        image: "/products/canon-mount-adapter-ef-eos-r/h3.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "DSLR upgraders", body: "Keep your EF lenses when you go mirrorless." },
+      { title: "Budget lenses", body: "Use cheaper new and used EF lenses on an EOS R." },
+      { title: "Telephoto shooters", body: "Fit long EF zooms to any EOS R." },
+      { title: "Video", body: "Use fast EF primes on R-series video cameras." },
+    ],
+    notFor:
+      "Canon EOS M (EF-M) cameras. For those, pick the Mount Adapter EF-EOS M.",
+    specs: [
+      { label: "Lens side", value: "Canon EF and EF-S" },
+      { label: "Camera side", value: "Canon RF (EOS R series)" },
+      { label: "Optics", value: "None (no glass)" },
+      { label: "Electronic contacts", value: "Yes: autofocus, IS and aperture work" },
+      { label: "Weather sealing", value: "Yes" },
+      { label: "Weight", value: "About 110 g" },
+    ],
+    specsNote:
+      "Photos: Putsari and Bobulous (CC BY-SA 4.0), Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will EF-S lenses work on a full-frame EOS R?",
+        a: "Yes. On a full-frame body like the R6 or R8, the camera switches to 1.6x crop mode automatically. On APS-C bodies like the R10 and R50 they work normally.",
+      },
+      {
+        q: "Why are there two prices?",
+        a: "We list two EF-EOS R adapter options at different prices. Message us and we'll confirm which one is in stock and what's in the box.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "r-series",
+        name: "Canon R series adapter",
+        price: 215_000,
+        includes: ["Canon Mount Adapter EF-EOS R", "(box contents confirmed when you order)"],
+      },
+      {
+        id: "r-mount",
+        name: "Canon R mount adapter",
+        price: 240_900,
+        includes: ["Canon Mount Adapter EF-EOS R", "(box contents confirmed when you order)"],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
