@@ -29140,6 +29140,420 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "shure-mv7",
+    brand: "Shure",
+    name: "Shure MV7",
+    category: "Audio",
+    tagline: "Broadcast-style dynamic mic with USB and XLR",
+    headline: "One mic for USB podcasting today and an XLR interface tomorrow.",
+    summary:
+      "The Shure MV7 is a dynamic podcast microphone with both USB and XLR outputs. Plug it straight into a laptop for streaming and podcasts, or into a mixer or interface when your setup grows. Its end-address dynamic capsule keeps room noise down, and the touch panel handles gain, mute and headphone level.",
+    image: "/products/shure-mv7/main.jpg",
+    hero: "/products/shure-mv7/hero.jpg",
+    gallery: [
+      { src: "/products/shure-mv7/main.jpg", alt: "Shure MV7 podcast microphone on a boom arm" },
+    ],
+    stats: [
+      { value: "USB + XLR", label: "Outputs" },
+      { value: "Dynamic", label: "Capsule" },
+      { value: "Cardioid", label: "Pattern" },
+      { value: "24-bit/48 kHz", label: "USB audio" },
+    ],
+    highlights: [
+      {
+        title: "USB and XLR on one mic",
+        body: "Record straight to a computer over USB, or run XLR into an interface or mixer. You can use both at once for a backup recording.",
+        image: "/products/shure-mv7/hero.jpg",
+      },
+      {
+        title: "Rejects room noise",
+        body: "The dynamic cardioid capsule focuses on your voice and ignores much of an untreated room, so it suits bedrooms and offices.",
+        image: "/products/shure-mv7/main.jpg",
+      },
+      {
+        title: "Auto Level Mode",
+        body: "Shure's MOTIV app can set gain and tone for you, so a beginner gets a clean, even level without fiddling.",
+        image: "/products/shure-mv7/hero.jpg",
+      },
+      {
+        title: "Touch controls and monitoring",
+        body: "Adjust gain, mute and headphone volume on the touch panel, and monitor with zero latency through the 3.5 mm headphone jack.",
+        image: "/products/shure-mv7/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Podcasters", body: "A broadcast sound that grows from USB to XLR without buying a new mic." },
+      { title: "Streamers and voice-over", body: "Close-up voice with little room sound." },
+    ],
+    notFor:
+      "Recording a whole room, a choir or acoustic instruments from a distance. A dynamic mic needs you close to it, so a condenser suits those better.",
+    specs: [
+      { label: "Type", value: "Dynamic" },
+      { label: "Polar pattern", value: "Cardioid" },
+      { label: "Outputs", value: "USB and XLR" },
+      { label: "USB resolution", value: "Up to 24-bit / 48 kHz" },
+      { label: "Headphone output", value: "3.5 mm" },
+      { label: "Controls", value: "Touch panel: gain, mute, headphone level" },
+      { label: "Software", value: "ShurePlus MOTIV" },
+    ],
+    specsNote:
+      "Photos: Panos Sakalakis (CC BY 2.0), Wikimedia Commons. Specifications are Shure's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the MV7 need phantom power?",
+        a: "No. It is a dynamic mic. Over USB it powers itself, and over XLR it needs no phantom power.",
+      },
+      {
+        q: "MV7 or MV7X?",
+        a: "The MV7X is XLR-only. The MV7 adds USB and the touch panel, so it works without an interface.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "mv7",
+        name: "Shure MV7",
+        price: 300_000,
+        includes: ["Shure MV7", "USB cable", "(standard Shure box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "audio-technica-at2020",
+    brand: "Audio-Technica",
+    name: "Audio-Technica AT2020",
+    category: "Audio",
+    tagline: "The go-to first studio condenser mic",
+    headline: "Clear, detailed studio vocals without a big budget.",
+    summary:
+      "The Audio-Technica AT2020 is a cardioid condenser microphone for home studios. It records vocals, voice-over, acoustic guitar and podcasts with clear, detailed sound. It connects by XLR, so it needs an audio interface or mixer with 48V phantom power.",
+    image: "/products/audio-technica-at2020/main.jpg",
+    hero: "/products/audio-technica-at2020/hero.jpg",
+    gallery: [
+      { src: "/products/audio-technica-at2020/main.jpg", alt: "Audio-Technica AT2020 condenser microphone on a desk stand" },
+    ],
+    stats: [
+      { value: "Condenser", label: "Capsule" },
+      { value: "Cardioid", label: "Pattern" },
+      { value: "XLR", label: "Output" },
+      { value: "144 dB", label: "Max SPL" },
+    ],
+    highlights: [
+      {
+        title: "Studio condenser detail",
+        body: "A cardioid condenser capsule captures the detail in vocals and acoustic instruments that dynamic mics miss.",
+        image: "/products/audio-technica-at2020/hero.jpg",
+      },
+      {
+        title: "Handles loud sources",
+        body: "A 144 dB maximum SPL means it copes with loud singers and guitar amps without distorting.",
+        image: "/products/audio-technica-at2020/main.jpg",
+      },
+      {
+        title: "Standard XLR",
+        body: "It plugs into any interface or mixer with phantom power, so it stays useful as your studio grows.",
+        image: "/products/audio-technica-at2020/hero.jpg",
+      },
+      {
+        title: "Built to last",
+        body: "A solid metal body that home studios rely on for years.",
+        image: "/products/audio-technica-at2020/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Home studio vocals", body: "A clean first condenser for singing and rap vocals." },
+      { title: "Voice-over and podcasts", body: "Detailed speech in a quiet, treated room." },
+    ],
+    notFor:
+      "Noisy, untreated rooms. A condenser picks up the whole room, so a dynamic mic like the Shure MV7 suits those better. It also needs an interface with phantom power.",
+    specs: [
+      { label: "Type", value: "Condenser" },
+      { label: "Polar pattern", value: "Cardioid" },
+      { label: "Frequency response", value: "20 Hz to 20 kHz" },
+      { label: "Max SPL", value: "144 dB" },
+      { label: "Output", value: "3-pin XLR" },
+      { label: "Power", value: "48V phantom power" },
+    ],
+    specsNote:
+      "Photos: Lokal_Profil (CC BY-SA 4.0), Wikimedia Commons. Specifications are Audio-Technica's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Can I plug the AT2020 into my computer?",
+        a: "Not directly. The XLR version needs an audio interface or mixer with 48V phantom power, such as a Focusrite Scarlett or Behringer UMC.",
+      },
+      {
+        q: "Does it come with a stand?",
+        a: "It comes with a stand mount. A desk or floor stand is separate.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "at2020",
+        name: "Audio-Technica AT2020",
+        price: 250_000,
+        includes: ["Audio-Technica AT2020", "Stand mount", "(standard Audio-Technica box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-h2n",
+    brand: "Zoom",
+    name: "Zoom H2n",
+    category: "Audio",
+    tagline: "Five mics, four recording modes, one pocket recorder",
+    headline: "Stereo, mid-side and surround from a recorder that fits in your hand.",
+    summary:
+      "The Zoom H2n is a handheld recorder with five built-in microphones. It records XY stereo, mid-side stereo with adjustable width, and two- or four-channel surround. Use it for interviews, music rehearsals, lectures and field sound, or as a USB microphone.",
+    image: "/products/zoom-h2n/main.jpg",
+    hero: "/products/zoom-h2n/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-h2n/main.jpg", alt: "Zoom H2n handy recorder, front view" },
+      { src: "/products/zoom-h2n/g1.jpg", alt: "Zoom H2n recorder with its display" },
+      { src: "/products/zoom-h2n/g2.jpg", alt: "Zoom H2n display while recording" },
+    ],
+    stats: [
+      { value: "5", label: "Built-in mics" },
+      { value: "4", label: "Recording modes" },
+      { value: "24-bit/96 kHz", label: "Max quality" },
+      { value: "2 × AA", label: "Power" },
+    ],
+    highlights: [
+      {
+        title: "XY and mid-side stereo",
+        body: "Record classic XY stereo, or mid-side stereo whose width you can change after recording.",
+        image: "/products/zoom-h2n/g1.jpg",
+      },
+      {
+        title: "Surround sound",
+        body: "Two- and four-channel surround modes capture a whole room for 360 video and ambience.",
+        image: "/products/zoom-h2n/g2.jpg",
+      },
+      {
+        title: "Long battery life",
+        body: "Runs on two AA batteries, so you can swap in fresh ones anywhere.",
+        image: "/products/zoom-h2n/hero.jpg",
+      },
+      {
+        title: "USB microphone",
+        body: "Connect it to a computer and it works as a USB mic or audio interface.",
+        image: "/products/zoom-h2n/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Interviews and lectures", body: "Set it on a table and record the room clearly." },
+      { title: "Musicians", body: "Record rehearsals and gigs in good stereo." },
+    ],
+    notFor:
+      "Recording with external XLR mics. The H2n has no XLR inputs, so choose the Zoom H4, H5 or H6 for that.",
+    specs: [
+      { label: "Microphones", value: "5 built-in (XY and mid-side)" },
+      { label: "Modes", value: "XY, MS, 2-ch surround, 4-ch surround" },
+      { label: "Recording", value: "Up to 24-bit / 96 kHz WAV, MP3" },
+      { label: "Storage", value: "SD/SDHC card" },
+      { label: "Power", value: "2 × AA batteries or USB" },
+      { label: "Outputs", value: "3.5 mm headphone/line out" },
+      { label: "USB", value: "Audio interface / microphone mode" },
+    ],
+    specsNote:
+      "Photos: King of Hearts (CC BY-SA 4.0); Nicolas Rück, WMDE (CC0); I G (CC BY 2.0), Wikimedia Commons. Specifications are Zoom's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the H2n include a memory card?",
+        a: "Box contents vary, so ask us when you order. We also sell SD cards.",
+      },
+      {
+        q: "Can I plug a lavalier mic in?",
+        a: "Yes, through its 3.5 mm mic/line input.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "h2n",
+        name: "Zoom H2n",
+        price: 250_000,
+        includes: ["Zoom H2n", "(standard Zoom box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-h6",
+    brand: "Zoom",
+    name: "Zoom H6",
+    category: "Audio",
+    tagline: "Six-track recorder with swappable mic capsules",
+    headline: "Four XLR inputs plus a stereo mic: a full field-recording kit in one box.",
+    summary:
+      "The Zoom H6 is a six-track handheld recorder with interchangeable microphone capsules. Clip on the XY or mid-side capsule for stereo, and plug in up to four XLR mics with phantom power. Filmmakers, podcasters and bands use it to record several sources at once.",
+    image: "/products/zoom-h6/main.jpg",
+    hero: "/products/zoom-h6/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-h6/main.jpg", alt: "Zoom H6 recorder with XY capsule and XLR cables" },
+      { src: "/products/zoom-h6/g1.jpg", alt: "Zoom H6 handy recorder held in hand" },
+      { src: "/products/zoom-h6/g2.jpg", alt: "Zoom H6 transport buttons and record light" },
+    ],
+    stats: [
+      { value: "6", label: "Tracks" },
+      { value: "4", label: "XLR/TRS inputs" },
+      { value: "24-bit/96 kHz", label: "Max quality" },
+      { value: "4 × AA", label: "Power" },
+    ],
+    highlights: [
+      {
+        title: "Interchangeable capsules",
+        body: "Swap between the XY and mid-side stereo capsules to suit the scene.",
+        image: "/products/zoom-h6/g1.jpg",
+      },
+      {
+        title: "Four XLR inputs",
+        body: "Record four mics with phantom power, each with its own gain knob and pad.",
+        image: "/products/zoom-h6/g2.jpg",
+      },
+      {
+        title: "Records six tracks",
+        body: "Capture four inputs plus the stereo capsule at once, with a backup safety track.",
+        image: "/products/zoom-h6/hero.jpg",
+      },
+      {
+        title: "Clear colour screen",
+        body: "A colour display shows levels for every channel at a glance.",
+        image: "/products/zoom-h6/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Film sound", body: "Record boom and lavalier mics together on set." },
+      { title: "Podcasts and bands", body: "Up to four mics, each on its own track for mixing." },
+    ],
+    notFor:
+      "Anyone who only needs a simple pocket voice recorder. The H6 is bigger and has more controls than a basic recorder.",
+    specs: [
+      { label: "Tracks", value: "Up to 6 simultaneous" },
+      { label: "Inputs", value: "4 × XLR/TRS combo, plus capsule input" },
+      { label: "Phantom power", value: "12V, 24V, 48V" },
+      { label: "Capsules", value: "XY (XYH-6) and mid-side (MSH-6)" },
+      { label: "Recording", value: "Up to 24-bit / 96 kHz WAV, MP3" },
+      { label: "Storage", value: "SD/SDHC/SDXC card" },
+      { label: "Power", value: "4 × AA batteries or USB" },
+    ],
+    specsNote:
+      "Photos: Tony Webster (CC BY 2.0); MIKI Yoshihito (CC BY 2.0), Wikimedia Commons. Specifications are Zoom's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does the H6 include both capsules?",
+        a: "The H6 usually ships with the XY and mid-side capsules. Box contents vary, so ask us when you order.",
+      },
+      {
+        q: "Can I use it as an audio interface?",
+        a: "Yes. Over USB it works as a multi-channel audio interface.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "h6",
+        name: "Zoom H6",
+        price: 500_000,
+        includes: ["Zoom H6", "XY and mid-side capsules (confirm when ordering)", "(standard Zoom box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "zoom-h4",
+    brand: "Zoom",
+    name: "Zoom H4",
+    category: "Audio",
+    tagline: "Budget recorder with XY mics and two XLR inputs",
+    headline: "Stereo mics and two XLR inputs at an entry-level price.",
+    summary:
+      "The Zoom H4 is a handheld recorder with built-in XY stereo microphones and two XLR/jack combo inputs. Record music, interviews and lectures, or plug in external mics with phantom power. It is an affordable way to get XLR inputs in a portable recorder.",
+    image: "/products/zoom-h4/main.jpg",
+    hero: "/products/zoom-h4/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-h4/main.jpg", alt: "Zoom H4 handy recorder, front view" },
+      { src: "/products/zoom-h4/g1.jpg", alt: "Zoom H4 recorder with pencil and coins for scale" },
+      { src: "/products/zoom-h4/g2.jpg", alt: "Zoom H4 beside the later Zoom H4n" },
+    ],
+    stats: [
+      { value: "XY", label: "Stereo mics" },
+      { value: "2", label: "XLR/TRS inputs" },
+      { value: "24-bit/96 kHz", label: "Max quality" },
+      { value: "2 × AA", label: "Power" },
+    ],
+    highlights: [
+      {
+        title: "Built-in XY stereo",
+        body: "Two crossed microphones record a natural stereo image.",
+        image: "/products/zoom-h4/g1.jpg",
+      },
+      {
+        title: "Two XLR/TRS inputs",
+        body: "Plug in external mics or instruments, with phantom power for condensers.",
+        image: "/products/zoom-h4/g2.jpg",
+      },
+      {
+        title: "Four-track mode",
+        body: "Record and overdub up to four tracks for simple music demos.",
+        image: "/products/zoom-h4/hero.jpg",
+      },
+      {
+        title: "USB interface",
+        body: "Connect it to a computer and use it as an audio interface.",
+        image: "/products/zoom-h4/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Students and beginners", body: "An affordable first recorder with XLR inputs." },
+      { title: "Interviews", body: "Built-in stereo mics plus two external mics." },
+    ],
+    notFor:
+      "Anyone who needs current features or large memory cards. The H4 is an older model, so the Zoom H4 Essential or H4n suit those better.",
+    specs: [
+      { label: "Microphones", value: "Built-in XY stereo pair" },
+      { label: "Inputs", value: "2 × XLR/TRS combo" },
+      { label: "Phantom power", value: "24V / 48V" },
+      { label: "Recording", value: "Up to 24-bit / 96 kHz WAV, MP3" },
+      { label: "Modes", value: "Stereo and 4-track" },
+      { label: "Power", value: "2 × AA batteries, AC adapter or USB" },
+    ],
+    specsNote:
+      "Photos: Larry Jacobsen (CC BY 2.0); Ed Poor (CC BY-SA 3.0); t3xt (public domain), Wikimedia Commons. Specifications are Zoom's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is this the H4 or the H4n?",
+        a: "This listing is the original Zoom H4. Message us to confirm the exact model and condition before you order.",
+      },
+      {
+        q: "Which memory card does it take?",
+        a: "The original H4 takes smaller SD cards. Ask us and we will match a card to it.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "h4",
+        name: "Zoom H4",
+        price: 150_000,
+        includes: ["Zoom H4", "(standard Zoom box contents; confirmed when you order)"],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
