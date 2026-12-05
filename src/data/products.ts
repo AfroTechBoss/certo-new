@@ -8514,7 +8514,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS C80 body",
-        price: 6_300_000,
+        price: 6_350_000,
         includes: [
           "1 × Canon EOS C80 body",
           "Canon BP-A30N battery and power adapter (standard Canon box contents; confirmed when you order)",
@@ -9209,7 +9209,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS C300 Mark III body",
-        price: 10_000_000,
+        price: 10_050_000,
         includes: ["Canon EOS C300 Mark III body", "LM-V2 monitor, handle, battery and charger (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -9378,13 +9378,13 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS C200 body",
-        price: 8_450_000,
+        price: 8_500_000,
         includes: ["Canon EOS C200 body", "LM-V1 monitor, handle, battery and charger (standard Canon box contents; confirmed when you order)"],
       },
       {
         id: "kit-24-105",
         name: "Canon EOS C200 with EF 24-105mm",
-        price: 9_650_000,
+        price: 9_700_000,
         includes: ["Canon EOS C200 body", "Canon EF 24-105mm lens", "LM-V1 monitor, handle, battery and charger (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -9557,19 +9557,19 @@ export const products: Product[] = [
       {
         id: "body-case",
         name: "Body + hard case + monitor",
-        price: 3_700_000,
+        price: 3_750_000,
         includes: ["Canon EOS C100 Mark II body", "Hard case", "Monitor unit", "Battery and charger (standard Canon box contents; confirmed when you order)"],
       },
       {
         id: "kit-24-105",
         name: "Kit with 24-105mm USM lens",
-        price: 4_500_000,
+        price: 4_550_000,
         includes: ["Canon EOS C100 Mark II body", "Canon EF 24-105mm USM lens", "Battery and charger (standard Canon box contents; confirmed when you order)"],
       },
       {
         id: "atomos",
         name: "With Atomos recorder",
-        price: 3_700_000,
+        price: 3_750_000,
         includes: ["Canon EOS C100 Mark II body", "Atomos external recorder", "Battery and charger (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -9726,7 +9726,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS C100 body",
-        price: 2_300_000,
+        price: 2_350_000,
         includes: ["Canon EOS C100 body", "Handle, battery and charger (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -9891,7 +9891,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS C500 Mark II body",
-        price: 12_100_500,
+        price: 12_150_500,
         includes: ["Canon EOS C500 Mark II body", "LM-V2 monitor, handle, battery and charger (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -19353,19 +19353,19 @@ export const products: Product[] = [
       {
         id: "kit-18-45",
         name: "Canon EOS R100 18-45mm STM",
-        price: 801_500,
+        price: 851_500,
         includes: ["Canon EOS R100 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
       },
       {
         id: "travel-kit",
         name: "Canon EOS R100 Travel Kit",
-        price: 1_000_900,
+        price: 1_050_900,
         includes: ["Canon EOS R100 with RF-S 18-45mm lens", "Camera bag and memory card (kit contents confirmed when you order)"],
       },
       {
         id: "double-lens",
         name: "Canon EOS R100 with double lens",
-        price: 1_175_500,
+        price: 1_225_500,
         badge: "Two lenses",
         includes: ["Canon EOS R100 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "RF-S 55-210mm f/5-7.1 IS STM zoom lens", "Battery, charger and strap (confirmed when you order)"],
       },
@@ -19535,20 +19535,20 @@ export const products: Product[] = [
       {
         id: "travel-kit",
         name: "Canon EOS R50 Travel Kit",
-        price: 1_160_000,
+        price: 1_210_000,
         includes: ["Canon EOS R50 with RF-S 18-45mm lens", "Camera bag and memory card (kit contents confirmed when you order)"],
       },
       {
         id: "content-creator-kit",
         name: "Canon EOS R50 Content Creator Kit",
-        price: 1_269_000,
+        price: 1_319_000,
         badge: "For vloggers",
         includes: ["Canon EOS R50 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "Canon DM-E100 stereo microphone", "Canon HG-100TBR tripod grip with wireless remote", "LP-E17 battery, charger and strap"],
       },
       {
         id: "kit-18-45",
         name: "Canon EOS R50 18-45mm STM",
-        price: 1_400_000,
+        price: 1_450_000,
         includes: ["Canon EOS R50 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
       },
     ],
@@ -19713,7 +19713,7 @@ export const products: Product[] = [
       {
         id: "kit-14-30",
         name: "Canon EOS R50 V Kit",
-        price: 1_200_300,
+        price: 1_250_300,
         includes: ["Canon EOS R50 V body", "RF-S 14-30mm f/4-6.3 IS STM PZ lens", "LP-E17 battery, charger and strap (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -19886,19 +19886,19 @@ export const products: Product[] = [
       {
         id: "kit-18-45",
         name: "Canon EOS R10 18-45mm STM kit",
-        price: 1_300_000,
+        price: 1_350_000,
         includes: ["Canon EOS R10 body", "RF-S 18-45mm f/4.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
       },
       {
         id: "body",
         name: "Canon EOS R10 body",
-        price: 1_320_000,
+        price: 1_370_000,
         includes: ["Canon EOS R10 body", "LP-E17 battery, charger and strap (standard Canon box contents)"],
       },
       {
         id: "kit-18-150",
         name: "Canon EOS R10 18-150mm kit",
-        price: 1_805_000,
+        price: 1_855_000,
         badge: "All-in-one zoom",
         includes: ["Canon EOS R10 body", "RF-S 18-150mm f/3.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents)"],
       },
@@ -20060,7 +20060,7 @@ export const products: Product[] = [
       {
         id: "kit-15-45",
         name: "Canon EOS M100 15-45mm STM kit",
-        price: 871_700,
+        price: 921_700,
         includes: ["Canon EOS M100 body", "EF-M 15-45mm f/3.5-6.3 IS STM lens", "LP-E12 battery, charger and strap (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -20225,7 +20225,7 @@ export const products: Product[] = [
       {
         id: "kit-15-45",
         name: "Canon EOS M6 Mark II 15-45mm STM kit",
-        price: 1_580_800,
+        price: 1_630_800,
         includes: ["Canon EOS M6 Mark II body", "EF-M 15-45mm f/3.5-6.3 IS STM lens", "LP-E17 battery, charger and strap (standard Canon box contents; confirmed when you order)"],
       },
     ],
@@ -20348,7 +20348,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS R8 body",
-        price: 1_200_000,
+        price: 1_250_000,
         includes: [
           "Canon EOS R8 body",
           "LP-E17 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -20357,7 +20357,7 @@ export const products: Product[] = [
       {
         id: "kit-24-50",
         name: "Canon EOS R8 24-50mm STM kit",
-        price: 1_920_000,
+        price: 1_970_000,
         includes: [
           "Canon EOS R8 body",
           "Canon RF 24-50mm f/4.5-6.3 IS STM lens",
@@ -20367,7 +20367,7 @@ export const products: Product[] = [
       {
         id: "kit-24-105",
         name: "Canon EOS R8 24-105mm STM kit",
-        price: 2_150_000,
+        price: 2_200_000,
         includes: [
           "Canon EOS R8 body",
           "Canon RF 24-105mm f/4-7.1 IS STM lens",
@@ -20493,7 +20493,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS RP body",
-        price: 1_104_400,
+        price: 1_154_400,
         includes: [
           "Canon EOS RP body",
           "LP-E17 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -20502,7 +20502,7 @@ export const products: Product[] = [
       {
         id: "kit-24-105-stm",
         name: "Canon EOS RP 24-105mm STM kit",
-        price: 1_500_000,
+        price: 1_550_000,
         includes: [
           "Canon EOS RP body",
           "Canon RF 24-105mm f/4-7.1 IS STM lens",
@@ -20512,7 +20512,7 @@ export const products: Product[] = [
       {
         id: "kit-24-105-f4l",
         name: "Canon EOS RP 24-105mm F4L USM kit",
-        price: 2_550_000,
+        price: 2_600_000,
         includes: [
           "Canon EOS RP body",
           "Canon RF 24-105mm f/4L IS USM lens",
@@ -20638,7 +20638,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS R7 body",
-        price: 1_756_700,
+        price: 1_806_700,
         includes: [
           "Canon EOS R7 body",
           "LP-E6NH battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -20647,7 +20647,7 @@ export const products: Product[] = [
       {
         id: "kit-18-150",
         name: "Canon EOS R7 18-150mm STM kit",
-        price: 2_500_000,
+        price: 2_550_000,
         includes: [
           "Canon EOS R7 body",
           "Canon RF-S 18-150mm f/3.5-6.3 IS STM lens",
@@ -20773,7 +20773,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS R body",
-        price: 2_600_000,
+        price: 2_650_000,
         includes: [
           "Canon EOS R body",
           "LP-E6N battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -20886,7 +20886,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R6 Mark II body",
-        price: 2_400_000,
+        price: 2_450_000,
         includes: [
           "1 × Canon EOS R6 Mark II body",
           "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
@@ -20895,7 +20895,7 @@ export const products: Product[] = [
       {
         id: "kit-stm",
         name: "EOS R6 Mark II + RF 24-105mm STM kit",
-        price: 2_900_000,
+        price: 2_950_000,
         badge: "Popular",
         includes: [
           "1 × Canon EOS R6 Mark II body",
@@ -20906,7 +20906,7 @@ export const products: Product[] = [
       {
         id: "kit-f4l",
         name: "EOS R6 Mark II + RF 24-105mm F4L USM kit",
-        price: 3_950_000,
+        price: 4_000_000,
         includes: [
           "1 × Canon EOS R6 Mark II body",
           "1 × Canon RF 24-105mm F4L IS USM lens",
@@ -21020,7 +21020,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R6 Mark III body",
-        price: 3_400_000,
+        price: 3_450_000,
         includes: [
           "1 × Canon EOS R6 Mark III body",
           "Canon LP-E6P battery and charger (standard Canon box contents; confirmed when you order)",
@@ -21029,7 +21029,7 @@ export const products: Product[] = [
       {
         id: "kit",
         name: "EOS R6 Mark III + RF 24-105mm F4L USM kit",
-        price: 4_800_000,
+        price: 4_850_000,
         badge: "Popular",
         includes: [
           "1 × Canon EOS R6 Mark III body",
@@ -21140,7 +21140,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R5 body",
-        price: 3_685_100,
+        price: 3_735_100,
         includes: [
           "1 × Canon EOS R5 body",
           "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
@@ -21149,7 +21149,7 @@ export const products: Product[] = [
       {
         id: "kit",
         name: "EOS R5 + RF 24-105mm F4L USM kit",
-        price: 5_128_000,
+        price: 5_178_000,
         badge: "Popular",
         includes: [
           "1 × Canon EOS R5 body",
@@ -21265,7 +21265,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R5 Mark II body",
-        price: 4_700_000,
+        price: 4_750_000,
         includes: [
           "1 × Canon EOS R5 Mark II body",
           "Canon LP-E6P battery and charger (standard Canon box contents; confirmed when you order)",
@@ -21274,7 +21274,7 @@ export const products: Product[] = [
       {
         id: "kit",
         name: "EOS R5 Mark II + RF 24-105mm F4L USM kit",
-        price: 5_820_000,
+        price: 5_870_000,
         badge: "Popular",
         includes: [
           "1 × Canon EOS R5 Mark II body",
@@ -21385,7 +21385,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R3 body",
-        price: 5_950_000,
+        price: 6_000_000,
         includes: [
           "1 × Canon EOS R3 body",
           "Canon LP-E19 battery and charger (standard Canon box contents; confirmed when you order)",
@@ -21495,7 +21495,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R1 body",
-        price: 7_500_000,
+        price: 7_550_000,
         includes: [
           "1 × Canon EOS R1 body",
           "Canon LP-E19 battery and charger (standard Canon box contents; confirmed when you order)",
@@ -22673,7 +22673,7 @@ export const products: Product[] = [
       {
         id: "kit-18-55",
         name: "Canon EOS 2000D 18-55mm kit",
-        price: 650_000,
+        price: 700_000,
         includes: [
           "Canon EOS 2000D body",
           "Canon EF-S 18-55mm lens",
@@ -22796,7 +22796,7 @@ export const products: Product[] = [
       {
         id: "kit-18-55",
         name: "Canon EOS 4000D 18-55mm kit",
-        price: 650_000,
+        price: 700_000,
         includes: [
           "Canon EOS 4000D body",
           "Canon EF-S 18-55mm f/3.5-5.6 III lens",
@@ -22919,7 +22919,7 @@ export const products: Product[] = [
       {
         id: "kit-18-55",
         name: "Canon EOS 250D 18-55mm kit",
-        price: 954_000,
+        price: 1_004_000,
         includes: [
           "Canon EOS 250D body",
           "Canon EF-S 18-55mm lens",
@@ -23042,7 +23042,7 @@ export const products: Product[] = [
       {
         id: "kit-18-55",
         name: "Canon EOS 850D 18-55mm STM kit",
-        price: 1_347_000,
+        price: 1_397_000,
         includes: [
           "Canon EOS 850D body",
           "Canon EF-S 18-55mm f/4-5.6 IS STM lens",
@@ -23052,7 +23052,7 @@ export const products: Product[] = [
       {
         id: "kit-18-135",
         name: "Canon EOS 850D 18-135mm USM kit",
-        price: 1_736_700,
+        price: 1_786_700,
         includes: [
           "Canon EOS 850D body",
           "Canon EF-S 18-135mm f/3.5-5.6 IS USM lens",
@@ -23174,7 +23174,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS 6D Mark II body",
-        price: 2_178_600,
+        price: 2_228_600,
         includes: [
           "Canon EOS 6D Mark II body",
           "LP-E6N battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -23183,7 +23183,7 @@ export const products: Product[] = [
       {
         id: "kit-24-70",
         name: "Canon EOS 6D Mark II 24-70mm F4L kit",
-        price: 2_400_000,
+        price: 2_450_000,
         includes: [
           "Canon EOS 6D Mark II body",
           "Canon EF 24-70mm f/4L IS USM lens",
@@ -23305,7 +23305,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS 5D Mark IV body",
-        price: 2_220_250,
+        price: 2_270_250,
         includes: [
           "Canon EOS 5D Mark IV body",
           "LP-E6N battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -23314,7 +23314,7 @@ export const products: Product[] = [
       {
         id: "kit-24-70",
         name: "Canon EOS 5D Mark IV 24-70mm F4L kit",
-        price: 3_500_000,
+        price: 3_550_000,
         includes: [
           "Canon EOS 5D Mark IV body",
           "Canon EF 24-70mm f/4L IS USM lens",
@@ -23324,7 +23324,7 @@ export const products: Product[] = [
       {
         id: "kit-24-105",
         name: "Canon EOS 5D Mark IV 24-105mm kit",
-        price: 3_900_000,
+        price: 3_950_000,
         includes: [
           "Canon EOS 5D Mark IV body",
           "Canon EF 24-105mm f/4L lens (exact version confirmed when you order)",
@@ -23445,7 +23445,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS-1D X Mark II body",
-        price: 6_800_000,
+        price: 6_850_000,
         includes: [
           "Canon EOS-1D X Mark II body",
           "LP-E19 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -23570,7 +23570,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "Canon EOS-1D X Mark III body",
-        price: 9_374_600,
+        price: 9_424_600,
         includes: [
           "Canon EOS-1D X Mark III body",
           "LP-E19 battery, charger, strap and body cap (standard Canon box contents; confirmed when you order)",
@@ -25201,7 +25201,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS R5 C body",
-        price: 4_300_600,
+        price: 4_350_600,
         includes: [
           "1 × Canon EOS R5 C body",
           "Canon LP-E6NH battery and charger (standard Canon box contents; confirmed when you order)",
@@ -25304,7 +25304,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS C70 body",
-        price: 4_500_000,
+        price: 4_550_000,
         includes: [
           "1 × Canon EOS C70 body",
           "Canon battery and power adapter (standard Canon box contents; confirmed when you order)",
@@ -25405,7 +25405,7 @@ export const products: Product[] = [
       {
         id: "body",
         name: "EOS C400 body",
-        price: 9_552_500,
+        price: 9_602_500,
         includes: [
           "1 × Canon EOS C400 body",
           "Standard Canon box contents (confirmed when you order)",
@@ -25501,7 +25501,7 @@ export const products: Product[] = [
       {
         id: "standard",
         name: "PowerShot V10",
-        price: 650_000,
+        price: 700_000,
         includes: [
           "1 × Canon PowerShot V10",
           "Standard Canon box contents (confirmed when you order)",
@@ -25598,7 +25598,7 @@ export const products: Product[] = [
       {
         id: "standard",
         name: "PowerShot SX740 HS",
-        price: 1_000_000,
+        price: 1_050_000,
         includes: [
           "1 × Canon PowerShot SX740 HS",
           "Canon NB-13L battery and charger (standard Canon box contents; confirmed when you order)",
@@ -25693,7 +25693,7 @@ export const products: Product[] = [
       {
         id: "standard",
         name: "PowerShot V1",
-        price: 1_471_700,
+        price: 1_521_700,
         includes: [
           "1 × Canon PowerShot V1",
           "Canon LP-E17 battery (standard Canon box contents; confirmed when you order)",
