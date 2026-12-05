@@ -279,10 +279,10 @@ export const priceList: PriceCategory[] = [
       {
         name: "Memory cards & more",
         items: [
-          ["SanDisk Extreme Pro 32GB", 18_000],
-          ["SanDisk Extreme Pro 64GB", 30_000],
-          ["SanDisk Extreme Pro 128GB", 50_000],
-          ["Canon CS Connect Station", 283_800],
+          ["SanDisk Extreme Pro 32GB", 18_000, "sandisk-extreme-pro-sd"],
+          ["SanDisk Extreme Pro 64GB", 30_000, "sandisk-extreme-pro-sd"],
+          ["SanDisk Extreme Pro 128GB", 50_000, "sandisk-extreme-pro-sd"],
+          ["Canon CS Connect Station", 283_800, "canon-connect-station-cs100"],
           ["Canon PIXMA iP7240 printer", 180_000],
           ["DJI RC (drone remote)", 580_000],
           ["DJI RC 2 (drone remote)", 700_000],
@@ -521,7 +521,7 @@ export const priceList: PriceCategory[] = [
           ['Ailipu PA speaker 12"', 200_000],
           ['Ailipu PA speaker 15"', 300_000],
           ["Ailipu PA speaker SP-3510D", 300_000],
-          ["M-Audio BX5 Carbon", 400_000],
+          ["M-Audio BX5 Carbon", 400_000, "m-audio-bx5-carbon"],
           ["M-Audio BX5 D3", 400_000],
           ["M-Audio BX8 D2", 550_000],
         ],

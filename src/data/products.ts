@@ -29554,6 +29554,260 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "sandisk-extreme-pro-sd",
+    brand: "SanDisk",
+    name: "SanDisk Extreme Pro SD card",
+    category: "Accessories",
+    tagline: "Fast SD cards for 4K video and burst photos",
+    headline: "The card that keeps up with 4K video and fast burst shooting.",
+    summary:
+      "SanDisk Extreme Pro SD cards are fast UHS-I memory cards for cameras, camcorders and audio recorders. They are rated U3 and V30, so they handle 4K video recording and long bursts of RAW photos. Choose 32GB, 64GB or 128GB.",
+    image: "/products/sandisk-extreme-pro-sd/main.jpg",
+    hero: "/products/sandisk-extreme-pro-sd/hero.jpg",
+    gallery: [
+      { src: "/products/sandisk-extreme-pro-sd/main.jpg", alt: "SanDisk Extreme Pro SD card" },
+      { src: "/products/sandisk-extreme-pro-sd/g1.jpg", alt: "SanDisk Extreme Pro SD and CompactFlash cards" },
+    ],
+    stats: [
+      { value: "UHS-I", label: "Bus" },
+      { value: "U3 / V30", label: "Video rating" },
+      { value: "4K", label: "Video ready" },
+      { value: "32–128GB", label: "Capacities" },
+    ],
+    highlights: [
+      {
+        title: "Built for 4K video",
+        body: "U3 and V30 ratings guarantee the sustained write speed that 4K recording needs.",
+        image: "/products/sandisk-extreme-pro-sd/g1.jpg",
+      },
+      {
+        title: "Fast burst shooting",
+        body: "High write speeds clear the camera buffer quickly, so you keep shooting.",
+        image: "/products/sandisk-extreme-pro-sd/hero.jpg",
+      },
+      {
+        title: "Quick transfers",
+        body: "Fast read speeds move a day's shoot to your computer in less time.",
+        image: "/products/sandisk-extreme-pro-sd/main.jpg",
+      },
+      {
+        title: "Tough build",
+        body: "SanDisk rates the cards to resist temperature, water, shock and X-rays.",
+        image: "/products/sandisk-extreme-pro-sd/g1.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Camera and camcorder shooters", body: "Reliable storage for 4K video and RAW photos." },
+      { title: "Audio recorders", body: "Plenty of space for long WAV recordings." },
+    ],
+    notFor:
+      "Cameras that need UHS-II speed for 8K or high-bitrate 4K/120p. Check your camera's card requirement first.",
+    specs: [
+      { label: "Format", value: "SDHC (32GB), SDXC (64GB, 128GB)" },
+      { label: "Bus", value: "UHS-I" },
+      { label: "Speed class", value: "U3, V30, Class 10" },
+      { label: "Capacities", value: "32GB, 64GB, 128GB" },
+      { label: "Use", value: "4K UHD video, burst photos, audio recording" },
+    ],
+    specsNote:
+      "Photos: TaurusEmerald (CC BY-SA 4.0); Tony Webster (CC BY 2.0), Wikimedia Commons. Specifications are SanDisk's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which size should I buy?",
+        a: "64GB suits most photo and HD video shooters. Choose 128GB for regular 4K video.",
+      },
+      {
+        q: "Are speeds the same for every size?",
+        a: "Speeds vary by capacity and card generation. Ask us for the exact rating of the card in stock.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "32gb",
+        name: "SanDisk Extreme Pro 32GB",
+        price: 18_000,
+        includes: ["SanDisk Extreme Pro 32GB", "(standard SanDisk box contents; confirmed when you order)"],
+      },
+      {
+        id: "64gb",
+        name: "SanDisk Extreme Pro 64GB",
+        price: 30_000,
+        includes: ["SanDisk Extreme Pro 64GB", "(standard SanDisk box contents; confirmed when you order)"],
+      },
+      {
+        id: "128gb",
+        name: "SanDisk Extreme Pro 128GB",
+        price: 50_000,
+        includes: ["SanDisk Extreme Pro 128GB", "(standard SanDisk box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-connect-station-cs100",
+    brand: "Canon",
+    name: "Canon Connect Station CS100",
+    category: "Accessories",
+    tagline: "Store, sort and share your photos and videos",
+    headline: "Tap your camera, back up your shots, and watch them on the TV.",
+    summary:
+      "The Canon Connect Station CS100 is a 1TB photo and video storage hub. Tap an NFC-enabled Canon camera on it, or insert an SD or CF card, and it imports your files. Watch them on your TV over HDMI with the included remote, or share them to phones and tablets over Wi-Fi.",
+    image: "/products/canon-connect-station-cs100/main.jpg",
+    hero: "/products/canon-connect-station-cs100/hero.jpg",
+    gallery: [
+      { src: "/products/canon-connect-station-cs100/main.jpg", alt: "Canon Connect Station CS100 with its remote" },
+    ],
+    stats: [
+      { value: "1TB", label: "Storage" },
+      { value: "NFC + Wi-Fi", label: "Wireless import" },
+      { value: "HDMI", label: "TV output" },
+      { value: "SD + CF", label: "Card slots" },
+    ],
+    highlights: [
+      {
+        title: "One-tap import",
+        body: "Touch an NFC-enabled Canon camera to the station to start copying photos and videos.",
+        image: "/products/canon-connect-station-cs100/hero.jpg",
+      },
+      {
+        title: "Watch on your TV",
+        body: "Connect by HDMI and browse slideshows and videos with the remote.",
+        image: "/products/canon-connect-station-cs100/main.jpg",
+      },
+      {
+        title: "Card slots built in",
+        body: "Import straight from SD and CompactFlash cards without a computer.",
+        image: "/products/canon-connect-station-cs100/hero.jpg",
+      },
+      {
+        title: "Share wirelessly",
+        body: "View and share content to phones, tablets and computers over Wi-Fi.",
+        image: "/products/canon-connect-station-cs100/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Families and hobbyists", body: "A simple way to back up and enjoy photos without a computer." },
+      { title: "Event photographers", body: "Quick backup of cards between shoots." },
+    ],
+    notFor:
+      "Professionals who need RAID backup or editing. It is a storage and viewing hub, not a full NAS.",
+    specs: [
+      { label: "Storage", value: "1TB hard drive" },
+      { label: "Wireless", value: "NFC, Wi-Fi" },
+      { label: "Card slots", value: "SD/SDHC/SDXC, CompactFlash" },
+      { label: "Output", value: "HDMI" },
+      { label: "Control", value: "Infrared remote included" },
+    ],
+    specsNote:
+      "Photos: Alicjajoanna (CC BY-SA 4.0), Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it work with non-Canon cameras?",
+        a: "Card import works with any camera's SD or CF card. One-tap NFC import needs a compatible Canon camera.",
+      },
+      {
+        q: "Can I add more storage?",
+        a: "Ask us about backing it up to an external drive.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "cs100",
+        name: "Canon Connect Station CS100",
+        price: 283_800,
+        includes: ["Canon Connect Station CS100", "Remote control", "Power adapter", "(standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "m-audio-bx5-carbon",
+    brand: "M-Audio",
+    name: "M-Audio BX5 Carbon",
+    category: "Audio",
+    tagline: "5-inch active studio monitors for home studios",
+    headline: "Hear your mix clearly, from beats to podcasts.",
+    summary:
+      "The M-Audio BX5 Carbon is a powered 5-inch studio monitor for home studios. A Kevlar woofer and silk-dome tweeter, each with its own amplifier, give you a clear, honest picture of your mix. Connect by XLR or TRS to any audio interface.",
+    image: "/products/m-audio-bx5-carbon/main.jpg",
+    hero: "/products/m-audio-bx5-carbon/hero.jpg",
+    gallery: [
+      { src: "/products/m-audio-bx5-carbon/main.jpg", alt: "M-Audio BX5 Carbon studio monitor, angled left" },
+      { src: "/products/m-audio-bx5-carbon/g1.jpg", alt: "M-Audio BX5 Carbon studio monitor, angled right" },
+    ],
+    stats: [
+      { value: "5-inch", label: "Kevlar woofer" },
+      { value: "1-inch", label: "Silk tweeter" },
+      { value: "Bi-amped", label: "Amplifiers" },
+      { value: "XLR + TRS", label: "Inputs" },
+    ],
+    highlights: [
+      {
+        title: "Bi-amplified",
+        body: "Separate amplifiers drive the woofer and tweeter for clean sound at higher volumes.",
+        image: "/products/m-audio-bx5-carbon/g1.jpg",
+      },
+      {
+        title: "Kevlar woofer",
+        body: "A rigid 5-inch Kevlar cone gives tight, controlled bass.",
+        image: "/products/m-audio-bx5-carbon/hero.jpg",
+      },
+      {
+        title: "Silk-dome tweeter",
+        body: "Smooth, detailed highs that are easy to listen to for long sessions.",
+        image: "/products/m-audio-bx5-carbon/main.jpg",
+      },
+      {
+        title: "Pro connections",
+        body: "Balanced XLR and 1/4-inch TRS inputs connect to any interface.",
+        image: "/products/m-audio-bx5-carbon/g1.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Beatmakers and producers", body: "Accurate monitoring in a small room." },
+      { title: "Podcast and video editors", body: "Hear speech and music clearly while editing." },
+    ],
+    notFor:
+      "Big rooms or heavy bass work without a subwoofer. Consider the 8-inch BX8 for deeper bass.",
+    specs: [
+      { label: "Woofer", value: "5-inch Kevlar" },
+      { label: "Tweeter", value: "1-inch natural silk dome" },
+      { label: "Amplification", value: "Bi-amplified, 70W total" },
+      { label: "Inputs", value: "XLR and 1/4-inch TRS" },
+      { label: "Controls", value: "Volume, high-frequency adjustment" },
+    ],
+    specsNote:
+      "Photos: Matt Vanacoro (CC BY 2.0), Wikimedia Commons. Specifications are M-Audio's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is the price for one speaker or a pair?",
+        a: "Message us to confirm whether you are buying one monitor or a pair.",
+      },
+      {
+        q: "Do I need an audio interface?",
+        a: "Yes, for the best results. Connect them to an interface such as a Focusrite Scarlett or Behringer UMC.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "bx5-carbon",
+        name: "M-Audio BX5 Carbon",
+        price: 400_000,
+        includes: ["M-Audio BX5 Carbon", "(standard M-Audio box contents; confirmed when you order)"],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
