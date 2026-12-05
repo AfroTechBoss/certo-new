@@ -3,6 +3,7 @@ import { policies } from "@/data/policies";
 import { site, whatsappLink } from "@/data/site";
 import { allProductsLink, categoryLinks, finderLink, helpLinks, shopLinks } from "@/data/nav";
 import { Logo } from "./header";
+import { FacebookIcon, InstagramIcon, WhatsAppIcon } from "./icons";
 
 function Column({ title, links }: { title: string; links: { href: string; label: string }[] }) {
   return (
@@ -31,20 +32,33 @@ export function Footer() {
           <a href={site.mapsUrl} target="_blank" rel="noopener" className="mt-5 block max-w-xs text-muted hover:text-foreground">
             {site.address}
           </a>
-          <a
-            href={whatsappLink("Hi Certo!")}
-            target="_blank"
-            rel="noopener"
-            className="mt-2 inline-block text-muted hover:text-wa"
-          >
-            WhatsApp {site.whatsappDisplay}
-          </a>
-          <div className="mt-2 flex gap-4">
-            {site.socials.map((s) => (
-              <a key={s.name} href={s.url} target="_blank" rel="noopener" className="text-muted hover:text-foreground">
-                {s.name}
-              </a>
-            ))}
+          <div className="mt-4 flex gap-3">
+            <a
+              href={whatsappLink("Hi Certo!")}
+              target="_blank"
+              rel="noopener"
+              aria-label={`WhatsApp ${site.whatsappDisplay}`}
+              title={`WhatsApp ${site.whatsappDisplay}`}
+              className="grid size-10 place-items-center rounded-full border border-line text-muted transition hover:border-muted hover:text-wa"
+            >
+              <WhatsAppIcon />
+            </a>
+            {site.socials.map((s) => {
+              const Icon = s.name === "Instagram" ? InstagramIcon : FacebookIcon;
+              return (
+                <a
+                  key={s.name}
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label={s.name}
+                  title={s.name}
+                  className="grid size-10 place-items-center rounded-full border border-line text-muted transition hover:border-muted hover:text-foreground"
+                >
+                  <Icon />
+                </a>
+              );
+            })}
           </div>
         </div>
         <Column title="Shop" links={[allProductsLink, ...categoryLinks, ...shopLinks, finderLink]} />
