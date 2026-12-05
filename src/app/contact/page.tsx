@@ -49,6 +49,23 @@ export default function ContactPage() {
               Get directions →
             </a>
           </div>
+          <div className="rounded-3xl border border-line bg-surface p-6">
+            <p className="font-mono text-xs uppercase tracking-widest text-muted">Follow us</p>
+            <p className="mt-3 text-sm text-muted">New arrivals, deals and gear demos.</p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              {site.socials.map((s) => (
+                <a
+                  key={s.name}
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex items-center rounded-full border border-line px-5 py-2.5 text-sm transition hover:border-muted"
+                >
+                  {s.name} →
+                </a>
+              ))}
+            </div>
+          </div>
           <p className="px-2 text-xs text-muted">
             {site.legalName} · Registered in Nigeria, {site.businessNumber}
           </p>

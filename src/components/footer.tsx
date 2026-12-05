@@ -39,6 +39,13 @@ export function Footer() {
           >
             WhatsApp {site.whatsappDisplay}
           </a>
+          <div className="mt-2 flex gap-4">
+            {site.socials.map((s) => (
+              <a key={s.name} href={s.url} target="_blank" rel="noopener" className="text-muted hover:text-foreground">
+                {s.name}
+              </a>
+            ))}
+          </div>
         </div>
         <Column title="Shop" links={[allProductsLink, ...categoryLinks, ...shopLinks, finderLink]} />
         <Column title="Help" links={helpLinks} />

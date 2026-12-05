@@ -15,6 +15,10 @@ export const site = {
   priceNote:
     "Prices are subject to change due to market fluctuations. Please confirm the current price with us on WhatsApp before you pay.",
   storeHours:"Monday to Saturday, 10am to 5pm",
+  socials: [
+    { name: "Instagram", handle: "@certo.ng", url: "https://www.instagram.com/certo.ng" },
+    { name: "Facebook", handle: "CERTO", url: "https://www.facebook.com/profile.php?id=61588866196121" },
+  ],
   // TODO(owner): confirm or edit every line below before going live.
   trust: [
     { title: "Original products", body: "Authentic gear from the brands creators trust." },

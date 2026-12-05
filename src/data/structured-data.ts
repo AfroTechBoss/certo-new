@@ -32,6 +32,7 @@ export function storeJsonLd() {
           addressCountry: "NG",
         },
         hasMap: site.mapsUrl,
+        sameAs: site.socials.map((s) => s.url),
         openingHoursSpecification: {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],

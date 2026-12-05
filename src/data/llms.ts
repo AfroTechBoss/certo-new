@@ -22,6 +22,7 @@ const about = `> ${site.name} is a camera, drone and production gear store in Co
 - Store: ${site.legalName} (business number ${site.businessNumber})
 - Address: ${site.address}, Nigeria
 - WhatsApp: ${site.whatsappDisplay} (https://wa.me/${site.whatsapp})
+${site.socials.map((s) => `- ${s.name}: ${s.url}`).join("\n")}
 - How to order: open a product page, choose a package and tap "Order on WhatsApp". CERTO confirms stock, price and delivery, and the customer pays once the order is confirmed.
 - Delivery: anywhere in Nigeria via FEZ Delivery and GIG Logistics, by the customer's own dispatch rider, or pickup from the store in Computer Village.
 - Prices are in Nigerian naira (NGN) and can change with the exchange rate; the price list page is the most current.`;
