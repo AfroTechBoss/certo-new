@@ -408,8 +408,8 @@ export const priceList: PriceCategory[] = [
         items: [
           ["Shure UT 883", 100_000],
           ["JBL VM-1000", 100_000],
-          ["Behringer C-1", 150_000],
-          ["Behringer C-3", 185_000],
+          ["Behringer C-1", 150_000, "behringer-c-1"],
+          ["Behringer C-3", 185_000, "behringer-c-3"],
           ["Shure MV5+", 200_000],
           ["Shure MV7X", 200_000, "shure-mv7x"],
           ["Rode NT-USB Mini", 200_000, "rode-nt-usb-mini"],
@@ -490,12 +490,12 @@ export const priceList: PriceCategory[] = [
       {
         name: "Audio interfaces",
         items: [
-          ["Behringer U-Phoria UM2", 180_000],
-          ["Behringer U-Phoria UMC22", 180_000],
-          ["Behringer U-Phoria UMC202HD", 280_000],
+          ["Behringer U-Phoria UM2", 180_000, "behringer-um2"],
+          ["Behringer U-Phoria UMC22", 180_000, "behringer-umc22"],
+          ["Behringer U-Phoria UMC202HD", 280_000, "behringer-umc202hd"],
           ["Focusrite Scarlett 2i2", 280_000],
-          ["Behringer U-Phoria UMC204HD", 300_000],
-          ["Behringer U-Phoria UMC404HD", 380_000],
+          ["Behringer U-Phoria UMC204HD", 300_000, "behringer-umc204hd"],
+          ["Behringer U-Phoria UMC404HD", 380_000, "behringer-umc404hd"],
           ["Behringer U-Phoria Studio bundle", 380_000],
           ["M-Audio 404", 400_000],
           ["Focusrite Scarlett 4i4", 450_000],

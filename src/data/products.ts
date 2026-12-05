@@ -29808,6 +29808,588 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    slug: "behringer-um2",
+    brand: "Behringer",
+    name: "Behringer U-Phoria UM2",
+    category: "Audio",
+    tagline: "A simple 2x2 USB audio interface for first recordings",
+    headline: "Plug in a mic or guitar and start recording on your computer.",
+    summary:
+      "The Behringer U-Phoria UM2 is a compact 2-in/2-out USB audio interface. It has one XENYX mic preamp on a combo XLR/¼\" input with phantom power, plus a separate instrument input for guitar. It records at up to 48kHz and is powered over USB, so it is an easy first interface for podcasts, voice-overs and home demos.",
+    image: "/products/behringer-um2/main.jpg",
+    hero: "/products/behringer-um2/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-um2/main.jpg", alt: "Behringer U-Phoria UM2 front panel" },
+      { src: "/products/behringer-um2/g1.jpg", alt: "Behringer U-Phoria UM2 from above" },
+      { src: "/products/behringer-um2/g2.jpg", alt: "Behringer U-Phoria UM2 rear panel" },
+    ],
+    stats: [
+      { value: "2x2", label: "Inputs / outputs" },
+      { value: "XENYX", label: "Mic preamp" },
+      { value: "+48V", label: "Phantom power" },
+      { value: "USB", label: "Bus powered" },
+    ],
+    highlights: [
+      {
+        title: "XENYX mic preamp",
+        body: "A low-noise preamp on the combo input handles dynamic and condenser mics.",
+        image: "/products/behringer-um2/g1.jpg",
+      },
+      {
+        title: "Guitar ready",
+        body: "A dedicated instrument input takes guitar or bass straight in.",
+        image: "/products/behringer-um2/g2.jpg",
+      },
+      {
+        title: "Zero-latency monitoring",
+        body: "Hear yourself directly through headphones while you record.",
+        image: "/products/behringer-um2/hero.jpg",
+      },
+      {
+        title: "USB powered",
+        body: "One cable to your computer powers it, with no adapter needed.",
+        image: "/products/behringer-um2/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Beginners", body: "An affordable first step into home recording." },
+      { title: "Podcasters and voice-over", body: "One good mic channel is all you need for spoken word." },
+    ],
+    notFor:
+      "Recording two mics at once or high-resolution 24-bit/192kHz work. Look at the UMC202HD instead.",
+    specs: [
+      { label: "Inputs", value: "1 XLR/¼\" combo mic input, 1 ¼\" instrument input" },
+      { label: "Outputs", value: "2 RCA outputs, headphone output" },
+      { label: "Preamp", value: "XENYX" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "Up to 48kHz" },
+      { label: "Connection", value: "USB, bus powered" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it work with my computer?",
+        a: "Yes. It works with Windows and macOS recording software.",
+      },
+      {
+        q: "Can I use a condenser mic?",
+        a: "Yes. Switch on +48V phantom power for condenser mics.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "um2",
+        name: "Behringer U-Phoria UM2",
+        price: 180_000,
+        includes: ["Behringer U-Phoria UM2", "USB cable", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "behringer-umc22",
+    brand: "Behringer",
+    name: "Behringer U-Phoria UMC22",
+    category: "Audio",
+    tagline: "A 2x2 USB interface with a Midas-designed preamp",
+    headline: "Studio-grade Midas preamp sound in a small, affordable box.",
+    summary:
+      "The Behringer U-Phoria UMC22 is a 2-in/2-out USB audio interface with one Midas-designed mic preamp on a combo XLR/¼\" input and a separate instrument input. It has +48V phantom power, zero-latency monitoring and a headphone output, and it runs on USB power.",
+    image: "/products/behringer-umc22/main.jpg",
+    hero: "/products/behringer-umc22/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-umc22/main.jpg", alt: "Behringer U-Phoria UMC22 front panel" },
+      { src: "/products/behringer-umc22/g1.jpg", alt: "Behringer U-Phoria UMC22 from above" },
+      { src: "/products/behringer-umc22/g2.jpg", alt: "Behringer U-Phoria UMC22 rear panel" },
+    ],
+    stats: [
+      { value: "2x2", label: "Inputs / outputs" },
+      { value: "Midas", label: "Mic preamp" },
+      { value: "+48V", label: "Phantom power" },
+      { value: "USB", label: "Bus powered" },
+    ],
+    highlights: [
+      {
+        title: "Midas-designed preamp",
+        body: "Clean, detailed mic sound from a preamp designed by Midas.",
+        image: "/products/behringer-umc22/g1.jpg",
+      },
+      {
+        title: "Instrument input",
+        body: "Plug a guitar or bass straight in.",
+        image: "/products/behringer-umc22/g2.jpg",
+      },
+      {
+        title: "Zero-latency monitoring",
+        body: "Hear your performance in real time without computer delay.",
+        image: "/products/behringer-umc22/hero.jpg",
+      },
+      {
+        title: "Compact and USB powered",
+        body: "Small enough for a laptop bag, and one cable does it all.",
+        image: "/products/behringer-umc22/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Home studio starters", body: "A clean single-mic setup for vocals and instruments." },
+      { title: "Content creators", body: "Better audio for streams, podcasts and videos." },
+    ],
+    notFor:
+      "Recording two mics at once. Choose the UMC202HD or UMC204HD for two preamps.",
+    specs: [
+      { label: "Inputs", value: "1 XLR/¼\" combo mic input, 1 ¼\" instrument input" },
+      { label: "Outputs", value: "2 RCA outputs, headphone output" },
+      { label: "Preamp", value: "Midas-designed" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "Up to 48kHz" },
+      { label: "Connection", value: "USB, bus powered" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is the difference from the UM2?",
+        a: "The UMC22 uses a Midas-designed preamp, while the UM2 uses a XENYX preamp.",
+      },
+      {
+        q: "Can I use a condenser mic?",
+        a: "Yes. Switch on +48V phantom power for condenser mics.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "umc22",
+        name: "Behringer U-Phoria UMC22",
+        price: 180_000,
+        includes: ["Behringer U-Phoria UMC22", "USB cable", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "behringer-umc202hd",
+    brand: "Behringer",
+    name: "Behringer U-Phoria UMC202HD",
+    category: "Audio",
+    tagline: "Two Midas preamps, 24-bit/192kHz recording",
+    headline: "Record two mics or instruments at once in high resolution.",
+    summary:
+      "The Behringer U-Phoria UMC202HD is a 2-in/2-out USB audio interface with two Midas mic preamps on combo XLR/¼\" inputs. It records at 24-bit/192kHz, has +48V phantom power and zero-latency monitoring, and is powered over USB. Each input can switch between mic/line and instrument level.",
+    image: "/products/behringer-umc202hd/main.jpg",
+    hero: "/products/behringer-umc202hd/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-umc202hd/main.jpg", alt: "Behringer U-Phoria UMC202HD front panel" },
+      { src: "/products/behringer-umc202hd/g1.jpg", alt: "Behringer U-Phoria UMC202HD from above" },
+      { src: "/products/behringer-umc202hd/g2.jpg", alt: "Behringer U-Phoria UMC202HD rear panel" },
+    ],
+    stats: [
+      { value: "2x2", label: "Inputs / outputs" },
+      { value: "2 Midas", label: "Mic preamps" },
+      { value: "24/192", label: "Resolution" },
+      { value: "USB", label: "Bus powered" },
+    ],
+    highlights: [
+      {
+        title: "Two Midas preamps",
+        body: "Record two mics, or a mic and a guitar, at the same time.",
+        image: "/products/behringer-umc202hd/g1.jpg",
+      },
+      {
+        title: "24-bit/192kHz",
+        body: "High-resolution conversion for detailed recordings.",
+        image: "/products/behringer-umc202hd/g2.jpg",
+      },
+      {
+        title: "Zero-latency monitoring",
+        body: "Blend your input and playback so you hear yourself with no delay.",
+        image: "/products/behringer-umc202hd/hero.jpg",
+      },
+      {
+        title: "Sturdy metal chassis",
+        body: "Built to travel to sessions and gigs.",
+        image: "/products/behringer-umc202hd/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Singer-songwriters", body: "Record vocal and guitar together." },
+      { title: "Podcasts for two", body: "Two mic channels for interviews and co-hosts." },
+    ],
+    notFor:
+      "Setups that need MIDI or more than two inputs. Look at the UMC204HD or UMC404HD.",
+    specs: [
+      { label: "Inputs", value: "2 XLR/¼\" combo inputs, mic/line or instrument" },
+      { label: "Outputs", value: "2 balanced ¼\" TRS outputs, headphone output" },
+      { label: "Preamps", value: "2 Midas" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "24-bit/192kHz" },
+      { label: "Connection", value: "USB 2.0, bus powered" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Do I need a driver?",
+        a: "No driver is needed on Mac. Behringer offers a free driver for Windows.",
+      },
+      {
+        q: "Can I connect studio monitors?",
+        a: "Yes. Use the two balanced ¼\" TRS outputs.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "umc202hd",
+        name: "Behringer U-Phoria UMC202HD",
+        price: 280_000,
+        includes: ["Behringer U-Phoria UMC202HD", "USB cable", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "behringer-umc204hd",
+    brand: "Behringer",
+    name: "Behringer U-Phoria UMC204HD",
+    category: "Audio",
+    tagline: "2-in/4-out interface with MIDI and Midas preamps",
+    headline: "Two Midas preamps, four outputs and MIDI for a growing studio.",
+    summary:
+      "The Behringer U-Phoria UMC204HD is a 2-in/4-out USB audio interface with two Midas mic preamps, 24-bit/192kHz conversion and MIDI in and out. Each input has a pad switch and an insert point, and the extra outputs let you feed a second pair of speakers or a headphone mix.",
+    image: "/products/behringer-umc204hd/main.jpg",
+    hero: "/products/behringer-umc204hd/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-umc204hd/main.jpg", alt: "Behringer U-Phoria UMC204HD front panel" },
+      { src: "/products/behringer-umc204hd/g1.jpg", alt: "Behringer U-Phoria UMC204HD from above" },
+      { src: "/products/behringer-umc204hd/g2.jpg", alt: "Behringer U-Phoria UMC204HD rear panel" },
+    ],
+    stats: [
+      { value: "2x4", label: "Inputs / outputs" },
+      { value: "2 Midas", label: "Mic preamps" },
+      { value: "24/192", label: "Resolution" },
+      { value: "MIDI", label: "In / out" },
+    ],
+    highlights: [
+      {
+        title: "Two Midas preamps",
+        body: "Record two sources at once with +48V phantom power.",
+        image: "/products/behringer-umc204hd/g1.jpg",
+      },
+      {
+        title: "Four outputs",
+        body: "Run two sets of speakers or a separate headphone mix.",
+        image: "/products/behringer-umc204hd/g2.jpg",
+      },
+      {
+        title: "MIDI in and out",
+        body: "Connect keyboards and hardware synths directly.",
+        image: "/products/behringer-umc204hd/hero.jpg",
+      },
+      {
+        title: "Pads and inserts",
+        body: "Tame loud sources and patch in outboard compressors.",
+        image: "/products/behringer-umc204hd/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Producers with keyboards", body: "MIDI built in, so no extra MIDI interface is needed." },
+      { title: "Small home studios", body: "Room to grow beyond a basic two-channel setup." },
+    ],
+    notFor:
+      "Recording more than two sources at once. Choose the UMC404HD for four preamps.",
+    specs: [
+      { label: "Inputs", value: "2 XLR/¼\" combo inputs with pad and insert" },
+      { label: "Outputs", value: "4 ¼\" outputs, headphone output" },
+      { label: "Preamps", value: "2 Midas" },
+      { label: "MIDI", value: "5-pin in and out" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "24-bit/192kHz" },
+      { label: "Connection", value: "USB 2.0, bus powered" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Can I connect a MIDI keyboard?",
+        a: "Yes. Use the 5-pin MIDI in, or plug a USB keyboard into your computer.",
+      },
+      {
+        q: "Can I connect studio monitors?",
+        a: "Yes. Use the main outputs on the rear panel.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "umc204hd",
+        name: "Behringer U-Phoria UMC204HD",
+        price: 300_000,
+        includes: ["Behringer U-Phoria UMC204HD", "USB cable", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "behringer-umc404hd",
+    brand: "Behringer",
+    name: "Behringer U-Phoria UMC404HD",
+    category: "Audio",
+    tagline: "Four Midas preamps for band and podcast recording",
+    headline: "Four mics at once, with inserts, MIDI and studio-grade outputs.",
+    summary:
+      "The Behringer U-Phoria UMC404HD is a 4-in/4-out USB audio interface with four Midas mic preamps, 24-bit/192kHz conversion and MIDI in and out. Each channel has an insert point, and the main outputs come on both XLR and ¼\" TRS. It runs on USB power or the included adapter.",
+    image: "/products/behringer-umc404hd/main.jpg",
+    hero: "/products/behringer-umc404hd/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-umc404hd/main.jpg", alt: "Behringer U-Phoria UMC404HD front panel" },
+      { src: "/products/behringer-umc404hd/g1.jpg", alt: "Behringer U-Phoria UMC404HD from above" },
+      { src: "/products/behringer-umc404hd/g2.jpg", alt: "Behringer U-Phoria UMC404HD rear panel" },
+    ],
+    stats: [
+      { value: "4x4", label: "Inputs / outputs" },
+      { value: "4 Midas", label: "Mic preamps" },
+      { value: "24/192", label: "Resolution" },
+      { value: "MIDI", label: "In / out" },
+    ],
+    highlights: [
+      {
+        title: "Four Midas preamps",
+        body: "Record drums, a band, or a four-person podcast at once.",
+        image: "/products/behringer-umc404hd/g1.jpg",
+      },
+      {
+        title: "Inserts on every channel",
+        body: "Patch in outboard compressors and EQs.",
+        image: "/products/behringer-umc404hd/g2.jpg",
+      },
+      {
+        title: "XLR and TRS main outputs",
+        body: "Connect studio monitors or a PA system.",
+        image: "/products/behringer-umc404hd/hero.jpg",
+      },
+      {
+        title: "MIDI in and out",
+        body: "Hook up keyboards and hardware synths.",
+        image: "/products/behringer-umc404hd/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Bands and rehearsal rooms", body: "Capture several instruments in one take." },
+      { title: "Podcast studios", body: "Four hosts or guests, each on their own channel." },
+    ],
+    notFor:
+      "A single-mic setup. A UMC22 or UMC202HD is smaller and costs less.",
+    specs: [
+      { label: "Inputs", value: "4 XLR/¼\" combo inputs with insert" },
+      { label: "Outputs", value: "Main XLR and ¼\" TRS outputs, 4 line outputs, headphone output" },
+      { label: "Preamps", value: "4 Midas" },
+      { label: "MIDI", value: "5-pin in and out" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "24-bit/192kHz" },
+      { label: "Power", value: "USB or included power adapter" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Do I need the power adapter?",
+        a: "It can run on USB power, and the adapter is there when your computer's USB port cannot supply enough.",
+      },
+      {
+        q: "Can I record four mics at once?",
+        a: "Yes. All four preamps record to separate tracks.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "umc404hd",
+        name: "Behringer U-Phoria UMC404HD",
+        price: 380_000,
+        includes: ["Behringer U-Phoria UMC404HD", "USB cable", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "behringer-c-1",
+    brand: "Behringer",
+    name: "Behringer C-1",
+    category: "Audio",
+    tagline: "A large-diaphragm studio condenser on a budget",
+    headline: "Clear, detailed vocals from an affordable studio condenser.",
+    summary:
+      "The Behringer C-1 is a cardioid large-diaphragm condenser microphone for vocals, voice-over and acoustic instruments. It has a 40Hz–20kHz frequency response, handles up to 136dB SPL and needs phantom power from your interface or mixer. It comes with a swivel mount and a carrying case.",
+    image: "/products/behringer-c-1/main.jpg",
+    hero: "/products/behringer-c-1/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-c-1/main.jpg", alt: "Behringer C-1 studio condenser microphone" },
+    ],
+    stats: [
+      { value: "Cardioid", label: "Pattern" },
+      { value: "40Hz–20kHz", label: "Response" },
+      { value: "136dB", label: "Max SPL" },
+      { value: "XLR", label: "Connection" },
+    ],
+    highlights: [
+      {
+        title: "Large-diaphragm capsule",
+        body: "Captures vocals and acoustic instruments with detail and warmth.",
+        image: "/products/behringer-c-1/hero.jpg",
+      },
+      {
+        title: "Cardioid pickup",
+        body: "Focuses on the sound in front and rejects noise from the sides and back.",
+        image: "/products/behringer-c-1/main.jpg",
+      },
+      {
+        title: "Phantom power LED",
+        body: "A light confirms the mic is powered and ready.",
+        image: "/products/behringer-c-1/hero.jpg",
+      },
+      {
+        title: "Mount and case included",
+        body: "A swivel mount and a carrying case come in the box.",
+        image: "/products/behringer-c-1/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Home studio vocals", body: "A step up from USB mics for singing and rap." },
+      { title: "Voice-over and podcasts", body: "Rich, clear spoken word in a treated room." },
+    ],
+    notFor:
+      "Untreated, noisy rooms. A dynamic mic rejects background noise better. It also needs an interface with phantom power.",
+    specs: [
+      { label: "Type", value: "Condenser, large diaphragm" },
+      { label: "Pattern", value: "Cardioid" },
+      { label: "Frequency response", value: "40Hz–20kHz" },
+      { label: "Max SPL", value: "136dB" },
+      { label: "Power", value: "Phantom power, +36 to +52V" },
+      { label: "Connection", value: "Gold-plated XLR" },
+      { label: "Accessories", value: "Swivel mount, carrying case" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it work with my audio interface?",
+        a: "Yes, if the interface has an XLR input with +48V phantom power, like the U-Phoria range.",
+      },
+      {
+        q: "Does it come with an XLR cable?",
+        a: "A cable is usually not included. Message us to add one to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "c1",
+        name: "Behringer C-1",
+        price: 150_000,
+        includes: ["Behringer C-1", "Swivel mount", "Carrying case", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "behringer-c-3",
+    brand: "Behringer",
+    name: "Behringer C-3",
+    category: "Audio",
+    tagline: "A dual-diaphragm condenser with three polar patterns",
+    headline: "One mic for vocals, instruments and room sound.",
+    summary:
+      "The Behringer C-3 is a dual-diaphragm studio condenser microphone with three switchable polar patterns: cardioid, omnidirectional and figure-8. It has a low-cut filter and a -10dB pad, a 40Hz–18kHz frequency response and runs on +48V phantom power.",
+    image: "/products/behringer-c-3/main.jpg",
+    hero: "/products/behringer-c-3/hero.jpg",
+    gallery: [
+      { src: "/products/behringer-c-3/main.jpg", alt: "Behringer C-3 studio condenser microphone" },
+      { src: "/products/behringer-c-3/g1.jpg", alt: "Behringer C-3 side view" },
+      { src: "/products/behringer-c-3/g2.jpg", alt: "Behringer C-3 with mount" },
+    ],
+    stats: [
+      { value: "3", label: "Polar patterns" },
+      { value: "Dual", label: "Diaphragm" },
+      { value: "-10dB", label: "Pad" },
+      { value: "+48V", label: "Phantom power" },
+    ],
+    highlights: [
+      {
+        title: "Three polar patterns",
+        body: "Cardioid for vocals, omni for groups and rooms, figure-8 for duets and interviews.",
+        image: "/products/behringer-c-3/g1.jpg",
+      },
+      {
+        title: "Low-cut filter",
+        body: "Removes rumble and handling noise.",
+        image: "/products/behringer-c-3/g2.jpg",
+      },
+      {
+        title: "-10dB pad",
+        body: "Handles loud sources such as guitar amps and drums.",
+        image: "/products/behringer-c-3/hero.jpg",
+      },
+      {
+        title: "Built-in pop protection",
+        body: "A dual-layer grille cuts down plosives on vocals.",
+        image: "/products/behringer-c-3/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Versatile home studios", body: "One mic that covers vocals, instruments and group recording." },
+      { title: "Interviews", body: "Figure-8 mode records two people facing each other." },
+    ],
+    notFor:
+      "Untreated, noisy rooms. It also needs an interface with +48V phantom power.",
+    specs: [
+      { label: "Type", value: "Condenser, dual diaphragm" },
+      { label: "Patterns", value: "Cardioid, omnidirectional, figure-8" },
+      { label: "Frequency response", value: "40Hz–18kHz" },
+      { label: "Switches", value: "Low-cut filter, -10dB pad" },
+      { label: "Power", value: "+48V phantom power" },
+      { label: "Connection", value: "XLR" },
+    ],
+    specsNote:
+      "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which pattern should I use for vocals?",
+        a: "Use cardioid for a single singer or speaker.",
+      },
+      {
+        q: "Does it come with an XLR cable?",
+        a: "A cable is usually not included. Message us to add one to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "c3",
+        name: "Behringer C-3",
+        price: 185_000,
+        includes: ["Behringer C-3", "(standard Behringer box contents; confirmed when you order)"],
+      },
+    ],
+  },
 ];
 
 export function getProduct(slug: string) {
