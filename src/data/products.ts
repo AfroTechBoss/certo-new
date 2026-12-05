@@ -30403,6 +30403,421 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "focusrite-scarlett-2i2",
+    brand: "Focusrite",
+    name: "Focusrite Scarlett 2i2 (4th Gen)",
+    category: "Audio",
+    tagline: "The world's best-selling two-channel USB interface",
+    headline: "Two great preamps for vocals, guitar and podcasts, with levels set for you.",
+    summary:
+      "The Focusrite Scarlett 2i2 (4th Gen) is a 2-in/2-out USB-C audio interface with two mic preamps, two instrument inputs and 24-bit/192kHz conversion. Auto Gain and Clip Safe help you get clean levels every time, and Air mode adds presence or warmth. It is powered over USB and comes with recording software to get you started.",
+    image: "/products/focusrite-scarlett-2i2/main.jpg",
+    hero: "/products/focusrite-scarlett-2i2/hero.jpg",
+    gallery: [
+      { src: "/products/focusrite-scarlett-2i2/main.jpg", alt: "Focusrite Scarlett 2i2 4th Gen audio interface" },
+      { src: "/products/focusrite-scarlett-2i2/g1.jpg", alt: "Scarlett 2i2 front panel" },
+      { src: "/products/focusrite-scarlett-2i2/g2.jpg", alt: "Scarlett 2i2 rear panel" },
+    ],
+    stats: [
+      { value: "2x2", label: "Inputs / outputs" },
+      { value: "2", label: "Mic preamps" },
+      { value: "24/192", label: "Resolution" },
+      { value: "USB-C", label: "Bus powered" },
+    ],
+    highlights: [
+      {
+        title: "Two mic preamps",
+        body: "Record two mics, or a mic and a guitar, at the same time with +48V phantom power.",
+        image: "/products/focusrite-scarlett-2i2/g1.jpg",
+      },
+      {
+        title: "Auto Gain and Clip Safe",
+        body: "The interface sets your levels for you and stops loud moments from clipping.",
+        image: "/products/focusrite-scarlett-2i2/g2.jpg",
+      },
+      {
+        title: "Air mode",
+        body: "Adds presence, or Harmonic Drive for extra warmth, at the press of a button.",
+        image: "/products/focusrite-scarlett-2i2/hero.jpg",
+      },
+      {
+        title: "Direct monitoring",
+        body: "Hear yourself with no delay while you record.",
+        image: "/products/focusrite-scarlett-2i2/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Singer-songwriters", body: "Record vocal and guitar together." },
+      { title: "Podcasts for two", body: "Two mic channels for interviews and co-hosts." },
+    ],
+    notFor:
+      "Setups that need MIDI or more than two inputs. Look at the Scarlett 4i4.",
+    specs: [
+      { label: "Inputs", value: "2 XLR/¼\" combo inputs, mic/line or instrument" },
+      { label: "Outputs", value: "2 balanced ¼\" TRS outputs, headphone output" },
+      { label: "Preamps", value: "2, with Air mode" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "Up to 24-bit/192kHz" },
+      { label: "Connection", value: "USB-C, bus powered" },
+    ],
+    specsNote:
+      "Photos: Focusrite. Specifications are Focusrite's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it work with my computer?",
+        a: "Yes. It works with Windows and macOS, and with iPad using a suitable adapter.",
+      },
+      {
+        q: "Can I connect studio monitors?",
+        a: "Yes. Use the two balanced ¼\" TRS outputs on the back.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "2i2",
+        name: "Focusrite Scarlett 2i2 (4th Gen)",
+        price: 280_000,
+        includes: ["Focusrite Scarlett 2i2 (4th Gen)", "USB-C to USB-A cable", "(standard Focusrite box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "focusrite-scarlett-4i4",
+    brand: "Focusrite",
+    name: "Focusrite Scarlett 4i4 (4th Gen)",
+    category: "Audio",
+    tagline: "Two preamps, extra line inputs, more outputs and MIDI",
+    headline: "Room to grow: mics, synths, MIDI and two sets of speakers.",
+    summary:
+      "The Focusrite Scarlett 4i4 (4th Gen) is a USB-C audio interface with two mic/instrument preamps on the front, two extra line inputs on the back, four line outputs, a headphone output and MIDI in and out. It records at up to 24-bit/192kHz and has Auto Gain, Clip Safe and Air mode.",
+    image: "/products/focusrite-scarlett-4i4/main.jpg",
+    hero: "/products/focusrite-scarlett-4i4/hero.jpg",
+    gallery: [
+      { src: "/products/focusrite-scarlett-4i4/main.jpg", alt: "Focusrite Scarlett 4i4 4th Gen audio interface" },
+      { src: "/products/focusrite-scarlett-4i4/g1.jpg", alt: "Scarlett 4i4 front panel" },
+      { src: "/products/focusrite-scarlett-4i4/g2.jpg", alt: "Scarlett 4i4 rear panel with MIDI" },
+    ],
+    stats: [
+      { value: "4", label: "Inputs" },
+      { value: "2", label: "Mic preamps" },
+      { value: "MIDI", label: "In / out" },
+      { value: "24/192", label: "Resolution" },
+    ],
+    highlights: [
+      {
+        title: "Two mic preamps",
+        body: "Record vocals and instruments with +48V phantom power.",
+        image: "/products/focusrite-scarlett-4i4/g1.jpg",
+      },
+      {
+        title: "Extra line inputs",
+        body: "Plug in a synth or drum machine on the rear line inputs.",
+        image: "/products/focusrite-scarlett-4i4/g2.jpg",
+      },
+      {
+        title: "Four line outputs",
+        body: "Run two pairs of speakers or send a separate mix.",
+        image: "/products/focusrite-scarlett-4i4/hero.jpg",
+      },
+      {
+        title: "Auto Gain and Clip Safe",
+        body: "The interface sets your levels for you and stops loud moments from clipping.",
+        image: "/products/focusrite-scarlett-4i4/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Producers with synths", body: "MIDI and extra line inputs built in." },
+      { title: "Growing home studios", body: "More connections than the 2i2 for the same great sound." },
+    ],
+    notFor:
+      "Recording more than two microphones at once. Look at a larger interface such as the Scarlett 18i8.",
+    specs: [
+      { label: "Inputs", value: "2 XLR/¼\" combo inputs, 2 ¼\" line inputs" },
+      { label: "Outputs", value: "4 balanced ¼\" line outputs, headphone output" },
+      { label: "Preamps", value: "2, with Air mode" },
+      { label: "MIDI", value: "5-pin in and out" },
+      { label: "Phantom power", value: "+48V" },
+      { label: "Resolution", value: "Up to 24-bit/192kHz" },
+      { label: "Connection", value: "USB-C" },
+    ],
+    specsNote:
+      "Photos: Focusrite. Specifications are Focusrite's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is the difference from the 2i2?",
+        a: "The 4i4 adds two rear line inputs, two more outputs and MIDI in and out.",
+      },
+      {
+        q: "Can I connect a MIDI keyboard?",
+        a: "Yes. Use the 5-pin MIDI ports, or plug a USB keyboard into your computer.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "4i4",
+        name: "Focusrite Scarlett 4i4 (4th Gen)",
+        price: 450_000,
+        includes: ["Focusrite Scarlett 4i4 (4th Gen)", "USB-C to USB-A cable", "(standard Focusrite box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "focusrite-scarlett-2i2-studio",
+    brand: "Focusrite",
+    name: "Focusrite Scarlett 2i2 Studio (4th Gen)",
+    category: "Audio",
+    tagline: "Interface, mic, headphones and cable in one box",
+    headline: "Everything you need to start recording, ready out of the box.",
+    summary:
+      "The Focusrite Scarlett 2i2 Studio (4th Gen) bundle pairs the Scarlett 2i2 audio interface with a CM25 MkIII studio condenser microphone, SH-450 closed-back headphones and an XLR cable. You get two mic preamps, 24-bit/192kHz recording, Auto Gain and Clip Safe in a single kit.",
+    image: "/products/focusrite-scarlett-2i2-studio/main.jpg",
+    hero: "/products/focusrite-scarlett-2i2-studio/hero.jpg",
+    gallery: [
+      { src: "/products/focusrite-scarlett-2i2-studio/main.jpg", alt: "Focusrite Scarlett 2i2 Studio 4th Gen bundle" },
+      { src: "/products/focusrite-scarlett-2i2-studio/g1.jpg", alt: "Scarlett CM25 MkIII condenser microphone" },
+      { src: "/products/focusrite-scarlett-2i2-studio/g2.jpg", alt: "Scarlett SH-450 headphones" },
+    ],
+    stats: [
+      { value: "2i2", label: "Interface" },
+      { value: "CM25 MkIII", label: "Condenser mic" },
+      { value: "SH-450", label: "Headphones" },
+      { value: "24/192", label: "Resolution" },
+    ],
+    highlights: [
+      {
+        title: "Complete kit",
+        body: "Interface, microphone, headphones and cable, all matched to work together.",
+        image: "/products/focusrite-scarlett-2i2-studio/g1.jpg",
+      },
+      {
+        title: "Studio condenser mic",
+        body: "The CM25 MkIII captures clear, detailed vocals and instruments.",
+        image: "/products/focusrite-scarlett-2i2-studio/g2.jpg",
+      },
+      {
+        title: "Closed-back headphones",
+        body: "The SH-450 lets you monitor without sound leaking into the mic.",
+        image: "/products/focusrite-scarlett-2i2-studio/hero.jpg",
+      },
+      {
+        title: "Auto Gain and Clip Safe",
+        body: "The interface sets your levels for you and stops loud moments from clipping.",
+        image: "/products/focusrite-scarlett-2i2-studio/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "First home studio", body: "One purchase gets you recording on day one." },
+      { title: "Podcasters and voice-over", body: "A ready-made voice setup." },
+    ],
+    notFor:
+      "People who already own a good mic and headphones. The Scarlett 2i2 on its own costs less.",
+    specs: [
+      { label: "Interface", value: "Scarlett 2i2 (4th Gen), 2-in/2-out" },
+      { label: "Microphone", value: "CM25 MkIII condenser" },
+      { label: "Headphones", value: "SH-450 closed-back" },
+      { label: "Cable", value: "XLR cable" },
+      { label: "Resolution", value: "Up to 24-bit/192kHz" },
+      { label: "Connection", value: "USB-C, bus powered" },
+    ],
+    specsNote:
+      "Photos: Focusrite. Specifications are Focusrite's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is a mic stand included?",
+        a: "No. A stand is not included. Message us to add one to your order.",
+      },
+      {
+        q: "Does the mic need phantom power?",
+        a: "Yes, and the 2i2 provides it with the +48V button.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "2i2studio",
+        name: "Focusrite Scarlett 2i2 Studio (4th Gen)",
+        price: 480_000,
+        includes: ["Focusrite Scarlett 2i2 Studio (4th Gen)", "Scarlett 2i2 interface", "CM25 MkIII microphone", "SH-450 headphones", "XLR cable", "USB-C to USB-A cable", "(standard Focusrite box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "audio-technica-at2035",
+    brand: "Audio-Technica",
+    name: "Audio-Technica AT2035",
+    category: "Audio",
+    tagline: "A large-diaphragm studio condenser with pad and low-cut",
+    headline: "Smooth, natural vocals with the control a real studio mic gives you.",
+    summary:
+      "The Audio-Technica AT2035 is a cardioid large-diaphragm condenser microphone for vocals, voice-over and instruments. It has a switchable 80Hz high-pass filter and a -10dB pad, a 20Hz–20kHz frequency response and needs phantom power. It comes with a custom shock mount.",
+    image: "/products/audio-technica-at2035/main.jpg",
+    hero: "/products/audio-technica-at2035/hero.jpg",
+    gallery: [
+      { src: "/products/audio-technica-at2035/main.jpg", alt: "Audio-Technica AT2035 studio condenser microphone" },
+      { src: "/products/audio-technica-at2035/g1.jpg", alt: "AT2035 grille close-up" },
+      { src: "/products/audio-technica-at2035/g2.jpg", alt: "AT2035 grille detail" },
+    ],
+    stats: [
+      { value: "Cardioid", label: "Pattern" },
+      { value: "20Hz–20kHz", label: "Response" },
+      { value: "-10dB", label: "Pad" },
+      { value: "XLR", label: "Connection" },
+    ],
+    highlights: [
+      {
+        title: "Large diaphragm",
+        body: "Smooth, natural sound with low noise for vocals and acoustic instruments.",
+        image: "/products/audio-technica-at2035/g1.jpg",
+      },
+      {
+        title: "80Hz high-pass filter",
+        body: "Cuts rumble and handling noise at the flick of a switch.",
+        image: "/products/audio-technica-at2035/g2.jpg",
+      },
+      {
+        title: "-10dB pad",
+        body: "Handles loud sources such as guitar amps and drums.",
+        image: "/products/audio-technica-at2035/hero.jpg",
+      },
+      {
+        title: "Shock mount included",
+        body: "A custom shock mount isolates the mic from bumps and vibration.",
+        image: "/products/audio-technica-at2035/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Home studio vocals", body: "A clear step up for singing and rap." },
+      { title: "Voice-over", body: "Rich, detailed spoken word in a treated room." },
+    ],
+    notFor:
+      "Untreated, noisy rooms. A dynamic mic like the AT2040 rejects background noise better. It also needs an interface with phantom power.",
+    specs: [
+      { label: "Type", value: "Condenser, large diaphragm" },
+      { label: "Pattern", value: "Cardioid" },
+      { label: "Frequency response", value: "20Hz–20kHz" },
+      { label: "Switches", value: "80Hz high-pass filter, -10dB pad" },
+      { label: "Power", value: "Phantom power" },
+      { label: "Connection", value: "XLR" },
+    ],
+    specsNote:
+      "Photos: Audio-Technica. Specifications are Audio-Technica's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will it work with my audio interface?",
+        a: "Yes, if the interface has an XLR input with +48V phantom power, like the Focusrite Scarlett range.",
+      },
+      {
+        q: "Does it come with an XLR cable?",
+        a: "A cable is usually not included. Message us to add one to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "at2035",
+        name: "Audio-Technica AT2035",
+        price: 350_000,
+        includes: ["Audio-Technica AT2035", "Shock mount", "Protective pouch", "(standard Audio-Technica box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "audio-technica-at2040",
+    brand: "Audio-Technica",
+    name: "Audio-Technica AT2040",
+    category: "Audio",
+    tagline: "A hypercardioid dynamic mic made for podcasts",
+    headline: "Warm, focused voice sound that ignores the room around you.",
+    summary:
+      "The Audio-Technica AT2040 is a hypercardioid dynamic microphone built for podcasting, streaming and voice-over. Its tight pickup pattern rejects room noise, internal shock mounting reduces handling noise and a multi-stage windscreen cuts plosives. It does not need phantom power.",
+    image: "/products/audio-technica-at2040/main.jpg",
+    hero: "/products/audio-technica-at2040/hero.jpg",
+    gallery: [
+      { src: "/products/audio-technica-at2040/main.jpg", alt: "Audio-Technica AT2040 podcast microphone" },
+      { src: "/products/audio-technica-at2040/g1.jpg", alt: "AT2040 grille close-up" },
+      { src: "/products/audio-technica-at2040/g2.jpg", alt: "AT2040 grille detail" },
+    ],
+    stats: [
+      { value: "Hypercardioid", label: "Pattern" },
+      { value: "Dynamic", label: "Type" },
+      { value: "XLR", label: "Connection" },
+      { value: "No", label: "Phantom needed" },
+    ],
+    highlights: [
+      {
+        title: "Hypercardioid pickup",
+        body: "Focuses on your voice and rejects sound from the rest of the room.",
+        image: "/products/audio-technica-at2040/g1.jpg",
+      },
+      {
+        title: "Built-in pop protection",
+        body: "A multi-stage windscreen tames plosives without an extra filter.",
+        image: "/products/audio-technica-at2040/g2.jpg",
+      },
+      {
+        title: "Internal shock mount",
+        body: "Reduces noise from bumps and desk vibration.",
+        image: "/products/audio-technica-at2040/hero.jpg",
+      },
+      {
+        title: "Rugged build",
+        body: "A solid metal body made for daily use.",
+        image: "/products/audio-technica-at2040/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Podcasters and streamers", body: "Clean voice sound even in untreated rooms." },
+      { title: "Voice-over at home", body: "Less room echo than a condenser." },
+    ],
+    notFor:
+      "Recording acoustic instruments or room sound in detail. A condenser like the AT2035 suits that better.",
+    specs: [
+      { label: "Type", value: "Dynamic" },
+      { label: "Pattern", value: "Hypercardioid" },
+      { label: "Windscreen", value: "Multi-stage, built in" },
+      { label: "Power", value: "None needed" },
+      { label: "Connection", value: "XLR" },
+    ],
+    specsNote:
+      "Photos: Audio-Technica. Specifications are Audio-Technica's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it need phantom power?",
+        a: "No. It is a dynamic mic, so it works on any XLR input.",
+      },
+      {
+        q: "Does it come with an XLR cable?",
+        a: "A cable is usually not included. Message us to add one to your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "at2040",
+        name: "Audio-Technica AT2040",
+        price: 300_000,
+        includes: ["Audio-Technica AT2040", "(standard Audio-Technica box contents; confirmed when you order)"],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {
