@@ -585,7 +585,7 @@ export const products: Product[] = withCdn([
     headline:
       "A 151 g selfie drone that takes off from your palm, follows you and films in 4K. No pilot skills needed.",
     summary:
-      "Launch it from your hand, let it follow you, and land it back on your palm. The Neo 2 is the easiest way to get flying shots of yourself.",
+      "The DJI Neo 2 is a palm-sized 151 g drone that takes off from your hand and follows you on its own. It shoots stabilised 4K/60fps video on a 2-axis gimbal, senses obstacles all around with vision and LiDAR, and can be flown by gesture, voice, phone or controller.",
     image: "/products/neo-2/main.png",
     hero: "/products/neo-2/kayak.jpg",
     gallery: [
@@ -727,7 +727,7 @@ export const products: Product[] = withCdn([
     headline:
       "A 135 g palm-sized drone that launches from your hand, follows you and films in 4K. The most affordable way to start flying.",
     summary:
-      "No remote, no skills, no stress. Launch the Neo from your palm, let it capture you from the sky, and catch it when it comes back.",
+      "The DJI Neo is DJI's smallest and lightest drone at about 135 g. Launch it from your palm, let it follow and film you in stabilised 4K, then land it back in your hand. Fly it with the app, your voice or gestures, or add the RC-N3 controller or goggles for longer range and FPV flying.",
     image: "/products/neo/main.png",
     hero: "/products/neo/desert.jpg",
     gallery: [
@@ -866,7 +866,7 @@ export const products: Product[] = withCdn([
     headline:
       "A sub-249 g camera drone with a 3-axis gimbal, 4K/100fps video and sensors on every side. Built for first-time pilots who want real drone footage.",
     summary:
-      "The Lito 1 senses obstacles all around, follows you with ActiveTrack and flies up to 36 minutes per battery. It's a proper camera drone that stays easy to fly.",
+      "The DJI Lito 1 is a drone under 249 g with a 48 MP camera on a 3-axis gimbal and obstacle sensing on every side. It shoots 4K at up to 100fps, flies for up to 36 minutes and follows you with ActiveTrack, so it is an easy, safe first drone that still gets proper aerial shots.",
     image: "/products/lito-1/main.png",
     hero: "/products/lito-1/cliff.jpg",
     gallery: [
@@ -989,7 +989,7 @@ export const products: Product[] = withCdn([
     headline:
       "A sub-249 g drone with a big 1/1.3-inch sensor, forward LiDAR and sensing on every side. Premium image quality that stays easy to fly.",
     summary:
-      "The Lito X1 pairs a bright f/1.7 camera with 10-bit D-Log M, ActiveTrack and up to 36 minutes per battery. It's the beginner-friendly drone for people who care how their footage looks.",
+      "The DJI Lito X1 puts a large 1/1.3-inch 48 MP sensor, 10-bit D-Log M colour and a 3-axis gimbal into a drone under 249 g. Omnidirectional vision plus forward LiDAR help it avoid obstacles, and the Battery Plus option stretches flights to 52 minutes. It is the step up from the Lito 1 for better image quality.",
     image: "/products/lito-x1/main.png",
     hero: "/products/lito-x1/outback.jpg",
     gallery: [
@@ -1127,7 +1127,7 @@ export const products: Product[] = withCdn([
     headline:
       "An 8K 360° drone with built-in prop guards and sensing on every side. Fly once, then choose your shot later. You never miss the moment.",
     summary:
-      "Two 1/1.1-inch sensors capture everything around the drone in 8K/60fps. Reframe any angle afterwards, switch to single-lens 4K for classic shots, or strap on goggles for an FPV ride.",
+      "The DJI Avata 360 is an FPV drone with two large cameras that capture 8K 360° video, so you fly first and choose your framing later. Built-in prop guards, obstacle sensing on every side and forward LiDAR make it safer near people and buildings. Fly it with DJI goggles for an immersive view, or use it as a regular aerial camera.",
     image: "/products/avata-360/main.png",
     hero: "/products/avata-360/desert.jpg",
     gallery: [
@@ -1238,7 +1238,7 @@ export const products: Product[] = withCdn([
     headline:
       "An immersive FPV drone you fly with your hand. Put on the goggles, tilt the motion controller and fly through the sky like you're in it.",
     summary:
-      "The Avata 2 comes as a complete FPV kit with DJI Goggles 3 and RC Motion 3. It films 4K at up to 100fps with a 1/1.3-inch sensor and does one-tap flips, rolls and drifts.",
+      "The DJI Avata 2 is a compact FPV drone you fly with goggles and a motion controller, as if you were sitting in the cockpit. It records 4K at up to 100fps on a 1/1.3-inch sensor, has built-in prop guards for flying close to things, and does flips and rolls at the push of a button.",
     image: "/products/avata-2/main.png",
     hero: "/products/avata-2/sky.jpg",
     gallery: [
@@ -1363,7 +1363,7 @@ export const products: Product[] = withCdn([
     headline:
       "A sub-249 g camera drone with a bright 1/1.3-inch sensor, 4K HDR video and up to 38 minutes per battery. Serious aerial footage at a friendly price.",
     summary:
-      "The Mini 3 pairs a large f/1.7 camera with a 3-axis gimbal that rotates for true vertical shots. It comes with the DJI RC screen controller, so you don't need your phone to fly.",
+      "The DJI Mini 3 weighs under 249 g yet carries a 1/1.3-inch 48 MP sensor and a bright f/1.7 lens for clean 4K HDR video. Its gimbal rotates for true vertical shots, and one battery gives up to 38 minutes in the air. It has no obstacle avoidance, so it suits careful beginners and travellers on a budget.",
     image: "/products/mini-3/main.png",
     hero: "/products/mini-3/mountains.jpg",
     gallery: [
@@ -7197,6 +7197,8 @@ export const products: Product[] = withCdn([
       { label: "Connector", value: "3.5 mm TRS with cable lock" },
       { label: "Compatible with", value: "DJI Mic and DJI Mic 2 transmitters" },
       { label: "Clip", value: "Rotating clip" },
+      { label: "Power", value: "Plug-in power from the DJI Mic transmitter (no battery)" },
+      { label: "Mounting", value: "Clips to clothing and hides easily under a collar or lapel" },
     ],
     specsNote: "Figures are DJI's. It also works with other 3.5 mm mic inputs that supply plug-in power, but we only promise compatibility with DJI Mic and Mic 2 transmitters.",
     faqs: [
@@ -8900,7 +8902,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "Compact 4K camcorder with 1-inch sensor and XLR",
     headline: "Pro 4K in a body you can carry anywhere.",
-    summary: "The XF400 puts a 1-inch sensor, 15x zoom, Dual Pixel autofocus and two XLR inputs into a compact body. It records 4K 50P/60P to dual SD cards and Full HD up to 120P for slow motion.",
+    summary: "The Canon XF400 is a compact professional camcorder with a 1-inch sensor, 15x zoom lens and Dual Pixel autofocus. It records 4K at up to 60P to dual SD cards, has a built-in ND filter and two XLR inputs on the handle, and its five-axis stabilisation keeps handheld shots steady at events and on location.",
     image: "/products/canon-xf400/main.jpg",
     hero: "/products/canon-xf400/hero.jpg",
     gallery: [
@@ -9234,7 +9236,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "Super 35 4K cinema camera with internal RAW",
     headline: "4K RAW recording in a compact cinema body.",
-    summary: "The C200 records Cinema RAW Light 4K up to 60P internally to CFast 2.0, or MP4 to SD cards. Its Super 35 sensor gives 15 stops of dynamic range, with Dual Pixel autofocus and built-in ND filters.",
+    summary: "The Canon EOS C200 is a Super 35 cinema camera that records 4K Cinema RAW Light internally to CFast cards, with 15 stops of dynamic range. It takes Canon EF lenses, has Dual Pixel autofocus and built-in ND filters, and also records lighter MP4 files to SD cards for quick turnarounds. A proven body for music videos, short films and commercials.",
     image: "/products/canon-eos-c200/main.jpg",
     hero: "/products/canon-eos-c200/hero.jpg",
     gallery: [
@@ -9409,7 +9411,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "Super 35 Full HD cinema camera with Dual Pixel AF",
     headline: "A proven cinema camera at an entry price.",
-    summary: "The C100 Mark II pairs a Super 35 sensor with Dual Pixel autofocus, built-in ND filters and two XLR inputs. It records Full HD AVCHD and MP4 to dual SD cards, with Canon Log for grading.",
+    summary: "The Canon EOS C100 Mark II is a Super 35 cinema camera that records Full HD with a film-like look to affordable SD cards. Dual Pixel autofocus, built-in ND filters, a vari-angle OLED screen and two XLR inputs on the handle make it an easy one-person camera for weddings, interviews and documentaries.",
     image: "/products/canon-eos-c100-mark-ii/main.jpg",
     hero: "/products/canon-eos-c100-mark-ii/hero.jpg",
     gallery: [
@@ -9594,7 +9596,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "Entry Super 35 cinema camera",
     headline: "The camera that started many careers.",
-    summary: "The original C100 gives you a Super 35 sensor, EF lens mount, built-in ND filters and two XLR inputs at a low price. It records Full HD AVCHD to dual SD cards with Canon Log.",
+    summary: "The Canon EOS C100 is the original compact Cinema EOS camera, with a Super 35 sensor that gives a shallow, cinematic look in Full HD. Built-in ND filters, Canon Log and two XLR inputs on the handle let you shoot short films and interviews without a pile of add-ons, at a budget price.",
     image: "/products/canon-eos-c100/main.jpg",
     hero: "/products/canon-eos-c100/hero.jpg",
     gallery: [
@@ -9916,7 +9918,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "1-inch 4K camcorder with 3G-SDI and XLR",
     headline: "The XA camcorder with the best image and SDI out.",
-    summary: "The XA75 pairs a 1-inch sensor with a 15x zoom, Dual Pixel autofocus and a built-in ND filter. It records 4K to dual SD cards, outputs over 3G-SDI and HDMI, and streams as a USB-C webcam.",
+    summary: "The Canon XA75 is a professional camcorder with a 1-inch sensor, 15x zoom and Dual Pixel autofocus with face tracking. It records 4K to dual SD cards, has a built-in ND filter, two XLR inputs with phantom power, and 3G-SDI and HDMI outputs for live work. It also works as a USB-C webcam for streaming.",
     image: "/products/canon-xa75/main.jpg",
     hero: "/products/canon-xa75/hero.jpg",
     gallery: [
@@ -10101,7 +10103,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "1-inch 4K camcorder with XLR and USB-C streaming",
     headline: "XA75 image quality without the SDI port.",
-    summary: "The XA70 is the XA75 without SDI: the same 1-inch sensor, 15x zoom, Dual Pixel autofocus and XLR handle. It outputs over HDMI and works as a USB-C webcam for streaming.",
+    summary: "The Canon XA70 has the same 1-inch sensor, 15x zoom and Dual Pixel autofocus as the XA75, but skips the SDI output to keep the price down. It records 4K to dual SD cards, has a built-in ND filter and two XLR inputs with phantom power, and streams over USB-C as a webcam. A strong choice for events, news and church media.",
     image: "/products/canon-xa70/main.jpg",
     hero: "/products/canon-xa70/hero.jpg",
     gallery: [
@@ -10282,7 +10284,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "20x 4K camcorder with 3G-SDI and XLR",
     headline: "Long reach and SDI out for studios and live work.",
-    summary: "The XA65 has a 20x zoom with a bright f/1.8 aperture at the wide end, 4K recording and a 3G-SDI output. Its XLR handle and USB-C webcam mode suit corporate, church and live production work.",
+    summary: "The Canon XA65 is a compact 4K camcorder with a long 20x zoom in a light, compact body. It records to dual SD cards, has face detection autofocus and two XLR inputs with phantom power on the handle, plus a 3G-SDI output to feed a live production switcher. A practical 4K camera for events and live streams.",
     image: "/products/canon-xa65/main.jpg",
     hero: "/products/canon-xa65/hero.jpg",
     gallery: [
@@ -10451,7 +10453,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "Affordable 20x 4K camcorder with XLR",
     headline: "4K and pro audio at the lowest XA price.",
-    summary: "The XA60B gives you 4K recording, a 20x zoom, an XLR audio handle and USB-C webcam streaming for a low price. It is the XA65 without the SDI port.",
+    summary: "The Canon XA60B is a light, simple 4K camcorder with a 20x zoom, face detection autofocus and two XLR inputs with phantom power on the handle. It records to dual SD cards for backup or longer takes, and outputs over HDMI and USB-C. It is the XA65 without the SDI output, so it suits shooters who don't need broadcast connections.",
     image: "/products/canon-xa60b/main.jpg",
     hero: "/products/canon-xa60b/hero.jpg",
     gallery: [
@@ -10793,7 +10795,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "1-inch 4K camcorder with Dual Pixel AF and XLR",
     headline: "1-inch 4K and pro audio in a compact body.",
-    summary: "The XA50 is the XA55 without SDI: a 1-inch sensor, 15x zoom, Dual Pixel autofocus, five-axis stabilisation and an XLR audio handle, recording 4K to dual SD cards.",
+    summary: "The Canon XA50 is a compact camcorder with a 1-inch sensor and 15x zoom that records 4K to dual SD cards. Dual Pixel autofocus with touch and face detection, a built-in ND filter, five-axis stabilisation and two XLR inputs on the handle make it a capable all-rounder for weddings, documentaries and church media.",
     image: "/products/canon-xa50/main.jpg",
     hero: "/products/canon-xa50/hero.jpg",
     gallery: [
@@ -10966,7 +10968,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "20x 4K camcorder with 3G-SDI and XLR",
     headline: "Compact 4K with SDI out and a long zoom.",
-    summary: "The XA45 records 4K to dual SD cards with a 20x zoom, five-axis stabilisation and an XLR audio handle. Its 3G-SDI output connects to switchers for live production.",
+    summary: "The Canon XA45 is a lightweight 4K camcorder with a 20x optical zoom, five-axis stabilisation and two XLR inputs on the handle. It records to dual SD cards, has an infrared mode for shooting in the dark, and a 3G-SDI output for live production. A dependable, affordable choice for events, interviews and school media.",
     image: "/products/canon-xa45/main.jpg",
     hero: "/products/canon-xa45/hero.jpg",
     gallery: [
@@ -11131,7 +11133,7 @@ export const products: Product[] = withCdn([
     category: "Camcorders",
     tagline: "Compact 20x 4K camcorder with XLR",
     headline: "Small 4K camcorder with pro audio.",
-    summary: "The XA40 is the XA45 without SDI: 4K to dual SD cards, a 20x zoom, five-axis stabilisation and an XLR audio handle in a compact body.",
+    summary: "The Canon XA40 is a compact 4K camcorder with a 20x optical zoom, five-axis stabilisation, face detection autofocus and two XLR inputs on the handle. It records to dual SD cards and has an infrared mode. It is the XA45 without the SDI output, so it suits shooters who record to card rather than feed a switcher.",
     image: "/products/canon-xa40/main.jpg",
     hero: "/products/canon-xa40/hero.jpg",
     gallery: [
@@ -12718,6 +12720,16 @@ export const products: Product[] = withCdn([
         body: "292 g, and folds small enough for a handbag.",
         image: "/products/dji-om-5/h1.jpg",
       },
+      {
+        title: "Follows you with ActiveTrack",
+        body: "Keeps you in frame as you move, through the DJI Mimo app.",
+        image: "/products/dji-om-5/hero.jpg",
+      },
+      {
+        title: "Snap on and go",
+        body: "The magnetic clamp attaches your phone in seconds.",
+        image: "/products/dji-om-5/hero.jpg",
+      },
     ],
     idealFor: [
       { title: "Content creators", body: "Steady TikTok and Reels videos." },
@@ -12910,6 +12922,16 @@ export const products: Product[] = withCdn([
         title: "Wave to start",
         body: "Gesture control starts a photo or recording with a wave, and ActiveTrack 3.0 keeps you in frame.",
         image: "/products/dji-osmo-mobile-3/h1.jpg",
+      },
+      {
+        title: "Folds for travel",
+        body: "Folds down small so it slips into a bag.",
+        image: "/products/dji-osmo-mobile-3/main.jpg",
+      },
+      {
+        title: "ActiveTrack 3.0",
+        body: "Locks on to a subject and keeps it in the shot.",
+        image: "/products/dji-osmo-mobile-3/hero.jpg",
       },
     ],
     idealFor: [
@@ -16595,6 +16617,7 @@ export const products: Product[] = withCdn([
       { label: "Setup", value: "Side switches or Blackmagic software for Mac and Windows over USB" },
       { label: "Power", value: "12 V power supply with international adapters included; accepts 12 to 31 V DC; 6.5 W" },
       { label: "Warranty", value: "3 years (manufacturer)" },
+      { label: "Use", value: "Connects analog cameras, decks and players to SDI switchers, monitors and recorders" },
     ],
     specsNote:
       "Figures are Blackmagic Design's. We confirm the box contents before you pay.",
@@ -18051,7 +18074,7 @@ export const products: Product[] = withCdn([
     tagline: "Four tracks, swappable mics",
     headline: "A handheld recorder with two XLR inputs and interchangeable mic capsules.",
     summary:
-      "The H5 records up to four tracks at once: its X/Y stereo capsule plus two XLR/TRS combo inputs, each with its own gain knob. Swap the capsule for a shotgun or mid-side mic as your work changes.",
+      "The Zoom H5 is a handheld recorder with an interchangeable X/Y stereo capsule and two XLR/TRS combo inputs, recording up to four tracks at once. It handles loud sources up to 140 dB, runs on two AA batteries, and doubles as a USB audio interface. Swap in Zoom's shotgun or mid-side capsules as your work changes.",
     image: "/products/zoom-h5/main.jpg",
     hero: "/products/zoom-h5/hero.jpg",
     gallery: [
@@ -18075,6 +18098,16 @@ export const products: Product[] = withCdn([
         title: "Loud sources, clean takes",
         body: "The XYH-5 capsule handles up to 140 dB SPL, and Backup-Record saves a second copy 12 dB quieter in case a sudden peak clips your main take.",
         image: "/products/zoom-h5/h2.jpg",
+      },
+      {
+        title: "Swap the mic capsule",
+        body: "Trade the X/Y capsule for a shotgun or mid-side mic as jobs change.",
+        image: "/products/zoom-h5/main.jpg",
+      },
+      {
+        title: "Four tracks at once",
+        body: "Record the built-in mics and two XLR inputs together.",
+        image: "/products/zoom-h5/g1.jpg",
       },
     ],
     idealFor: [
@@ -18125,7 +18158,7 @@ export const products: Product[] = withCdn([
     tagline: "The SM7B, with its own preamp",
     headline: "The classic broadcast mic with up to +28 dB of built-in, low-noise gain.",
     summary:
-      "The SM7dB keeps the SM7B's sound and adds a Shure preamp inside, so it works with almost any interface without a separate booster. Switch the preamp off and it behaves exactly like an SM7B.",
+      "The Shure SM7dB is the classic SM7B broadcast microphone with a built-in preamp that adds up to +28 dB of clean gain, powered by phantom power. That means no separate booster to buy, even with basic interfaces. You still get the warm, focused voice and noise rejection that made the SM7B a podcast and radio favourite.",
     image: "/products/shure-sm7db/main.jpg",
     hero: "/products/shure-sm7db/hero.jpg",
     gallery: [
@@ -18149,6 +18182,16 @@ export const products: Product[] = withCdn([
         title: "The sound you already know",
         body: "Flip the bypass switch and you get original SM7B performance. Bass roll-off and presence boost switches on the back let you shape your voice.",
         image: "/products/shure-sm7db/h2.jpg",
+      },
+      {
+        title: "Tone switches",
+        body: "Roll off bass and add presence to shape your voice.",
+        image: "/products/shure-sm7db/main.jpg",
+      },
+      {
+        title: "Runs on phantom power",
+        body: "The preamp uses the 48V phantom power most interfaces provide.",
+        image: "/products/shure-sm7db/g1.jpg",
       },
     ],
     idealFor: [
@@ -18199,7 +18242,7 @@ export const products: Product[] = withCdn([
     tagline: "The broadcast standard",
     headline: "The dynamic vocal mic behind countless podcasts, radio shows and records.",
     summary:
-      "The SM7B gives a smooth, warm voice sound and rejects the room around you. Its cardioid pattern and internal shock isolation keep keyboard clicks, hum and handling noise out of the mix.",
+      "The Shure SM7B is a dynamic cardioid microphone used on radio, podcasts and studio vocals around the world. It rejects room noise and keeps voices warm and close, with shielding against hum from screens and computers. Switches let you cut bass rumble or add presence. It needs plenty of clean gain, so pair it with a strong preamp or a booster.",
     image: "/products/shure-sm7b/main.jpg",
     hero: "/products/shure-sm7b/hero.jpg",
     gallery: [
@@ -18224,6 +18267,16 @@ export const products: Product[] = withCdn([
         body: "Bass roll-off and presence boost switches on the back tune the mic to your voice. Electromagnetic shielding guards against hum from monitors and computers.",
         image: "/products/shure-sm7b/h2.jpg",
       },
+      {
+        title: "Hum shielding",
+        body: "Guards against buzz from monitors and computers.",
+        image: "/products/shure-sm7b/main.jpg",
+      },
+      {
+        title: "Built to last",
+        body: "A tough metal body that broadcasters rely on for years.",
+        image: "/products/shure-sm7b/g1.jpg",
+      },
     ],
     idealFor: [
       { title: "Podcasters", body: "The classic podcast sound, warm and close." },
@@ -18240,6 +18293,9 @@ export const products: Product[] = withCdn([
       { label: "Tone switches", value: "Bass roll-off and presence boost" },
       { label: "Output", value: "XLR" },
       { label: "Windscreens", value: "Standard and A7WS close-talk" },
+      { label: "Impedance", value: "150 Ω" },
+      { label: "Shielding", value: "Guards against hum from monitors and computers" },
+      { label: "Weight", value: "766 g" },
     ],
     faqs: [
       {
@@ -18272,7 +18328,7 @@ export const products: Product[] = withCdn([
     tagline: "Shure podcast sound on a budget",
     headline: "An XLR podcast mic tuned for the spoken word, from the SM7B family.",
     summary:
-      "The MV7X takes the MV7's design and drops the USB for a simple XLR connection. It works with almost any interface or mixer and focuses on your voice, not the room.",
+      "The Shure MV7X is an XLR-only podcast microphone with the voice-focused sound of Shure's MV7. Its dynamic cardioid capsule ignores much of the room, so you sound clear even in untreated spaces. Plug it into any audio interface or mixer with an XLR cable. It doesn't need phantom power and costs less than the USB version.",
     image: "/products/shure-mv7x/main.jpg",
     hero: "/products/shure-mv7x/hero.jpg",
     gallery: [
@@ -18297,6 +18353,16 @@ export const products: Product[] = withCdn([
         body: "A standard XLR output works with nearly any interface, mixer or podcast recorder, like the RØDECaster or Zoom PodTrak.",
         image: "/products/shure-mv7x/h2.jpg",
       },
+      {
+        title: "Ignores the room",
+        body: "The cardioid capsule focuses on your voice, not the space around you.",
+        image: "/products/shure-mv7x/main.jpg",
+      },
+      {
+        title: "No phantom power needed",
+        body: "Works with any XLR input on an interface or mixer.",
+        image: "/products/shure-mv7x/g1.jpg",
+      },
     ],
     idealFor: [
       { title: "New podcasters", body: "Shure sound at a starter price." },
@@ -18311,6 +18377,10 @@ export const products: Product[] = withCdn([
       { label: "Polar pattern", value: "Cardioid" },
       { label: "Output", value: "XLR only" },
       { label: "Best for", value: "Spoken word, podcasting and streaming" },
+      { label: "Frequency response", value: "50 Hz to 16 kHz" },
+      { label: "Sensitivity", value: "-55 dBV/Pa" },
+      { label: "Phantom power", value: "Not needed" },
+      { label: "Housing", value: "All-metal" },
     ],
     faqs: [
       {
@@ -18343,7 +18413,7 @@ export const products: Product[] = withCdn([
     tagline: "Learn to DJ the easy way",
     headline: "A 2-channel DJ controller that works with four free apps and plugs in with one USB-C cable.",
     summary:
-      "The DDJ-FLX4 is the easy way into DJing. Smart features help you mix smoothly from your first set, and it works with rekordbox, Serato DJ Lite, djay and Traktor Play on a laptop, phone or tablet.",
+      "The Pioneer DJ DDJ-FLX4 is a 2-channel DJ controller that works with rekordbox, Serato DJ Lite and djay, powered by a single USB-C cable. Smart Fader and Smart CFX help new DJs mix smoothly, and eight back-lit pads per deck cover hot cues, effects and samples. Plug speakers into the built-in sound card, or stream your sets live.",
     image: "/products/pioneer-ddj-flx4/main.jpg",
     hero: "/products/pioneer-ddj-flx4/hero.jpg",
     gallery: [
@@ -18367,6 +18437,16 @@ export const products: Product[] = withCdn([
         title: "Stream your sets",
         body: "Plug in a mic and it's mixed into the USB audio output, so you can talk to your audience while you stream. Play tracks from Apple Music, Beatport, SoundCloud, Tidal and Spotify through rekordbox.",
         image: "/products/pioneer-ddj-flx4/h2.jpg",
+      },
+      {
+        title: "Pads for every deck",
+        body: "Eight back-lit pads per deck for hot cues, pad FX, beat jump and samples.",
+        image: "/products/pioneer-ddj-flx4/main.jpg",
+      },
+      {
+        title: "One cable",
+        body: "A single USB-C cable powers it and connects it to your laptop.",
+        image: "/products/pioneer-ddj-flx4/g1.jpg",
       },
     ],
     idealFor: [
@@ -18442,6 +18522,16 @@ export const products: Product[] = withCdn([
         title: "Works with your modifiers",
         body: "Snap on the magnetic AK-R1 round-head accessories, or mount it on a Godox S-type bracket (sold separately) to use Bowens-mount softboxes, beauty dishes and umbrellas.",
         image: "/products/godox-ad100pro/h2.jpg",
+      },
+      {
+        title: "High-speed sync to 1/8000s",
+        body: "Shoot wide open in bright sun and still freeze motion.",
+        image: "/products/godox-ad100pro/main.jpg",
+      },
+      {
+        title: "Built-in X receiver",
+        body: "Fire and adjust it from a Godox X trigger up to 100 m away.",
+        image: "/products/godox-ad100pro/g1.jpg",
       },
     ],
     idealFor: [
@@ -18519,6 +18609,16 @@ export const products: Product[] = withCdn([
         title: "Magnetic accessories",
         body: "The round head takes the AK-R1 kit by magnet: barn doors, a dome diffuser, colour gels and a honeycomb grid, on and off in seconds.",
         image: "/products/godox-v1/h2.jpg",
+      },
+      {
+        title: "Round head, soft light",
+        body: "The round head spreads light evenly with a natural falloff.",
+        image: "/products/godox-v1/main.jpg",
+      },
+      {
+        title: "Fast and long-lasting",
+        body: "Recycles in about 1.5 s, with about 480 full-power flashes per charge.",
+        image: "/products/godox-v1/g1.jpg",
       },
     ],
     idealFor: [
@@ -25772,6 +25872,8 @@ export const products: Product[] = withCdn([
       { label: "Screen", value: "Touch screen for camera menus and presets" },
       { label: "Connection", value: "IP (Ethernet)" },
       { label: "Power", value: "PoE+ or AC adapter" },
+      { label: "Cameras", value: "Controls up to 100 cameras" },
+      { label: "Compatible", value: "Canon CR-N and CR-X series PTZ cameras" },
     ],
     specsNote:
       "Specifications are Canon's. Photos: TaurusEmerald, Wikimedia Commons, CC BY-SA 4.0. Message us to confirm exactly what's in the box and which cameras it supports.",
@@ -26606,6 +26708,16 @@ export const products: Product[] = withCdn([
         body: "The SK300II has the Godox 2.4G X system, with 16 groups and 32 channels. It works with the X1, XT16 and FT-16 triggers.",
         image: "/products/godox-sk300/h2.jpg",
       },
+      {
+        title: "Bowens mount",
+        body: "Fits the wide range of Bowens softboxes, umbrellas and reflectors.",
+        image: "/products/godox-sk300/main.jpg",
+      },
+      {
+        title: "300Ws of studio power",
+        body: "Enough to light portraits, products and small groups indoors.",
+        image: "/products/godox-sk300/g1.jpg",
+      },
     ],
     idealFor: [
       { title: "Home studios", body: "A low-cost way to start with studio flash." },
@@ -27344,6 +27456,10 @@ export const products: Product[] = withCdn([
       {
         q: "Will it fit my camera?",
         a: "It fits Canon APS-C DSLRs, such as the EOS 2000D, 4000D, 250D, 850D, 90D and 7D Mark II. It does not fit full-frame DSLRs like the 6D or 5D. On an EOS R mirrorless camera it works with the Canon EF-EOS R mount adapter. Tell us your camera and we'll confirm.",
+      },
+      {
+        q: "Is it good for video?",
+        a: "It works for casual video, but its focus motor is not silent, so the camera's built-in mic may pick it up. For quiet autofocus in video, ask us about STM lenses.",
       },
       {
         q: "How do I order?",
@@ -29041,6 +29157,8 @@ export const products: Product[] = withCdn([
       { label: "Electronic contacts", value: "Yes: autofocus, IS and aperture work" },
       { label: "Tripod foot", value: "Removable" },
       { label: "Weight", value: "About 110 g" },
+      { label: "Compatible lenses", value: "EF, EF-S, TS-E and MP-E" },
+      { label: "Crop", value: "None added; EOS M cameras are APS-C, so EF-S lenses work normally" },
     ],
     specsNote:
       "Photos: Katie Chan, Hymerx and GodeNehler (CC BY-SA 4.0), Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29121,6 +29239,9 @@ export const products: Product[] = withCdn([
       { label: "Electronic contacts", value: "Yes: autofocus, IS and aperture work" },
       { label: "Weather sealing", value: "Yes" },
       { label: "Weight", value: "About 110 g" },
+      { label: "Compatible lenses", value: "EF, EF-S, TS-E and MP-E" },
+      { label: "Length", value: "24 mm, making up the flange difference between EF and RF" },
+      { label: "EF-S lenses", value: "Full-frame EOS R cameras switch to 1.6x crop automatically" },
     ],
     specsNote:
       "Photos: Putsari and Bobulous (CC BY-SA 4.0), Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29280,6 +29401,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Home studio vocals", body: "A clean first condenser for singing and rap vocals." },
       { title: "Voice-over and podcasts", body: "Detailed speech in a quiet, treated room." },
+      { title: "Acoustic instruments", body: "Captures guitar, piano and strings with detail." },
+      { title: "First condenser mic", body: "A trusted, affordable step up from USB mics." },
     ],
     notFor:
       "Noisy, untreated rooms. A condenser picks up the whole room, so a dynamic mic like the Shure MV7 suits those better. It also needs an interface with phantom power.",
@@ -29290,6 +29413,10 @@ export const products: Product[] = withCdn([
       { label: "Max SPL", value: "144 dB" },
       { label: "Output", value: "3-pin XLR" },
       { label: "Power", value: "48V phantom power" },
+      { label: "Element", value: "Fixed-charge back plate, permanently polarised condenser" },
+      { label: "Sensitivity", value: "-37 dB (14.1 mV)" },
+      { label: "Impedance", value: "100 Ω" },
+      { label: "Weight", value: "345 g" },
     ],
     specsNote:
       "Photos: Lokal_Profil (CC BY-SA 4.0), Wikimedia Commons. Specifications are Audio-Technica's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29531,6 +29658,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Students and beginners", body: "An affordable first recorder with XLR inputs." },
       { title: "Interviews", body: "Built-in stereo mics plus two external mics." },
+      { title: "Rehearsals", body: "Record band practice in stereo to review later." },
+      { title: "Lectures and meetings", body: "Set it on a table and capture talks clearly." },
     ],
     notFor:
       "Anyone who needs current features or large memory cards. The H4 is an older model, so the Zoom H4 Essential or H4n suit those better.",
@@ -29541,6 +29670,7 @@ export const products: Product[] = withCdn([
       { label: "Recording", value: "Up to 24-bit / 96 kHz WAV, MP3" },
       { label: "Modes", value: "Stereo and 4-track" },
       { label: "Power", value: "2 × AA batteries, AC adapter or USB" },
+      { label: "Effects", value: "Built-in guitar and bass amp models and effects" },
     ],
     specsNote:
       "Photos: Larry Jacobsen (CC BY 2.0); Ed Poor (CC BY-SA 3.0); t3xt (public domain), Wikimedia Commons. Specifications are Zoom's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29613,6 +29743,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Camera and camcorder shooters", body: "Reliable storage for 4K video and RAW photos." },
       { title: "Audio recorders", body: "Plenty of space for long WAV recordings." },
+      { title: "Drone pilots", body: "Fast enough for high-bitrate 4K drone footage." },
+      { title: "Photographers", body: "Clears burst shots quickly so your camera keeps shooting." },
     ],
     notFor:
       "Cameras that need UHS-II speed for 8K or high-bitrate 4K/120p. Check your camera's card requirement first.",
@@ -29622,6 +29754,8 @@ export const products: Product[] = withCdn([
       { label: "Speed class", value: "U3, V30, Class 10" },
       { label: "Capacities", value: "32GB, 64GB, 128GB" },
       { label: "Use", value: "4K UHD video, burst photos, audio recording" },
+      { label: "Read speed", value: "Up to 200 MB/s on 64GB and 128GB; up to 100 MB/s on 32GB" },
+      { label: "Toughness", value: "Temperature-proof, waterproof, shockproof and X-ray proof (SanDisk rating)" },
     ],
     specsNote:
       "Photos: TaurusEmerald (CC BY-SA 4.0); Tony Webster (CC BY 2.0), Wikimedia Commons. Specifications are SanDisk's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29705,6 +29839,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Families and hobbyists", body: "A simple way to back up and enjoy photos without a computer." },
       { title: "Event photographers", body: "Quick backup of cards between shoots." },
+      { title: "Travellers", body: "Back up a trip's photos and replay them at home." },
+      { title: "Sharing with family", body: "Show photos and videos on the TV without a computer." },
     ],
     notFor:
       "Professionals who need RAID backup or editing. It is a storage and viewing hub, not a full NAS.",
@@ -29714,6 +29850,8 @@ export const products: Product[] = withCdn([
       { label: "Card slots", value: "SD/SDHC/SDXC, CompactFlash" },
       { label: "Output", value: "HDMI" },
       { label: "Control", value: "Infrared remote included" },
+      { label: "Camera support", value: "Canon cameras with NFC or Wi-Fi; any camera through the card slots" },
+      { label: "Power", value: "AC adapter (included)" },
     ],
     specsNote:
       "Photos: Alicjajoanna (CC BY-SA 4.0), Wikimedia Commons. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29786,6 +29924,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Beatmakers and producers", body: "Accurate monitoring in a small room." },
       { title: "Podcast and video editors", body: "Hear speech and music clearly while editing." },
+      { title: "Home studios", body: "Clear, detailed sound for mixing in small rooms." },
+      { title: "Desktop listening", body: "A big step up from computer speakers for music and games." },
     ],
     notFor:
       "Big rooms or heavy bass work without a subwoofer. Consider the 8-inch BX8 for deeper bass.",
@@ -29795,6 +29935,9 @@ export const products: Product[] = withCdn([
       { label: "Amplification", value: "Bi-amplified, 70W total" },
       { label: "Inputs", value: "XLR and 1/4-inch TRS" },
       { label: "Controls", value: "Volume, high-frequency adjustment" },
+      { label: "Frequency response", value: "52 Hz to 35 kHz" },
+      { label: "Power split", value: "45W woofer, 25W tweeter" },
+      { label: "Bass port", value: "Rear-ported cabinet" },
     ],
     specsNote:
       "Photos: Matt Vanacoro (CC BY 2.0), Wikimedia Commons. Specifications are M-Audio's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29868,6 +30011,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Beginners", body: "An affordable first step into home recording." },
       { title: "Podcasters and voice-over", body: "One good mic channel is all you need for spoken word." },
+      { title: "Guitarists", body: "Plug in a guitar and record or play through amp software." },
+      { title: "Streamers", body: "Run an XLR mic into your stream on a budget." },
     ],
     notFor:
       "Recording two mics at once or high-resolution 24-bit/192kHz work. Look at the UMC202HD instead.",
@@ -29878,6 +30023,8 @@ export const products: Product[] = withCdn([
       { label: "Phantom power", value: "+48V" },
       { label: "Resolution", value: "Up to 48kHz" },
       { label: "Connection", value: "USB, bus powered" },
+      { label: "Monitoring", value: "Direct monitor switch for zero-latency listening" },
+      { label: "Computer", value: "Windows and Mac" },
     ],
     specsNote:
       "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -29951,6 +30098,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Home studio starters", body: "A clean single-mic setup for vocals and instruments." },
       { title: "Content creators", body: "Better audio for streams, podcasts and videos." },
+      { title: "Guitarists", body: "Plug in a guitar and record or play through amp software." },
+      { title: "Students", body: "An affordable way to learn recording at home." },
     ],
     notFor:
       "Recording two mics at once. Choose the UMC202HD or UMC204HD for two preamps.",
@@ -29961,6 +30110,8 @@ export const products: Product[] = withCdn([
       { label: "Phantom power", value: "+48V" },
       { label: "Resolution", value: "Up to 48kHz" },
       { label: "Connection", value: "USB, bus powered" },
+      { label: "Monitoring", value: "Direct monitor switch for zero-latency listening" },
+      { label: "Computer", value: "Windows and Mac" },
     ],
     specsNote:
       "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -30034,6 +30185,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Singer-songwriters", body: "Record vocal and guitar together." },
       { title: "Podcasts for two", body: "Two mic channels for interviews and co-hosts." },
+      { title: "Guitar and vocals", body: "Record a guitar and a mic at the same time." },
+      { title: "Studio monitor setups", body: "Balanced outputs connect straight to studio speakers." },
     ],
     notFor:
       "Setups that need MIDI or more than two inputs. Look at the UMC204HD or UMC404HD.",
@@ -30044,6 +30197,9 @@ export const products: Product[] = withCdn([
       { label: "Phantom power", value: "+48V" },
       { label: "Resolution", value: "24-bit/192kHz" },
       { label: "Connection", value: "USB 2.0, bus powered" },
+      { label: "Monitoring", value: "Direct monitor switch for zero-latency listening" },
+      { label: "Headphones", value: "Separate headphone level control" },
+      { label: "Build", value: "Metal chassis" },
     ],
     specsNote:
       "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -30367,6 +30523,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Versatile home studios", body: "One mic that covers vocals, instruments and group recording." },
       { title: "Interviews", body: "Figure-8 mode records two people facing each other." },
+      { title: "Vocals and podcasts", body: "Cardioid mode for one voice in front of the mic." },
+      { title: "Acoustic instruments", body: "Pick the right pattern for guitars, pianos and groups." },
     ],
     notFor:
       "Untreated, noisy rooms. It also needs an interface with +48V phantom power.",
@@ -30377,6 +30535,8 @@ export const products: Product[] = withCdn([
       { label: "Switches", value: "Low-cut filter, -10dB pad" },
       { label: "Power", value: "+48V phantom power" },
       { label: "Connection", value: "XLR" },
+      { label: "Diaphragm", value: "Gold-sputtered, large dual diaphragm" },
+      { label: "Body", value: "Metal, with built-in pop protection" },
     ],
     specsNote:
       "Photos: Behringer. Specifications are Behringer's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -30450,6 +30610,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Singer-songwriters", body: "Record vocal and guitar together." },
       { title: "Podcasts for two", body: "Two mic channels for interviews and co-hosts." },
+      { title: "Guitarists", body: "A clean instrument input for recording guitar direct." },
+      { title: "Streamers", body: "Run studio mics and speakers into your stream." },
     ],
     notFor:
       "Setups that need MIDI or more than two inputs. Look at the Scarlett 4i4.",
@@ -30460,6 +30622,8 @@ export const products: Product[] = withCdn([
       { label: "Phantom power", value: "+48V" },
       { label: "Resolution", value: "Up to 24-bit/192kHz" },
       { label: "Connection", value: "USB-C, bus powered" },
+      { label: "Mic preamp gain", value: "69 dB" },
+      { label: "Smart features", value: "Auto Gain, Clip Safe and Air (Presence and Presence + Drive)" },
     ],
     specsNote:
       "Photos: Focusrite. Specifications are Focusrite's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -30617,6 +30781,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "First home studio", body: "One purchase gets you recording on day one." },
       { title: "Podcasters and voice-over", body: "A ready-made voice setup." },
+      { title: "Musicians", body: "Everything you need to start recording vocals and instruments." },
+      { title: "Gift buyers", body: "A complete, ready-to-use studio in one box." },
     ],
     notFor:
       "People who already own a good mic and headphones. The Scarlett 2i2 on its own costs less.",
@@ -30627,6 +30793,8 @@ export const products: Product[] = withCdn([
       { label: "Cable", value: "XLR cable" },
       { label: "Resolution", value: "Up to 24-bit/192kHz" },
       { label: "Connection", value: "USB-C, bus powered" },
+      { label: "Mic preamp gain", value: "69 dB" },
+      { label: "Features", value: "Auto Gain, Clip Safe and Air mode" },
     ],
     specsNote:
       "Photos: Focusrite. Specifications are Focusrite's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -30700,6 +30868,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Home studio vocals", body: "A clear step up for singing and rap." },
       { title: "Voice-over", body: "Rich, detailed spoken word in a treated room." },
+      { title: "Acoustic instruments", body: "Detailed capture of guitar, piano and strings." },
+      { title: "Podcasters", body: "A rich, clear voice, with the filter cutting rumble." },
     ],
     notFor:
       "Untreated, noisy rooms. A dynamic mic like the AT2040 rejects background noise better. It also needs an interface with phantom power.",
@@ -30710,6 +30880,9 @@ export const products: Product[] = withCdn([
       { label: "Switches", value: "80Hz high-pass filter, -10dB pad" },
       { label: "Power", value: "Phantom power" },
       { label: "Connection", value: "XLR" },
+      { label: "Max SPL", value: "148 dB (158 dB with the pad)" },
+      { label: "Sensitivity", value: "-33 dB (22.4 mV)" },
+      { label: "Impedance", value: "120 Ω" },
     ],
     specsNote:
       "Photos: Audio-Technica. Specifications are Audio-Technica's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -30783,6 +30956,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Podcasters and streamers", body: "Clean voice sound even in untreated rooms." },
       { title: "Voice-over at home", body: "Less room echo than a condenser." },
+      { title: "Untreated rooms", body: "Tight pickup rejects much of the room noise." },
+      { title: "Radio and broadcast", body: "A focused, natural sound for spoken word." },
     ],
     notFor:
       "Recording acoustic instruments or room sound in detail. A condenser like the AT2035 suits that better.",
@@ -30792,6 +30967,8 @@ export const products: Product[] = withCdn([
       { label: "Windscreen", value: "Multi-stage, built in" },
       { label: "Power", value: "None needed" },
       { label: "Connection", value: "XLR" },
+      { label: "Frequency response", value: "80 Hz to 15 kHz" },
+      { label: "Impedance", value: "600 Ω" },
     ],
     specsNote:
       "Photos: Audio-Technica. Specifications are Audio-Technica's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
@@ -31233,6 +31410,8 @@ export const products: Product[] = withCdn([
     idealFor: [
       { title: "Location sound recordists", body: "Boom a shotgun mic outdoors without wind noise." },
       { title: "Filmmakers", body: "Clean dialogue on outdoor shoots." },
+      { title: "Documentary crews", body: "Clean dialogue outdoors, even in wind." },
+      { title: "Boom operators", body: "Fits standard boom poles, with a quiet suspension." },
     ],
     notFor:
       "Short on-camera mics. A smaller foam or furry windshield is enough for those.",
@@ -31243,6 +31422,7 @@ export const products: Product[] = withCdn([
       { label: "Mount", value: "3/8\" thread for standard boom poles" },
       { label: "Optional", value: "Universal Blimp Mount" },
       { label: "Warranty", value: "10 years (no registration required)" },
+      { label: "Wind cover", value: "Synthetic fur cover included for strong wind" },
     ],
     specsNote:
       "Photos: Rode. Specifications are Rode's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
