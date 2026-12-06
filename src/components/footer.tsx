@@ -28,7 +28,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.2fr]">
         <div className="text-sm">
           <Logo />
-          <p className="mt-3 max-w-xs text-muted">Cameras, drones, audio, lighting & streaming gear for creators.</p>
+          <p className="mt-3 max-w-xs text-muted">Cameras, drones, audio, lighting & streaming gear for creators, plus home appliances.</p>
           <a href={site.mapsUrl} target="_blank" rel="noopener" className="mt-5 block max-w-xs text-muted hover:text-foreground">
             {site.address}
           </a>

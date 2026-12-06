@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: `${site.name} — ${site.tagline}`,
     short_name: site.name,
-    description: "Cameras, drones, lenses, mics, lighting and streaming gear in Nigeria. Order on WhatsApp.",
+    description: "Cameras, drones, lenses, mics, lighting and streaming gear, plus home appliances, in Nigeria. Order on WhatsApp.",
     start_url: "/",
     display: "standalone",
     background_color: "#0b0b0c",

@@ -5,7 +5,7 @@ import { WhatsAppIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "About us",
-  description: `${site.legalName} is a Nigerian registered business (${site.businessNumber}) selling cameras, drones, audio and streaming gear from Computer Village, Ikeja.`,
+  description: `${site.legalName} is a Nigerian registered business (${site.businessNumber}) selling cameras, drones, audio and streaming gear, and sourcing home appliances, from Computer Village, Ikeja.`,
 };
 
 const facts = [
@@ -23,7 +23,7 @@ export default function AboutPage() {
       <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted">About CERTO</p>
       <h1 className="mt-6 max-w-3xl text-4xl font-semibold sm:text-6xl">Gear for Nigerian creators, from people who use it.</h1>
       <p className="mt-6 max-w-2xl text-lg text-muted">
-        CERTO sells cameras, drones, audio, lighting and streaming gear from our store in Computer Village, Ikeja. We help
+        CERTO sells cameras, drones, audio, lighting and streaming gear from our store in Computer Village, Ikeja, and sources home appliances on request. We help
         you pick the right kit, confirm stock and price on WhatsApp, and deliver it anywhere in Nigeria.
       </p>
 

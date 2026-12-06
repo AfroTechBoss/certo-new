@@ -14,11 +14,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "CERTO — Cameras, drones & production gear in Nigeria",
+    default: "CERTO — Cameras, drones, production gear & home appliances in Nigeria",
     template: "%s | CERTO",
   },
   description:
-    "Cameras, drones, lenses, mics, lighting and streaming gear from DJI, Sony, Canon, RODE, Godox and more. Order on WhatsApp.",
+    "Cameras, drones, lenses, mics, lighting and streaming gear from DJI, Sony, Canon, RODE, Godox and more, plus home appliances sourced on request. Order on WhatsApp.",
   applicationName: site.name,
   openGraph: { siteName: site.name, locale: "en_NG", type: "website" },
 };

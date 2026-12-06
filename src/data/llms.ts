@@ -17,7 +17,7 @@ function byCategory() {
 }
 
 const about = `> ${site.name} is a camera, drone and production gear store in Computer Village, Ikeja, Lagos, Nigeria. It sells original DJI, Sony, Canon, RODE, Godox, Hollyland, Blackmagic, Zhiyun, Moza, Amaran, OSEE, FeelWorld and other gear to content creators, filmmakers, photographers, churches and event teams, with delivery across Nigeria. Customers order on WhatsApp.
-- What we sell: drones, camcorders, gimbals and stabilisers, microphones and audio gear, batteries, wireless video transmitters, live production switchers, recorders and converters, and video lights.
+- What we sell: drones, camcorders, gimbals and stabilisers, microphones and audio gear, batteries, wireless video transmitters, live production switchers, recorders and converters, and video lights. We also source home appliances on request: fridges and freezers, TVs, air conditioners, washing machines, cookers, microwaves and more.
 
 - Store: ${site.legalName} (business number ${site.businessNumber})
 - Address: ${site.address}, Nigeria
@@ -29,7 +29,7 @@ ${site.socials.map((s) => `- ${s.name}: ${s.url}`).join("\n")}
 
 export function llmsTxt() {
   const lines = [
-    `# ${site.name} — cameras, drones and production gear in Nigeria`,
+    `# ${site.name} — cameras, drones, production gear and home appliances in Nigeria`,
     "",
     about,
     "",
@@ -37,6 +37,7 @@ export function llmsTxt() {
     "",
     `- [All products](${url("/products")}): every product with a full page`,
     `- [Price list](${url("/price-list")}): every item we sell and its price in naira, searchable`,
+    `- [Home appliances](${url("/home-appliances")}): request fridges, TVs, ACs, washing machines, cookers and more on WhatsApp`,
     `- [About](${url("/about")}): who we are`,
     `- [Contact](${url("/contact")}): WhatsApp and store address`,
     ...policies.map((p) => `- [${p.title}](${url(`/policies/${p.slug}`)})`),

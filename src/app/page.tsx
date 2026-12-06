@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: "I don't see what I need. Can you get it?",
-    a: "Probably. We stock cameras, audio, lighting and more. Message us on WhatsApp with the item you want and we'll check for you.",
+    a: "Probably. We stock cameras, audio, lighting and more, and we source home appliances like fridges, TVs and ACs. Message us on WhatsApp with the item you want and we'll check for you.",
   },
 ];
 
@@ -86,8 +86,8 @@ export default function Home() {
             Gear for people who <span className="text-rec">shoot.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted">
-            Drones, camcorders, audio and lighting for creators, filmmakers and studios across Nigeria. Pick what you
-            need and order in one message on WhatsApp.
+            Drones, camcorders, audio and lighting for creators, filmmakers and studios across Nigeria, plus home appliances sourced on request.
+            Pick what you need and order in one message on WhatsApp.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -223,7 +223,7 @@ export default function Home() {
           <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted">More gear</p>
           <h2 className="mt-3 text-3xl font-semibold sm:text-5xl">Not just drones</h2>
           <p className="mt-3 max-w-xl text-muted">
-            We also supply cameras, audio, lighting and more. Tell us what you need and we&apos;ll check stock and price for
+            We also supply cameras, audio, lighting and home appliances. Tell us what you need and we&apos;ll check stock and price for
             you.
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -245,6 +245,18 @@ export default function Home() {
               </a>
             ))}
           </div>
+          <Link
+            href="/home-appliances"
+            className="group mt-4 flex flex-col gap-4 rounded-3xl border border-line bg-surface p-6 transition hover:border-wa sm:flex-row sm:items-center sm:justify-between"
+          >
+            <span>
+              <span className="block text-lg font-semibold">Home appliances</span>
+              <span className="mt-1 block text-sm text-muted">
+                Fridges, TVs, ACs, washing machines, cookers and more. Tell us what you need and we&apos;ll source it.
+              </span>
+            </span>
+            <span className="shrink-0 text-sm text-muted transition group-hover:text-wa">See appliances →</span>
+          </Link>
         </div>
       </section>
 

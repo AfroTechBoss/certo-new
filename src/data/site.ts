@@ -1,6 +1,6 @@
 export const site = {
   name: "CERTO",
-  tagline: "Creator & production gear",
+  tagline: "Creator gear & home appliances",
   // www is the primary domain on Vercel; certo.ng redirects to it.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.certo.ng",
   whatsapp: "2348057575906",
@@ -21,7 +21,7 @@ export const site = {
   ],
   // TODO(owner): confirm or edit every line below before going live.
   trust: [
-    { title: "Original products", body: "Authentic gear from the brands creators trust." },
+    { title: "Original products", body: "Authentic gear and appliances from brands you trust." },
     { title: "Order on WhatsApp", body: "Talk to a real person, confirm stock and price, then pay." },
     { title: "Nationwide delivery", body: "We deliver across Nigeria. Ask us about timelines for your city." },
     { title: "Setup help", body: "We'll help you get started with your new gear after purchase." },

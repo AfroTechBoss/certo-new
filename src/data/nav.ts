@@ -25,6 +25,7 @@ export const categoryLinks: NavLink[] = productCategories.map((c) => ({
 export const shopLinks: NavLink[] = [
   { href: "/#categories", label: "More gear" },
   { href: "/price-list", label: "Price list" },
+  { href: "/home-appliances", label: "Home appliances" },
 ];
 
 export const helpLinks: NavLink[] = [
