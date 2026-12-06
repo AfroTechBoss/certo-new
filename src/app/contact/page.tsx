@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { site, whatsappLink } from "@/data/site";
-import { WhatsAppIcon } from "@/components/icons";
+import { FacebookIcon, InstagramIcon, WhatsAppIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Contact us",
@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 };
 
 const mapEmbed =
-  "https://www.google.com/maps?output=embed&q=" +
-  encodeURIComponent("Chekwas Plaza, 29 Otigba St, Computer Village, Ikeja, Lagos");
+  "https://www.google.com/maps?output=embed&z=18&q=" +
+  encodeURIComponent("29 Otigba Street, Ikeja, Lagos, Nigeria");
 
 export default function ContactPage() {
   return (
@@ -53,22 +53,24 @@ export default function ContactPage() {
             <p className="font-mono text-xs uppercase tracking-widest text-muted">Follow us</p>
             <p className="mt-3 text-sm text-muted">New arrivals, deals and gear demos.</p>
             <div className="mt-5 flex flex-wrap gap-3">
-              {site.socials.map((s) => (
-                <a
-                  key={s.name}
-                  href={s.url}
-                  target="_blank"
-                  rel="noopener"
-                  className="inline-flex items-center rounded-full border border-line px-5 py-2.5 text-sm transition hover:border-muted"
-                >
-                  {s.name} →
-                </a>
-              ))}
+              {site.socials.map((s) => {
+                const Icon = s.name === "Instagram" ? InstagramIcon : FacebookIcon;
+                return (
+                  <a
+                    key={s.name}
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={s.name}
+                    title={s.name}
+                    className="grid size-11 place-items-center rounded-full border border-line text-muted transition hover:border-muted hover:text-foreground"
+                  >
+                    <Icon />
+                  </a>
+                );
+              })}
             </div>
           </div>
-          <p className="px-2 text-xs text-muted">
-            {site.legalName} · Registered in Nigeria, {site.businessNumber}
-          </p>
         </div>
 
         <iframe
@@ -76,9 +78,12 @@ export default function ContactPage() {
           src={mapEmbed}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          className="min-h-80 w-full rounded-3xl border border-line grayscale invert-[.9] hue-rotate-180"
+          className="min-h-80 w-full rounded-3xl border border-line grayscale invert-[.9] hue-rotate-180 lg:h-full"
         />
       </div>
+      <p className="mt-4 px-2 text-xs text-muted">
+        {site.legalName} · Registered in Nigeria, {site.businessNumber}
+      </p>
     </div>
   );
 }

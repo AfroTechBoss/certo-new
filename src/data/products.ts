@@ -30818,6 +30818,2348 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "zoom-f8",
+    brand: "Zoom",
+    name: "Zoom F8",
+    category: "Audio",
+    tagline: "8-input, 10-track field recorder with timecode",
+    headline: "Eight pro preamps and accurate timecode for film sets and sound design.",
+    summary:
+      "The Zoom F8 is an 8-channel, 10-track field recorder and mixer for filmmakers and sound designers. It has eight locking XLR/TRS combo inputs with low-noise preamps, records up to 24-bit/192kHz to two SD cards, and keeps sync with 0.2ppm timecode on BNC. It runs on 8 AA batteries, an external DC battery or a 12V adapter.",
+    image: "/products/zoom-f8/main.jpg",
+    hero: "/products/zoom-f8/hero.jpg",
+    gallery: [
+      { src: "/products/zoom-f8/main.jpg", alt: "Zoom F8 multitrack field recorder" },
+      { src: "/products/zoom-f8/g1.jpg", alt: "Zoom F8 side panel with four XLR/TRS inputs" },
+      { src: "/products/zoom-f8/g2.jpg", alt: "Zoom F8 top view" },
+    ],
+    stats: [
+      { value: "8", label: "Inputs" },
+      { value: "10", label: "Tracks" },
+      { value: "24/192", label: "Max resolution" },
+      { value: "0.2ppm", label: "Timecode" },
+    ],
+    highlights: [
+      {
+        title: "Eight pro preamps",
+        body: "Up to 75dB gain, -127dBu EIN and +48V/+24V phantom power on every input.",
+        image: "/products/zoom-f8/g1.jpg",
+      },
+      {
+        title: "Accurate timecode",
+        body: "Timecode in and out on BNC, with jam sync, to keep audio locked to your cameras.",
+        image: "/products/zoom-f8/g2.jpg",
+      },
+      {
+        title: "Dual SD card slots",
+        body: "Record to two cards at once for a backup, up to 512GB each.",
+        image: "/products/zoom-f8/hero.jpg",
+      },
+      {
+        title: "Three power options",
+        body: "8 AA batteries, an external DC battery via Hirose connector, or a 12V adapter, with automatic switching.",
+        image: "/products/zoom-f8/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Location sound recordists", body: "Record booms and wireless lavs with timecode on set." },
+      { title: "Sound designers", body: "Capture multitrack ambiences and effects in high resolution." },
+    ],
+    notFor:
+      "Simple one- or two-mic recording. A handy recorder such as the Zoom H1 or H5 is easier and lighter.",
+    specs: [
+      { label: "Inputs", value: "8 locking XLR/TRS combo inputs" },
+      { label: "Recording", value: "Up to 10 tracks (8 inputs + stereo mix), WAV up to 24-bit/192kHz or MP3" },
+      { label: "Mic gain", value: "+10 to +75dB, EIN -127dBu or less" },
+      { label: "Phantom power", value: "+24V/+48V on every input" },
+      { label: "Timecode", value: "BNC in/out, ±0.2ppm" },
+      { label: "Outputs", value: "2 TA3 main outs, 3.5mm sub out, ¼\" headphone out" },
+      { label: "Media", value: "2 SD/SDHC/SDXC slots, up to 512GB each" },
+      { label: "Screen", value: "2.4\" colour LCD" },
+      { label: "USB", value: "8-in/4-out audio interface" },
+      { label: "Power", value: "8 AA, external DC (Hirose) or 12V AC adapter" },
+      { label: "Size", value: "178 x 140 x 54mm" },
+      { label: "Weight", value: "960g without batteries" },
+    ],
+    specsNote:
+      "Photos: Zoom. Specifications are Zoom's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is this the F8n Pro?",
+        a: "No. This is the original F8. The F8n Pro adds 32-bit float recording and is also on our price list.",
+      },
+      {
+        q: "Can I control it from my phone?",
+        a: "Yes. The free Zoom F8 Control app for iOS gives wireless remote control and metadata entry.",
+      },
+      {
+        q: "Does it come with batteries or SD cards?",
+        a: "No. Batteries, the DC battery pack and SD cards are sold separately.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "f8",
+        name: "Zoom F8",
+        price: 1_500_000,
+        includes: ["Zoom F8", "(standard Zoom box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "m-audio-bx5-d3",
+    brand: "M-Audio",
+    name: "M-Audio BX5 D3",
+    category: "Audio",
+    tagline: "Powered 5-inch studio monitor with room control",
+    headline: "Clear, accurate sound for mixing in a small room.",
+    summary:
+      "The M-Audio BX5 D3 is a powered 5-inch studio monitor with a Kevlar woofer and a 1-inch silk-dome tweeter, each with its own amplifier for 100W in total. Acoustic Space Control helps it sound right near a wall, and a front LED helps you position it. Connect it to any audio interface by XLR or ¼\" TRS.",
+    image: "/products/m-audio-bx5-d3/main.jpg",
+    hero: "/products/m-audio-bx5-d3/hero.jpg",
+    gallery: [
+      { src: "/products/m-audio-bx5-d3/main.jpg", alt: "M-Audio BX5 D3 studio monitor" },
+      { src: "/products/m-audio-bx5-d3/g1.jpg", alt: "M-Audio BX5 D3 front view" },
+      { src: "/products/m-audio-bx5-d3/g2.jpg", alt: "M-Audio BX5 D3 rear panel" },
+    ],
+    stats: [
+      { value: "5\"", label: "Kevlar woofer" },
+      { value: "100W", label: "Bi-amped" },
+      { value: "52Hz–35kHz", label: "Response" },
+      { value: "XLR/TRS", label: "Inputs" },
+    ],
+    highlights: [
+      {
+        title: "Bi-amped design",
+        body: "Separate 60W and 40W amplifiers for the woofer and tweeter give clean, detailed sound.",
+        image: "/products/m-audio-bx5-d3/g1.jpg",
+      },
+      {
+        title: "Acoustic Space Control",
+        body: "Adjust the low end for your room so the bass stays accurate near walls.",
+        image: "/products/m-audio-bx5-d3/g2.jpg",
+      },
+      {
+        title: "Positioning LED",
+        body: "A front LED helps you aim the speakers correctly at your listening spot.",
+        image: "/products/m-audio-bx5-d3/hero.jpg",
+      },
+      {
+        title: "Flexible inputs",
+        body: "Balanced XLR and ¼\" TRS inputs connect to any audio interface or mixer.",
+        image: "/products/m-audio-bx5-d3/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Home studios", body: "Mix music in a bedroom or small room." },
+      { title: "Podcast and video editors", body: "Hear voice and music clearly while editing." },
+    ],
+    notFor:
+      "Large rooms or bass-heavy mixing. Look at a larger monitor such as the BX8 D3.",
+    specs: [
+      { label: "Woofer", value: "5\" Kevlar" },
+      { label: "Tweeter", value: "1\" silk dome" },
+      { label: "Power", value: "100W total (60W LF, 40W HF)" },
+      { label: "Frequency response", value: "52Hz–35kHz" },
+      { label: "Crossover", value: "2.5kHz" },
+      { label: "Max SPL", value: "110dB" },
+      { label: "Inputs", value: "XLR and ¼\" TRS" },
+      { label: "Port", value: "Rear" },
+      { label: "Size", value: "176 x 197 x 254mm" },
+      { label: "Weight", value: "5.6kg" },
+    ],
+    specsNote:
+      "Photos: M-Audio. Specifications are M-Audio's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is the price for one speaker or a pair?",
+        a: "Message us to confirm whether you are buying one monitor or a pair.",
+      },
+      {
+        q: "Will it work with my audio interface?",
+        a: "Yes. Use balanced XLR or ¼\" TRS cables from your interface outputs.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "bx5d3",
+        name: "M-Audio BX5 D3",
+        price: 400_000,
+        includes: ["M-Audio BX5 D3", "(standard M-Audio box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-ml60bi",
+    brand: "Godox",
+    name: "Godox ML60Bi",
+    category: "Lighting",
+    tagline: "Compact 60W bi-colour LED video light",
+    headline: "Bright, accurate light you can hold in one hand.",
+    summary:
+      "The Godox ML60Bi is a 60W bi-colour LED video light that weighs just 0.77kg. Turn a dial to set the colour from 2800K to 6500K, with CRI 96 and TLCI 97 for natural skin tones. Run it from the AC adapter or two NP-F970 batteries, control it from the Godox Light app or a 2.4G remote, and fit Bowens-mount modifiers with the optional S2 bracket.",
+    image: "/products/godox-ml60bi/main.jpg",
+    hero: "/products/godox-ml60bi/hero.jpg",
+    gallery: [
+      { src: "/products/godox-ml60bi/main.jpg", alt: "Godox ML60Bi LED light with reflector" },
+      { src: "/products/godox-ml60bi/g1.jpg", alt: "Godox ML60Bi with a softbox" },
+      { src: "/products/godox-ml60bi/g2.jpg", alt: "Godox ML60Bi kit in its carrying case" },
+    ],
+    stats: [
+      { value: "60W", label: "Max power" },
+      { value: "2800–6500K", label: "Bi-colour" },
+      { value: "96 / 97", label: "CRI / TLCI" },
+      { value: "0.77kg", label: "Light body" },
+    ],
+    highlights: [
+      {
+        title: "Small and light",
+        body: "The light body weighs 0.77kg and fits in one hand, so it is easy to carry to any shoot.",
+        image: "/products/godox-ml60bi/g1.jpg",
+      },
+      {
+        title: "Accurate colour",
+        body: "CRI 96 and TLCI 97 give natural skin tones and true colours on camera.",
+        image: "/products/godox-ml60bi/g2.jpg",
+      },
+      {
+        title: "Power anywhere",
+        body: "Use the AC adapter in the studio or two NP-F970 batteries (sold separately) on location.",
+        image: "/products/godox-ml60bi/hero.jpg",
+      },
+      {
+        title: "Silent mode and FX",
+        body: "Switch on silent mode for quiet video sets, or use 7 built-in effects like lightning, TV and fire.",
+        image: "/products/godox-ml60bi/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Video creators and YouTubers", body: "A bright key light for interviews, vlogs and product videos." },
+      { title: "Run-and-gun shooters", body: "Battery power and a small size make it easy to light on location." },
+    ],
+    notFor:
+      "Full RGB colour effects. This light is bi-colour (white light) only.",
+    specs: [
+      { label: "Power", value: "Max. 60W" },
+      { label: "Colour temperature", value: "2800K–6500K (without reflector)" },
+      { label: "Brightness", value: "About 10,100 lux at 1m (100%, with reflector)" },
+      { label: "CRI / TLCI", value: "About 96 / about 97" },
+      { label: "Dimming", value: "0–100%" },
+      { label: "Modes", value: "Colour temperature mode, FX mode" },
+      { label: "FX effects", value: "7 preset effects" },
+      { label: "Control", value: "Godox Light app, 2.4G wireless (30m), Bluetooth (30m)" },
+      { label: "Channels / groups", value: "32 / 16" },
+      { label: "Power supply", value: "AC adapter (16.8V 4.2A) or 2 NP-F970 batteries" },
+      { label: "Operating temperature", value: "-10°C to 40°C" },
+      { label: "Size", value: "145 x 88 x 88mm (without grip and reflector)" },
+      { label: "Weight", value: "0.77kg (without grip and reflector)" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it take Bowens modifiers?",
+        a: "Yes, with the optional Godox S2 bracket. The included reflector fits directly.",
+      },
+      {
+        q: "Are batteries included?",
+        a: "No. It comes with the AC adapter and battery box; NP-F970 batteries are sold separately.",
+      },
+      {
+        q: "Can I control it from my phone?",
+        a: "Yes. Use the Godox Light app, or the optional RC-A6 remote.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ml60bi",
+        name: "Godox ML60Bi",
+        price: 400_000,
+        includes: ["Godox ML60Bi", "Light body", "Grip", "Battery box BC60", "Adapter and adapter holder", "Reflector", "Lamp cover", "AC power cable (5m)", "DC power cables (1.5m and 0.2m)", "Carrying case", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "dji-rc-2",
+    brand: "DJI",
+    name: "DJI RC 2",
+    category: "Drones",
+    tagline: "Screen remote controller for DJI drones",
+    headline: "A bright built-in screen, so you can fly without your phone.",
+    summary:
+      "The DJI RC 2 is a remote controller with a 5.5-inch full HD screen that is bright enough for outdoor flying. Four antennas give a strong, stable video link, and it runs the DJI Fly app with no phone needed. It works with the DJI Mini 4 Pro, Air 3, Air 3S and Neo.",
+    image: "/products/dji-rc-2/main.jpg",
+    hero: "/products/dji-rc-2/hero.jpg",
+    gallery: [
+      { src: "/products/dji-rc-2/main.jpg", alt: "DJI RC 2 remote controller front view" },
+      { src: "/products/dji-rc-2/g1.jpg", alt: "DJI RC 2 remote controller with antennas up" },
+      { src: "/products/dji-rc-2/g2.jpg", alt: "Pilot flying with the DJI RC 2" },
+    ],
+    stats: [
+      { value: "5.5\"", label: "FHD screen" },
+      { value: "700 nits", label: "Brightness" },
+      { value: "3h", label: "Battery life" },
+      { value: "420g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Bright built-in screen",
+        body: "A 5.5-inch 1080p screen at 700 nits stays easy to see in daylight.",
+        image: "/products/dji-rc-2/g1.jpg",
+      },
+      {
+        title: "Strong video link",
+        body: "Four antennas (2T4R) keep the signal stable on 2.4, 5.1 and 5.8GHz.",
+        image: "/products/dji-rc-2/g2.jpg",
+      },
+      {
+        title: "No phone needed",
+        body: "The DJI Fly app runs on the controller, so calls and notifications never interrupt a flight.",
+        image: "/products/dji-rc-2/hero.jpg",
+      },
+      {
+        title: "Storage built in",
+        body: "32GB internal storage plus a microSD slot for saving footage on the controller.",
+        image: "/products/dji-rc-2/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "DJI Mini 4 Pro, Air 3 and Air 3S pilots", body: "A replacement or upgrade from a phone-based controller." },
+      { title: "Professionals on location", body: "Fast to set up and readable in sunlight." },
+    ],
+    notFor:
+      "Older DJI drones like the Mini 3 or Mavic 3. Check that your drone is supported before buying.",
+    specs: [
+      { label: "Screen", value: "5.5\" 1920x1080, 60fps, 700 nits, touchscreen" },
+      { label: "Antennas", value: "4 antennas, 2T4R" },
+      { label: "Frequency", value: "2.4GHz, 5.1GHz, 5.8GHz" },
+      { label: "Wi-Fi / Bluetooth", value: "802.11 a/b/g/n/ac/ax / Bluetooth 5.2" },
+      { label: "Battery", value: "Li-ion 22.32Wh (3.6V, 3100mAh x 2)" },
+      { label: "Charging", value: "9V/3A fast charging, about 1.5 hours" },
+      { label: "Operating time", value: "Up to 3 hours" },
+      { label: "Storage", value: "32GB internal plus microSD (UHS-I U3)" },
+      { label: "GNSS", value: "GPS + BeiDou + Galileo" },
+      { label: "Operating temperature", value: "-10°C to 40°C" },
+      { label: "Size", value: "168.4 x 132.5 x 46.2mm (without sticks)" },
+      { label: "Weight", value: "About 420g" },
+      { label: "Supported drones", value: "DJI Mini 4 Pro, Air 3, Air 3S, Neo" },
+    ],
+    specsNote:
+      "Photos: DJI. Specifications are DJI's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which drones does it work with?",
+        a: "DJI Mini 4 Pro, DJI Air 3, DJI Air 3S and DJI Neo. Message us if you are unsure about your drone.",
+      },
+      {
+        q: "Do I need my phone to fly?",
+        a: "No. The DJI Fly app is built into the controller.",
+      },
+      {
+        q: "Does it work with the DJI Mini 5 Pro?",
+        a: "The Mini 5 Pro ships with the RC 2, but DJI's RC 2 spec page does not list it. Message us to confirm before you buy a spare.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "rc2",
+        name: "DJI RC 2",
+        price: 700_000,
+        includes: ["DJI RC 2", "(standard DJI box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "rode-blimp",
+    brand: "Rode",
+    name: "Rode Blimp",
+    category: "Audio",
+    tagline: "Windshield and shock mount for shotgun mics",
+    headline: "Cuts wind and handling noise for clean outdoor sound.",
+    summary:
+      "The Rode Blimp is a windshield and suspension system for shotgun microphones up to 325mm long, including Rode and other brands. A Rycote Lyre suspension isolates the mic from handling noise, and the included Dead Wombat furry cover cuts strong wind. A Mogami cable runs inside the handle, and the 3/8\" thread fits any standard boom pole.",
+    image: "/products/rode-blimp/main.jpg",
+    hero: "/products/rode-blimp/hero.jpg",
+    gallery: [
+      { src: "/products/rode-blimp/main.jpg", alt: "Rode Blimp windshield and shock mount system" },
+      { src: "/products/rode-blimp/g1.jpg", alt: "Close-up of the Rode Blimp mesh" },
+      { src: "/products/rode-blimp/g2.jpg", alt: "Rode Blimp with handle" },
+    ],
+    stats: [
+      { value: "325mm", label: "Max mic length" },
+      { value: "Rycote", label: "Lyre suspension" },
+      { value: "Mogami", label: "Internal cable" },
+      { value: "10 years", label: "Warranty" },
+    ],
+    highlights: [
+      {
+        title: "Fits most shotguns",
+        body: "Works with Rode and third-party shotgun mics up to 325mm long.",
+        image: "/products/rode-blimp/g1.jpg",
+      },
+      {
+        title: "Quiet suspension",
+        body: "Rycote Lyre mounts isolate the microphone from handling and boom noise.",
+        image: "/products/rode-blimp/g2.jpg",
+      },
+      {
+        title: "Strong wind protection",
+        body: "The included Dead Wombat furry cover handles strong outdoor wind.",
+        image: "/products/rode-blimp/hero.jpg",
+      },
+      {
+        title: "Boom ready",
+        body: "A light, comfortable handle with a 3/8\" thread for any standard boom pole.",
+        image: "/products/rode-blimp/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Location sound recordists", body: "Boom a shotgun mic outdoors without wind noise." },
+      { title: "Filmmakers", body: "Clean dialogue on outdoor shoots." },
+    ],
+    notFor:
+      "Short on-camera mics. A smaller foam or furry windshield is enough for those.",
+    specs: [
+      { label: "Mic length", value: "Shotgun mics up to 325mm" },
+      { label: "Suspension", value: "Rycote Lyre" },
+      { label: "Cable", value: "Mogami cable in the handle" },
+      { label: "Mount", value: "3/8\" thread for standard boom poles" },
+      { label: "Optional", value: "Universal Blimp Mount" },
+      { label: "Warranty", value: "10 years (no registration required)" },
+    ],
+    specsNote:
+      "Photos: Rode. Specifications are Rode's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is a microphone included?",
+        a: "No. The Blimp is the windshield and mount only.",
+      },
+      {
+        q: "Will it fit my microphone?",
+        a: "It fits most shotgun mics up to 325mm long. Message us with your mic model to confirm.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "blimp",
+        name: "Rode Blimp",
+        price: 400_000,
+        includes: ["Rode Blimp", "Blimp windshield with handle", "Dead Wombat furry windshield", "Brush", "Cable", "(standard Rode box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "aputure-ls-300d-ii",
+    brand: "Aputure",
+    name: "Aputure LS 300d II",
+    category: "Lighting",
+    tagline: "300W daylight LED with Bowens mount",
+    headline: "Big, punchy daylight for film sets and studios.",
+    summary:
+      "The Aputure LS 300d II is a 300W daylight LED point-source light, about 20% brighter than the original 300d. It reaches 80,000 lux at 1m with the Fresnel 2X in spot, has CRI and TLCI of 96 or more, and takes any Bowens-mount modifier. Control it from the 2.4GHz remote, DMX512 or the Sidus Link app, and run it from AC or V-mount batteries.",
+    image: "/products/aputure-ls-300d-ii/main.jpg",
+    hero: "/products/aputure-ls-300d-ii/hero.jpg",
+    gallery: [
+      { src: "/products/aputure-ls-300d-ii/main.jpg", alt: "Aputure LS 300d II LED light with reflector" },
+      { src: "/products/aputure-ls-300d-ii/g1.jpg", alt: "Aputure LS 300d II kit with case, control box and accessories" },
+      { src: "/products/aputure-ls-300d-ii/g2.jpg", alt: "Aputure LS 300d II lighting a smoky set" },
+    ],
+    stats: [
+      { value: "300W", label: "LED output" },
+      { value: "5600K", label: "Daylight" },
+      { value: "96+", label: "CRI / TLCI" },
+      { value: "80,000 lux", label: "@1m, Fresnel spot" },
+    ],
+    highlights: [
+      {
+        title: "Serious output",
+        body: "Up to 80,000 lux at 1m with the Fresnel 2X in spot, and 45,000 lux with the Hyper Reflector.",
+        image: "/products/aputure-ls-300d-ii/g1.jpg",
+      },
+      {
+        title: "Accurate daylight",
+        body: "5600K with CRI and TLCI of 96 or more for true skin tones on camera.",
+        image: "/products/aputure-ls-300d-ii/g2.jpg",
+      },
+      {
+        title: "Bowens mount",
+        body: "Fit softboxes, lanterns, Fresnels and other Bowens-mount modifiers.",
+        image: "/products/aputure-ls-300d-ii/hero.jpg",
+      },
+      {
+        title: "Full control",
+        body: "2.4GHz remote (up to 100m), DMX512 and the Sidus Link app over Bluetooth, with 4 dimming curves.",
+        image: "/products/aputure-ls-300d-ii/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Filmmakers and production crews", body: "A main key light for interviews, scenes and commercials." },
+      { title: "Photo and video studios", body: "Strong continuous light that works with your Bowens modifiers." },
+    ],
+    notFor:
+      "Colour effects or bi-colour work. This light is daylight (5600K) only.",
+    specs: [
+      { label: "Power", value: "300W LED (350W max consumption)" },
+      { label: "Colour temperature", value: "5600K ±200K" },
+      { label: "CRI / TLCI / CQS", value: "≥96 / ≥96 / ≥95" },
+      { label: "Output (bare bulb)", value: "11,000 lux at 1m" },
+      { label: "Output (Hyper Reflector)", value: "45,000 lux at 1m" },
+      { label: "Output (Fresnel 2X spot)", value: "80,000 lux at 1m" },
+      { label: "Dimming", value: "0–100%, 4 curves (linear, log, exp, S-curve)" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Control", value: "2.4GHz remote (100m), DMX512, Sidus Link app (Bluetooth)" },
+      { label: "Power input", value: "AC 100–240V or 14.4/14.8V battery (12–16.8V)" },
+      { label: "Cooling", value: "Active (silent control box)" },
+      { label: "Weight", value: "Head with yoke 3.2kg; control box 2.04kg" },
+      { label: "Head size", value: "29.84 x 21.56 x 34.45cm" },
+    ],
+    specsNote:
+      "Photos: Aputure. Specifications are Aputure's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it take Bowens modifiers?",
+        a: "Yes. It has a Bowens mount and comes with the Hyper Reflector.",
+      },
+      {
+        q: "Can it run on batteries?",
+        a: "Yes, from 14.4/14.8V V-mount or Gold-mount batteries (sold separately) through the control box.",
+      },
+      {
+        q: "Is it bi-colour?",
+        a: "No. It is a 5600K daylight light.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ls300dii",
+        name: "Aputure LS 300d II",
+        price: 1_400_000,
+        includes: ["Aputure LS 300d II", "Light head with yoke", "Control box", "Hyper Reflector", "Remote control", "Power and head cables", "Lightning Clamp", "Carrying case", "(standard Aputure box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "boya-by-mm1",
+    brand: "Boya",
+    name: "Boya BY-MM1",
+    category: "Audio",
+    tagline: "Compact on-camera mic for phones and cameras",
+    headline: "Cleaner sound than your built-in mic, in a pocket-sized body.",
+    summary:
+      "The Boya BY-MM1 is a small cardioid condenser mic that plugs straight into a smartphone, DSLR, camcorder or PC. It needs no battery, has a rugged metal body and comes with a furry windshield for outdoor recording. At 86g it is easy to keep on a vlogging rig all day.",
+    image: "/products/boya-by-mm1/main.jpg",
+    hero: "/products/boya-by-mm1/hero.jpg",
+    gallery: [
+      { src: "/products/boya-by-mm1/main.jpg", alt: "Boya BY-MM1 microphone in its shock mount" },
+      { src: "/products/boya-by-mm1/g1.jpg", alt: "Boya BY-MM1 microphone" },
+      { src: "/products/boya-by-mm1/g2.jpg", alt: "Boya BY-MM1 on a smartphone vlogging rig" },
+    ],
+    stats: [
+      { value: "Cardioid", label: "Pickup" },
+      { value: "35Hz–18kHz", label: "Frequency" },
+      { value: "No battery", label: "Plug-in power" },
+      { value: "86g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Works with most devices",
+        body: "A 3.5mm TRS/TRRS connection lets it plug into phones, cameras, camcorders and computers.",
+        image: "/products/boya-by-mm1/g1.jpg",
+      },
+      {
+        title: "No battery needed",
+        body: "It runs on plug-in power from your device, so there is nothing to charge.",
+        image: "/products/boya-by-mm1/g2.jpg",
+      },
+      {
+        title: "Built tough",
+        body: "A metal body that handles everyday vlogging and travel.",
+        image: "/products/boya-by-mm1/hero.jpg",
+      },
+      {
+        title: "Wind protection",
+        body: "The included furry windshield cuts wind noise outdoors.",
+        image: "/products/boya-by-mm1/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Vloggers and content creators", body: "A quick upgrade over the built-in mic on a phone or camera." },
+      { title: "Beginners on a budget", body: "Better sound for a small price." },
+    ],
+    notFor:
+      "Long-distance or film-set recording. A shotgun mic on a boom is better there.",
+    specs: [
+      { label: "Type", value: "Electret condenser" },
+      { label: "Polar pattern", value: "Cardioid" },
+      { label: "Frequency response", value: "35Hz–18kHz" },
+      { label: "Sensitivity", value: "-42dB" },
+      { label: "Signal-to-noise ratio", value: "76dB" },
+      { label: "Output", value: "3.5mm TRS / TRRS" },
+      { label: "Power", value: "Plug-in power (no battery)" },
+      { label: "Size", value: "22 x 81mm" },
+      { label: "Weight", value: "86g" },
+    ],
+    specsNote:
+      "Photos: Boya. Specifications are Boya's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it work with my phone?",
+        a: "Yes. It connects over 3.5mm TRS/TRRS; check if your phone needs a USB-C or Lightning adapter.",
+      },
+      {
+        q: "Does it need a battery?",
+        a: "No. It takes power from the device it is plugged into.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "bymm1",
+        name: "Boya BY-MM1",
+        price: 35_000,
+        includes: ["Boya BY-MM1", "BY-MM1 microphone", "Shock mount", "Furry windshield", "3.5mm cable", "(standard Boya box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-sl60w",
+    brand: "Godox",
+    name: "Godox SL60W",
+    category: "Lighting",
+    tagline: "60W daylight LED video light with Bowens mount",
+    headline: "Clean, steady daylight for interviews, product shots and small studios.",
+    summary:
+      "The Godox SL60W is a compact 60W daylight LED video light. It gives 5600K light with CRI above 95 and TLCI above 90, so skin tones look natural on camera. Brightness dims from 10% to 100% on the large LCD panel or from the optional RC-A5 remote, and the Bowens mount takes softboxes and other modifiers.",
+    image: "/products/godox-sl60w/main.jpg",
+    hero: "/products/godox-sl60w/hero.jpg",
+    gallery: [
+      { src: "/products/godox-sl60w/main.jpg", alt: "Godox SL60W LED video light with reflector" },
+      { src: "/products/godox-sl60w/g1.jpg", alt: "Back of the Godox SL60W showing the LCD panel and control dial" },
+      { src: "/products/godox-sl60w/g2.jpg", alt: "Godox SL60W LCD panel with the optional RC-A5 remote" },
+    ],
+    stats: [
+      { value: "60W", label: "LED output" },
+      { value: "5600K", label: "Daylight" },
+      { value: "CRI 95+", label: "Colour accuracy" },
+      { value: "4,100 lux", label: "@1m, 100%" },
+    ],
+    highlights: [
+      {
+        title: "Accurate colour",
+        body: "CRI above 95, R9 of 90 and TLCI above 90 for natural skin tones.",
+        image: "/products/godox-sl60w/g1.jpg",
+      },
+      {
+        title: "Easy control",
+        body: "A large LCD panel, a dial, and settings that are saved when you switch off.",
+        image: "/products/godox-sl60w/g2.jpg",
+      },
+      {
+        title: "Bowens mount",
+        body: "Use softboxes, beauty dishes and other Bowens-mount modifiers.",
+        image: "/products/godox-sl60w/hero.jpg",
+      },
+      {
+        title: "Optional remote",
+        body: "Adjust brightness with the RC-A5 remote over 433MHz (16 channels, 6 groups), sold separately.",
+        image: "/products/godox-sl60w/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "YouTubers and content creators", body: "A main or fill light for talking-head videos and product shots." },
+      { title: "Small studios and event shooters", body: "Steady light for interviews, photojournalism and weddings." },
+    ],
+    notFor:
+      "Bi-colour or RGB work. This light is daylight (5600K) only and needs mains power.",
+    specs: [
+      { label: "Power", value: "60W LED" },
+      { label: "Colour temperature", value: "5600K ±300K" },
+      { label: "CRI / R9 / TLCI", value: "Above 95 / 90 / above 90" },
+      { label: "Illuminance", value: "4,100 lux at 1m (100%)" },
+      { label: "Luminous flux", value: "4,500" },
+      { label: "Brightness range", value: "10–100%" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Wireless", value: "433MHz, 16 channels, 6 groups (A–F), with optional RC-A5 remote" },
+      { label: "Power input", value: "AC 100–240V, 50/60Hz" },
+      { label: "Cooling", value: "Heatsink and built-in fan, with temperature protection" },
+      { label: "Operating temperature", value: "-10°C to 50°C" },
+      { label: "Size", value: "23 x 24 x 14cm (without lamp cover)" },
+      { label: "Weight", value: "About 1.61kg" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it take Bowens modifiers?",
+        a: "Yes. It has a Bowens mount and comes with a standard reflector.",
+      },
+      {
+        q: "Is the remote included?",
+        a: "No. The RC-A5 remote is optional and sold separately.",
+      },
+      {
+        q: "Can it run on batteries?",
+        a: "No. It runs on AC mains power (100–240V).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "sl60w",
+        name: "Godox SL60W",
+        price: 190_000,
+        includes: ["Godox SL60W", "SL60W video light", "Reflector", "Lamp cover", "Power cord", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-sl200-iii",
+    brand: "Godox",
+    name: "Godox SL200 III",
+    category: "Lighting",
+    tagline: "215W daylight LED with app control and Bowens mount",
+    headline: "Strong, accurate daylight you can control from your phone.",
+    summary:
+      "The Godox SL200 III is a 215W daylight LED video light for studios, live streaming and broadcast. It reaches 95,600 lux at 1m with the included reflector, has CRI 96 and TLCI 97, and dims smoothly from 0% to 100%. Control it on the light, with the 2.4GHz RC-A6 remote or with the Godox Light app over Bluetooth.",
+    image: "/products/godox-sl200-iii/main.jpg",
+    hero: "/products/godox-sl200-iii/hero.jpg",
+    gallery: [
+      { src: "/products/godox-sl200-iii/main.jpg", alt: "Godox SL200 III LED video light with reflector" },
+      { src: "/products/godox-sl200-iii/g1.jpg", alt: "Controlling a Godox SL III light from the Godox Light app" },
+      { src: "/products/godox-sl200-iii/g2.jpg", alt: "Godox SL200 III LED video light" },
+    ],
+    stats: [
+      { value: "215W", label: "Max output" },
+      { value: "5600K", label: "Daylight" },
+      { value: "96 / 97", label: "CRI / TLCI" },
+      { value: "95,600 lux", label: "@1m, reflector" },
+    ],
+    highlights: [
+      {
+        title: "Bright output",
+        body: "95,600 lux at 1m with the included reflector, with stepless 0–100% dimming.",
+        image: "/products/godox-sl200-iii/g1.jpg",
+      },
+      {
+        title: "True colour",
+        body: "CRI 96 and TLCI 97 for faithful colours and less colour correction.",
+        image: "/products/godox-sl200-iii/g2.jpg",
+      },
+      {
+        title: "App and remote control",
+        body: "Godox Light app over Bluetooth (about 30m) and 2.4GHz control (about 50m), with 32 channels and 16 groups.",
+        image: "/products/godox-sl200-iii/hero.jpg",
+      },
+      {
+        title: "Built for sets",
+        body: "Built-in FX effects, a silent mode for sound-sensitive shoots and a rotating U-shaped yoke.",
+        image: "/products/godox-sl200-iii/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Studios and production crews", body: "A key light for interviews, product shoots and short films." },
+      { title: "Live streamers and broadcasters", body: "Steady, flicker-free daylight you can adjust from your phone." },
+    ],
+    notFor:
+      "Bi-colour work. This version is 5600K daylight only (the SL200 III Bi is the bi-colour model).",
+    specs: [
+      { label: "Power", value: "Max. 215W" },
+      { label: "Colour temperature", value: "5600K ±200K" },
+      { label: "CRI / TLCI", value: "About 96 / about 97" },
+      { label: "Illuminance", value: "95,600 lux at 1m, 5600K, with reflector" },
+      { label: "Brightness range", value: "0–100%" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Control", value: "On-light, 2.4GHz (about 50m), Bluetooth app (about 30m)" },
+      { label: "Channels / groups / IDs", value: "32 / 16 / 99" },
+      { label: "Power input", value: "AC 100–240V, 50/60Hz" },
+      { label: "Operating temperature", value: "-10°C to 40°C" },
+      { label: "Size", value: "160 x 200 x 367mm (without reflector)" },
+      { label: "Weight", value: "About 3kg" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it take Bowens modifiers?",
+        a: "Yes. It has a Bowens mount and comes with an LED reflector.",
+      },
+      {
+        q: "Can I control it from my phone?",
+        a: "Yes, with the Godox Light app over Bluetooth, up to about 30m away.",
+      },
+      {
+        q: "Is it bi-colour?",
+        a: "No. This is the 5600K daylight version. The SL200 III Bi covers 2800K–6500K.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "sl200iii",
+        name: "Godox SL200 III",
+        price: 550_000,
+        includes: ["Godox SL200 III", "SL200 III light body", "LED reflector (Bowens mount)", "Protection cover", "Power cable", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-sl60ii",
+    brand: "Godox",
+    name: "Godox SL60II (D / Bi)",
+    category: "Lighting",
+    tagline: "Compact 70W–75W LED video light with Bowens mount and app control",
+    headline: "Bright, quiet light for interviews, product videos and small studios.",
+    summary:
+      "The Godox SL60II comes in two versions. The SL60IID is a 70W daylight light (5600K) that gives 18,600 lux at 1m. The SL60IIBi is a 75W bi-colour light (2800K–6500K) that gives 25,100 lux at 1m. Both have CRI 96+ and TLCI 97+, dim from 0 to 100%, run quieter than the first SL60, and take any Bowens-mount modifier. You can control them from the light itself, over 2.4GHz wireless, or from the Godox Light app over Bluetooth.",
+    image: "/products/godox-sl60ii/main.jpg",
+    hero: "/products/godox-sl60ii/hero.jpg",
+    gallery: [
+      { src: "/products/godox-sl60ii/main.jpg", alt: "Carrying the Godox SL60IID LED video light by its handle" },
+      { src: "/products/godox-sl60ii/g1.jpg", alt: "Back panel of the Godox SL60II with its control screen" },
+      { src: "/products/godox-sl60ii/g2.jpg", alt: "What comes in the box with the Godox SL60IID and SL60IIBi" },
+    ],
+    stats: [
+      { value: "70W / 75W", label: "D / Bi power" },
+      { value: "CRI 96+", label: "Colour accuracy" },
+      { value: "25,100 lux", label: "Bi @1m" },
+      { value: "1.43kg", label: "SL60IID weight" },
+    ],
+    highlights: [
+      {
+        title: "Two versions",
+        body: "SL60IID for daylight brightness; SL60IIBi for adjustable 2800K–6500K colour.",
+        image: "/products/godox-sl60ii/g1.jpg",
+      },
+      {
+        title: "Accurate colour",
+        body: "CRI 96 or higher and TLCI 97 or higher for natural skin tones.",
+        image: "/products/godox-sl60ii/g2.jpg",
+      },
+      {
+        title: "App and wireless control",
+        body: "Use the light body, Godox 2.4GHz wireless (32 channels, 16 groups) or the Godox Light app over Bluetooth.",
+        image: "/products/godox-sl60ii/hero.jpg",
+      },
+      {
+        title: "FX effects and Bowens mount",
+        body: "8 effects on the D and 11 on the Bi, such as TV, storm and broken bulb. Takes softboxes, lanterns and other Bowens modifiers.",
+        image: "/products/godox-sl60ii/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "YouTubers and content creators", body: "A main or fill light for talking-head videos and product shots." },
+      { title: "Small studios", body: "Quiet, compact light for interviews and portraits." },
+    ],
+    notFor:
+      "Battery-powered shoots. The SL60II runs on AC mains power only.",
+    specs: [
+      { label: "Versions", value: "SL60IID (daylight) ₦200,000; SL60IIBi (bi-colour) ₦280,000" },
+      { label: "Power", value: "SL60IID: max 70W; SL60IIBi: max 75W" },
+      { label: "Colour temperature", value: "SL60IID: 5600K ±200K; SL60IIBi: 2800K–6500K" },
+      { label: "Illuminance", value: "SL60IID: 18,600 lux; SL60IIBi: 25,100 lux (1m, standard reflector)" },
+      { label: "CRI / TLCI", value: "96 or higher / 97 or higher" },
+      { label: "Brightness range", value: "0–100%" },
+      { label: "FX effects", value: "SL60IID: 8; SL60IIBi: 11" },
+      { label: "Control", value: "Light body, 2.4GHz wireless (about 30m) and Bluetooth app (about 30m)" },
+      { label: "Wireless", value: "32 channels, 16 groups, ID 1–99" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Power input", value: "AC 100–240V, 50/60Hz" },
+      { label: "Operating temperature", value: "-10°C to 40°C" },
+      { label: "Size", value: "140 x 236 x 215mm (unfolded, without reflector)" },
+      { label: "Weight", value: "SL60IID about 1.43kg; SL60IIBi about 1.5kg" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is the difference between the D and Bi?",
+        a: "The SL60IID is daylight only (5600K) and is the cheaper option. The SL60IIBi lets you change the colour from warm 2800K to cool 6500K and has 3 extra effects.",
+      },
+      {
+        q: "Can I control it from my phone?",
+        a: "Yes. Use the Godox Light app over Bluetooth, up to about 30m away.",
+      },
+      {
+        q: "Does it take Bowens modifiers?",
+        a: "Yes. It has a Bowens mount and comes with a reflector.",
+      },
+      {
+        q: "Can it run on batteries?",
+        a: "No. It runs on AC mains power (100–240V).",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "sl60ii",
+        name: "Godox SL60II (D / Bi)",
+        price: 200_000,
+        includes: ["Godox SL60II (D / Bi)", "SL60II light body", "LED Bowens-mount reflector", "Power cord", "Protective cover", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-xpro",
+    brand: "Godox",
+    name: "Godox XPro TTL Wireless Flash Trigger",
+    category: "Lighting",
+    tagline: "TTL wireless flash trigger for the Godox X system",
+    headline: "Control Godox flashes off-camera from one big, clear screen.",
+    summary:
+      "The Godox XPro is a TTL wireless flash trigger that sits on your camera's hot shoe. It controls Godox X-system flashes over 2.4GHz up to about 100m, with 32 channels and 16 groups. It supports TTL, high-speed sync up to 1/8000s and second-curtain sync. The large backlit screen shows the settings for each group, and firmware updates over USB Type-C. It runs on 2 AA batteries.",
+    image: "/products/godox-xpro/main.jpg",
+    hero: "/products/godox-xpro/hero.jpg",
+    gallery: [
+      { src: "/products/godox-xpro/main.jpg", alt: "Godox XPro-C TTL wireless flash trigger" },
+      { src: "/products/godox-xpro/g1.jpg", alt: "Godox XPro screens showing multi-shoot and wireless ID settings" },
+      { src: "/products/godox-xpro/g2.jpg", alt: "Godox XPro-C compatible flash and camera chart" },
+    ],
+    stats: [
+      { value: "100m", label: "Wireless range" },
+      { value: "16", label: "Groups" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "2x AA", label: "Batteries" },
+    ],
+    highlights: [
+      {
+        title: "TTL and HSS",
+        body: "Automatic TTL exposure and high-speed sync up to 1/8000s.",
+        image: "/products/godox-xpro/g1.jpg",
+      },
+      {
+        title: "Large clear screen",
+        body: "A big backlit LCD shows the settings for each group at a glance.",
+        image: "/products/godox-xpro/g2.jpg",
+      },
+      {
+        title: "Godox X system",
+        body: "Controls Godox speedlites, AD-series outdoor flashes and studio flashes with built-in X receivers.",
+        image: "/products/godox-xpro/hero.jpg",
+      },
+      {
+        title: "Handy extras",
+        body: "Flash exposure compensation (±3 stops), FEL, modelling lamp, focus assist, TCM and memory function.",
+        image: "/products/godox-xpro/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and event photographers", body: "Fire off-camera Godox flashes reliably at a distance." },
+      { title: "Portrait and studio shooters", body: "Set the power of each light from the camera position." },
+    ],
+    notFor:
+      "Non-Godox flashes. It only fires Godox X-system lights (or older Godox lights with a receiver).",
+    specs: [
+      { label: "Versions", value: "XPro-C (Canon), XPro-N (Nikon), XPro-S (Sony), XPro-F (Fujifilm), XPro-O (Olympus/Panasonic), XPro-P (Pentax). Tell us your camera when ordering." },
+      { label: "TTL", value: "Yes (for example Canon E-TTL II on the XPro-C)" },
+      { label: "High-speed sync", value: "Up to 1/8000s" },
+      { label: "Wireless", value: "2.4GHz, about 0–100m range" },
+      { label: "Channels / groups", value: "32 channels, 16 groups, wireless ID 01–99" },
+      { label: "Flash compensation", value: "±3 stops in 1/3 steps" },
+      { label: "Other features", value: "Second-curtain sync, FEL, focus assist, modelling lamp, beeper, zoom setting, TCM, memory function" },
+      { label: "Wireless shutter release", value: "Yes, through the 2.5mm sync jack" },
+      { label: "Firmware update", value: "USB Type-C" },
+      { label: "Power", value: "2 x AA batteries" },
+      { label: "Size", value: "90 x 58 x 50mm" },
+      { label: "Weight", value: "About 80g" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which flashes does it work with?",
+        a: "Godox X-system flashes with built-in receivers, such as the AD600, AD200, V860II, V850II, TT685, TT600 and TT350. Older Godox lights like the AD360 or SK series need an XTR-16 receiver, and fire in manual only.",
+      },
+      {
+        q: "Do I need the right version for my camera?",
+        a: "Yes. TTL works only with the matching version, such as XPro-C for Canon or XPro-N for Nikon.",
+      },
+      {
+        q: "What batteries does it use?",
+        a: "2 AA batteries.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "xpro",
+        name: "Godox XPro TTL Wireless Flash Trigger",
+        price: 100_000,
+        includes: ["Godox XPro TTL Wireless Flash Trigger", "XPro trigger", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-xpro-ii",
+    brand: "Godox",
+    name: "Godox XPro II TTL Wireless Flash Trigger",
+    category: "Lighting",
+    tagline: "Upgraded TTL flash trigger with Bluetooth app control",
+    headline: "Control your Godox flashes from the camera or from your phone.",
+    summary:
+      "The Godox XPro II is the upgraded version of the XPro trigger. It sits on your camera's hot shoe and controls Godox X-system flashes over 2.4GHz up to about 100m, with 32 channels and up to 16 groups. It supports TTL, high-speed sync up to 1/8000s and second-curtain sync. New on the XPro II: Bluetooth for the Godox Flash app, a quick-release lock, and a scan function that finds a free channel and ID for you. It runs on 2 AA batteries.",
+    image: "/products/godox-xpro-ii/main.jpg",
+    hero: "/products/godox-xpro-ii/hero.jpg",
+    gallery: [
+      { src: "/products/godox-xpro-ii/main.jpg", alt: "Godox XPro II-C flash trigger mounted on a Canon camera" },
+      { src: "/products/godox-xpro-ii/g1.jpg", alt: "Close-up of the Godox XPro II screen showing manual power and zoom" },
+      { src: "/products/godox-xpro-ii/g2.jpg", alt: "Holding the Godox XPro II trigger with HSS and TTL" },
+    ],
+    stats: [
+      { value: "100m", label: "Wireless range" },
+      { value: "16", label: "Groups" },
+      { value: "1/8000s", label: "High-speed sync" },
+      { value: "Bluetooth", label: "App control" },
+    ],
+    highlights: [
+      {
+        title: "TTL and HSS",
+        body: "Automatic TTL exposure and high-speed sync up to 1/8000s, plus manual and multi (stroboscopic) flash.",
+        image: "/products/godox-xpro-ii/g1.jpg",
+      },
+      {
+        title: "Phone app control",
+        body: "Adjust each light from the Godox Flash app on iPhone, Android or a tablet over Bluetooth.",
+        image: "/products/godox-xpro-ii/g2.jpg",
+      },
+      {
+        title: "Quick-release lock",
+        body: "Push to lock it onto the hot shoe, and press to release it.",
+        image: "/products/godox-xpro-ii/hero.jpg",
+      },
+      {
+        title: "Channel scan",
+        body: "Finds a free channel and wireless ID automatically on busy shoots, such as weddings with other photographers.",
+        image: "/products/godox-xpro-ii/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and event photographers", body: "Fire off-camera Godox flashes reliably at a distance." },
+      { title: "Portrait and studio shooters", body: "Set every light from the camera position or from your phone." },
+    ],
+    notFor:
+      "Non-Godox flashes. It only fires Godox X-system lights (or older Godox lights with a receiver).",
+    specs: [
+      { label: "Versions", value: "XPro II-C (Canon), XPro II-N (Nikon), XPro II-S (Sony), XPro II-F (Fujifilm), XPro II-O (Olympus/Panasonic), XPro II-L (Leica). Tell us your camera when ordering." },
+      { label: "Flash modes", value: "TTL, manual, multi (stroboscopic)" },
+      { label: "High-speed sync", value: "Up to 1/8000s (set on camera for Fujifilm)" },
+      { label: "Second-curtain sync", value: "Yes" },
+      { label: "Flash compensation", value: "±3 stops in 1/3-stop steps" },
+      { label: "Wireless", value: "2.4GHz, about 0–100m range" },
+      { label: "Channels / groups", value: "32 channels; 5 or 16 groups; wireless ID 01–99" },
+      { label: "App", value: "Godox Flash app over Bluetooth" },
+      { label: "Other", value: "FEL, focus assist, modelling lamp, zoom (24–200mm), TCM, memory function" },
+      { label: "Firmware", value: "Updates over USB Type-C" },
+      { label: "Power", value: "2x AA batteries" },
+      { label: "Size", value: "95 x 62 x 49mm" },
+      { label: "Weight", value: "93g" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is new compared to the original XPro?",
+        a: "Bluetooth for the Godox Flash app, a quick-release lock and an automatic channel and ID scan.",
+      },
+      {
+        q: "Which flashes does it work with?",
+        a: "Godox X-system flashes with a built-in receiver, such as the AD200Pro, AD600, V860III, TT685II and SL/ML lights with 2.4GHz control.",
+      },
+      {
+        q: "Do I need the right version for my camera?",
+        a: "Yes. TTL works only with the matching version, such as XPro II-C for Canon or XPro II-S for Sony.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "xpro-ii",
+        name: "Godox XPro II TTL Wireless Flash Trigger",
+        price: 150_000,
+        includes: ["Godox XPro II TTL Wireless Flash Trigger", "XPro II trigger", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-x3-pro",
+    brand: "Godox",
+    name: "Godox X3 Pro TTL Wireless Flash Trigger",
+    category: "Lighting",
+    tagline: "Compact touchscreen TTL flash trigger with a built-in battery",
+    headline: "A small touchscreen trigger that shows four light groups at once.",
+    summary:
+      "The Godox X3 Pro is a compact TTL flash trigger with a 2.4-inch touchscreen. The screen shows four lighting groups at a time, and it controls up to 16 groups on 32 channels over the Godox 2.4GHz X system, up to about 100m. It has a built-in rechargeable battery that charges over USB-C in about 2 hours and lasts about 35 days on standby. You can also control it from the Godox Flash app over Bluetooth.",
+    image: "/products/godox-x3-pro/main.jpg",
+    hero: "/products/godox-x3-pro/hero.jpg",
+    gallery: [
+      { src: "/products/godox-x3-pro/main.jpg", alt: "Godox X3 Pro touchscreen flash trigger on a camera" },
+      { src: "/products/godox-x3-pro/g1.jpg", alt: "Godox X3 Pro on a camera with Godox studio lights behind" },
+      { src: "/products/godox-x3-pro/g2.jpg", alt: "What comes in the box with the Godox X3 Pro" },
+    ],
+    stats: [
+      { value: "2.4\"", label: "Touchscreen" },
+      { value: "16", label: "Groups" },
+      { value: "≈2h", label: "USB-C charge" },
+      { value: "103g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Touchscreen control",
+        body: "See four groups at once, change all groups together or fine-tune one light at a time.",
+        image: "/products/godox-x3-pro/g1.jpg",
+      },
+      {
+        title: "Built-in battery",
+        body: "3.87V 2930mAh lithium battery. No AA batteries needed, about 35 days standby.",
+        image: "/products/godox-x3-pro/g2.jpg",
+      },
+      {
+        title: "Pro shooting modes",
+        body: "One-Shoot, All-Shoot for teams, and L-858 mode for the Sekonic L-858 light meter.",
+        image: "/products/godox-x3-pro/hero.jpg",
+      },
+      {
+        title: "App and shutter control",
+        body: "Use the Godox Flash app over Bluetooth. With an optional XR receiver it can also fire the camera for time-lapse and long exposures.",
+        image: "/products/godox-x3-pro/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and portrait photographers", body: "A light, pocket-sized trigger for off-camera Godox flashes." },
+      { title: "Studio shooters", body: "Manage many lights quickly from one touchscreen." },
+    ],
+    notFor:
+      "Non-Godox flashes, or anyone who prefers physical buttons and swappable AA batteries.",
+    specs: [
+      { label: "Versions in stock", value: "X3 Pro-S (Sony) and X3 Pro-F (Fujifilm). C (Canon), N (Nikon) and O (OM System/Panasonic) also exist; ask us. Tell us your camera when ordering." },
+      { label: "Flash modes", value: "TTL, manual, multi" },
+      { label: "High-speed sync", value: "Yes (set on camera for X3 Pro-F)" },
+      { label: "Second-curtain sync", value: "Yes (set on camera for S/N/F/O)" },
+      { label: "Flash compensation", value: "±3 stops in 1/3-stop steps" },
+      { label: "Screen", value: "2.4-inch LCD touchscreen" },
+      { label: "Wireless", value: "2.4GHz and Bluetooth, about 0–100m range" },
+      { label: "Channels / groups", value: "32 channels; groups A–F and 0–9; wireless ID 01–99" },
+      { label: "Battery", value: "Built-in 3.87V 2930mAh (11.34Wh)" },
+      { label: "Charging", value: "USB-C, about 2 hours" },
+      { label: "Standby", value: "About 35 days" },
+      { label: "Other", value: "Focus assist, zoom (24–200mm), TCM, memory function" },
+      { label: "Size", value: "54 x 66 x 41mm (2.13 x 2.6 x 1.61in)" },
+      { label: "Weight", value: "About 103g" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Is the Sony version different from the Fujifilm version?",
+        a: "Yes. TTL only works with the matching version, so buy the X3 Pro-S for Sony and the X3 Pro-F for Fujifilm. The price is the same.",
+      },
+      {
+        q: "How is it different from the XPro II?",
+        a: "The X3 Pro is smaller, has a touchscreen and a built-in rechargeable battery. The XPro II has physical buttons, a larger screen and uses AA batteries.",
+      },
+      {
+        q: "Which flashes does it work with?",
+        a: "Godox X-system flashes and lights with a built-in 2.4GHz receiver, such as the AD200Pro, AD600 and V860III.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "x3-pro",
+        name: "Godox X3 Pro TTL Wireless Flash Trigger",
+        price: 150_000,
+        includes: ["Godox X3 Pro TTL Wireless Flash Trigger", "X3 Pro trigger", "USB Type-C charging cable", "Storage bag", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-ml60ii-bi",
+    brand: "Godox",
+    name: "Godox ML60II Bi LED Light Kit",
+    category: "Lighting",
+    tagline: "Small 70W bi-colour LED light you can run on batteries",
+    headline: "A compact light for video on location, in the studio or outdoors.",
+    summary:
+      "The Godox ML60II Bi is a small bi-colour LED light that weighs about 526g. It draws up to about 70W, changes colour from warm 2800K to cool 6500K, and has CRI 96+ and TLCI 97+ for natural skin tones. It has 11 FX effects and works with the Godox Light app over Bluetooth up to 30m. You can power it from the AC adapter, an NP-F battery or a V-mount battery. This kit adds a battery accessory kit so you can use it away from the mains.",
+    image: "/products/godox-ml60ii-bi/main.jpg",
+    hero: "/products/godox-ml60ii-bi/hero.jpg",
+    gallery: [
+      { src: "/products/godox-ml60ii-bi/main.jpg", alt: "Two Godox ML60II Bi LED lights on stands" },
+      { src: "/products/godox-ml60ii-bi/g1.jpg", alt: "Godox ML60II Bi on a table outdoors" },
+      { src: "/products/godox-ml60ii-bi/g2.jpg", alt: "What comes in the box with the Godox ML60II Bi and its kits" },
+    ],
+    stats: [
+      { value: "≈70W", label: "Max power" },
+      { value: "2800–6500K", label: "Colour range" },
+      { value: "CRI 96+", label: "Colour accuracy" },
+      { value: "526g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Small and light",
+        body: "About the weight of a bottle of water, easy to hold in one hand or mount on a small stand.",
+        image: "/products/godox-ml60ii-bi/g1.jpg",
+      },
+      {
+        title: "Battery or mains",
+        body: "Runs from the AC adapter, NP-F batteries or V-mount batteries, so you can shoot outdoors.",
+        image: "/products/godox-ml60ii-bi/g2.jpg",
+      },
+      {
+        title: "Accurate colour",
+        body: "CRI 96 or higher and TLCI 97 or higher.",
+        image: "/products/godox-ml60ii-bi/hero.jpg",
+      },
+      {
+        title: "Godox mount accessories",
+        body: "Takes Godox-mount reflectors, the MLP projection lens and a Bowens adapter. 11 FX effects such as fire, TV and lightning.",
+        image: "/products/godox-ml60ii-bi/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Content creators and YouTubers", body: "A portable key or fill light for talking-head and product videos." },
+      { title: "Run-and-gun filmmakers", body: "Light scenes on location with battery power." },
+    ],
+    notFor:
+      "Lighting large sets. At about 70W it is best for close-up and small-room work.",
+    specs: [
+      { label: "Kit options", value: "Kit1 adds the AK-B01 NP-F battery accessory kit; Kit2 adds the AK-B02 V-mount battery accessory kit. Tell us which you want. Batteries are not included." },
+      { label: "Power input", value: "20V 3.5A, max about 70W" },
+      { label: "Colour temperature", value: "2800K–6500K" },
+      { label: "Brightness", value: "0–100%" },
+      { label: "CRI / TLCI", value: "96 or higher / 97 or higher" },
+      { label: "FX effects", value: "11" },
+      { label: "App control", value: "Godox Light app over Bluetooth, up to 30m" },
+      { label: "Power options", value: "AC adapter, NP-F battery, V-mount battery" },
+      { label: "Working temperature", value: "-10°C to 40°C" },
+      { label: "Size", value: "88 x 92 x 111mm (3.46 x 3.62 x 4.38in)" },
+      { label: "Weight", value: "About 526g with protective cover" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is the difference between Kit1 and Kit2?",
+        a: "Both include the light, reflector, bracket, adapter and carry bag. Kit1 adds a holder for NP-F batteries; Kit2 adds a holder for V-mount batteries.",
+      },
+      {
+        q: "Are batteries included?",
+        a: "No. The kit includes the battery holder, but you need to buy NP-F or V-mount batteries separately.",
+      },
+      {
+        q: "Does it take Bowens modifiers?",
+        a: "It uses the Godox mount. Add a Godox ML-BB Bowens mount adapter to use Bowens softboxes.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ml60ii-bi",
+        name: "Godox ML60II Bi LED Light Kit",
+        price: 320_000,
+        includes: ["Godox ML60II Bi LED Light Kit", "ML60II Bi light body", "Reflector", "AD-E2 bracket", "Power adapter and AC power cord", "Lamp head protective cover", "Carry bag", "AK-B01 NP-F (Kit1) or AK-B02 V-mount (Kit2) battery accessory kit", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-la300r",
+    brand: "Godox",
+    name: "Godox Litemons LA300R K1 RGB LED Light Kit",
+    category: "Lighting",
+    tagline: "330W full-colour LED light with a carry bag",
+    headline: "A bright RGB light for studios, sets and creative colour.",
+    summary:
+      "The Godox Litemons LA300R is a full-colour (RGB) LED light that draws up to 330W. It goes from warm 1800K to cool 10000K, with green–magenta adjustment, HSI, RGBW, a film-grade GEL mode and FX effects. Colour accuracy is CRI 95+ and TLCI 94+. You can control it on the light, over DMX, or from the Godox Light app over Bluetooth up to 30m, and pair it quickly with NFC. The K1 kit is a single light with its reflector, power adapter and a storage bag.",
+    image: "/products/godox-la300r/main.jpg",
+    hero: "/products/godox-la300r/hero.jpg",
+    gallery: [
+      { src: "/products/godox-la300r/main.jpg", alt: "Godox Litemons LA300R RGB LED light on a stand" },
+      { src: "/products/godox-la300r/g1.jpg", alt: "Pairing the Godox LA300R with a phone over NFC" },
+      { src: "/products/godox-la300r/g2.jpg", alt: "What comes in the box with the Godox LA300R and its kits" },
+    ],
+    stats: [
+      { value: "330W", label: "Max power" },
+      { value: "1800–10000K", label: "Colour range" },
+      { value: "CRI 95+", label: "Colour accuracy" },
+      { value: "RGB", label: "Full colour" },
+    ],
+    highlights: [
+      {
+        title: "Full colour",
+        body: "HSI, RGBW, CCT, GEL and FX modes, so you can match gels or add bold colour to a scene.",
+        image: "/products/godox-la300r/g1.jpg",
+      },
+      {
+        title: "Wide white range",
+        body: "1800K to 10000K with -100% to +100% green–magenta adjustment.",
+        image: "/products/godox-la300r/g2.jpg",
+      },
+      {
+        title: "Easy control",
+        body: "Buttons on the light, DMX, or the Godox Light app over Bluetooth up to 30m. NFC makes pairing faster.",
+        image: "/products/godox-la300r/hero.jpg",
+      },
+      {
+        title: "Ready to go",
+        body: "The K1 kit includes the reflector, power adapter, wire rope and a storage bag.",
+        image: "/products/godox-la300r/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Studios and filmmakers", body: "A strong key light that can also create coloured looks." },
+      { title: "Live streamers and content creators", body: "Bright, accurate light with colour effects for backgrounds and scenes." },
+    ],
+    notFor:
+      "Anyone who only needs white light. A bi-colour light such as the Godox LE300Bi costs less.",
+    specs: [
+      { label: "Kit", value: "K1: 1 light, reflector, power adapter and storage bag. Two- and three-light kits also exist; ask us." },
+      { label: "Power", value: "Up to 330W, 100–240V AC" },
+      { label: "Colour temperature", value: "1800K–10000K" },
+      { label: "Green–magenta", value: "-100% to +100%" },
+      { label: "Modes", value: "CCT, HSI, RGBW, GEL, FX" },
+      { label: "Brightness", value: "0–100%" },
+      { label: "CRI / TLCI", value: "95 or higher / 94 or higher" },
+      { label: "Control", value: "On-light buttons, DMX, Godox Light app over Bluetooth (up to 30m), NFC pairing" },
+      { label: "Working temperature", value: "-20°C to 40°C" },
+      { label: "Size", value: "About 231 x 156 x 238mm (9.09 x 6.14 x 9.37in) without reflector" },
+      { label: "Weight", value: "About 2.5kg without reflector" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "What is in the K1 kit?",
+        a: "One LA300R light body, a BR30 reflector, a power adapter, an AC power cord, a wire rope and a storage bag.",
+      },
+      {
+        q: "Is a DMX cable included?",
+        a: "No. The DMX adapter cable is sold separately.",
+      },
+      {
+        q: "What is the difference between the LA300R and the LE300Bi?",
+        a: "The LA300R is full colour (RGB) with a 1800K–10000K range. The LE300Bi is bi-colour only (2800K–6500K) and has a built-in power supply.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "la300r",
+        name: "Godox Litemons LA300R K1 RGB LED Light Kit",
+        price: 550_000,
+        includes: ["Godox Litemons LA300R K1 RGB LED Light Kit", "LA300R light body", "Reflector BR30", "Power adapter", "AC power cord", "Wire rope", "Storage bag", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "godox-le300bi",
+    brand: "Godox",
+    name: "Godox Litemons LE300Bi Bi-Colour LED Light",
+    category: "Lighting",
+    tagline: "315W bi-colour LED light with a built-in power supply",
+    headline: "A bright, simple light for streaming, podcasts and video.",
+    summary:
+      "The Godox Litemons LE300Bi is a bi-colour LED light that draws up to 315W. It has the power supply built in, so you just plug in one AC cord with no separate adapter. It goes from warm 2800K to cool 6500K and has CRI and TLCI of about 98 for natural skin tones. It has 11 FX effects such as TV, lightning and candle. You can control it on the light, over DMX, or from the Godox Light app over Bluetooth up to 30m. It takes Bowens-mount modifiers.",
+    image: "/products/godox-le300bi/main.jpg",
+    hero: "/products/godox-le300bi/hero.jpg",
+    gallery: [
+      { src: "/products/godox-le300bi/main.jpg", alt: "Godox Litemons LE300Bi LED light with reflector" },
+      { src: "/products/godox-le300bi/g1.jpg", alt: "Resetting the Godox LE300Bi Bluetooth connection with a phone" },
+      { src: "/products/godox-le300bi/g2.jpg", alt: "What comes in the box with the Godox LE200Bi, LE300Bi and LE600Bi" },
+    ],
+    stats: [
+      { value: "315W", label: "Max power" },
+      { value: "2800–6500K", label: "Colour range" },
+      { value: "CRI ≈98", label: "Colour accuracy" },
+      { value: "Bowens", label: "Mount" },
+    ],
+    highlights: [
+      {
+        title: "All-in-one design",
+        body: "The power supply is inside the light, so setup is faster and there is no adapter to carry.",
+        image: "/products/godox-le300bi/g1.jpg",
+      },
+      {
+        title: "Accurate colour",
+        body: "CRI and TLCI of about 98 for true skin tones.",
+        image: "/products/godox-le300bi/g2.jpg",
+      },
+      {
+        title: "Creative FX",
+        body: "11 built-in effects, including TV flicker, lightning and candlelight.",
+        image: "/products/godox-le300bi/hero.jpg",
+      },
+      {
+        title: "Flexible control",
+        body: "Buttons on the light, wired DMX/RDM, or the Godox Light app over Bluetooth. A one-press reset button and NFC make pairing several lights easy.",
+        image: "/products/godox-le300bi/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Live streamers and podcasters", body: "A strong, clean key light for long sessions. The fan is very quiet." },
+      { title: "Video and photo studios", body: "Works with Bowens softboxes and other modifiers." },
+    ],
+    notFor:
+      "Anyone who needs coloured light. Choose an RGB light such as the Godox LA300R.",
+    specs: [
+      { label: "Power", value: "Up to 315W, 100–240V AC, built-in power supply" },
+      { label: "Colour temperature", value: "2800K–6500K" },
+      { label: "Brightness", value: "0–100%" },
+      { label: "CRI / TLCI", value: "About 98 / about 98" },
+      { label: "FX effects", value: "11" },
+      { label: "Brightness at 1m", value: "About 58,900 lux at 5600K with the BR30A reflector" },
+      { label: "Control", value: "On-light buttons, wired DMX/RDM, Godox Light app over Bluetooth (up to 30m), CRMX with optional TimoLink RX" },
+      { label: "USB-A port", value: "Firmware updates and 5V 1.5A power out" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Working temperature", value: "-20°C to 45°C" },
+      { label: "Size", value: "About 158 x 239 x 262mm (6.22 x 9.41 x 10.31in) without reflector" },
+      { label: "Weight", value: "About 2.9kg without reflector" },
+    ],
+    specsNote:
+      "Photos: Godox. Specifications are Godox's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it need a separate power adapter?",
+        a: "No. The power supply is built in. You only need the AC power cord, which is included.",
+      },
+      {
+        q: "Can I use Bowens softboxes?",
+        a: "Yes. It has a Bowens mount and works with standard and flat Bowens accessories.",
+      },
+      {
+        q: "Can it run on batteries?",
+        a: "Godox lists it as an AC-powered light. Plan to use it where there is mains power.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "le300bi",
+        name: "Godox Litemons LE300Bi Bi-Colour LED Light",
+        price: 350_000,
+        includes: ["Godox Litemons LE300Bi Bi-Colour LED Light", "LE300Bi light body", "Reflector BR30A", "AC power cord", "(standard Godox box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "akg-k52",
+    brand: "AKG",
+    name: "AKG K52 Closed-Back Studio Headphones",
+    category: "Audio",
+    tagline: "Affordable closed-back headphones for home studios",
+    headline: "Simple, comfortable monitoring for recording and practice.",
+    summary:
+      "The AKG K52 is an over-ear, closed-back headphone for home studios, practice and everyday listening. Its 40mm drivers cover 18 Hz to 20 kHz, and its 32-ohm design works with phones, laptops and audio interfaces. The closed cups stop sound leaking into your mic. A self-adjusting headband and light 200g build keep it comfortable for long sessions.",
+    image: "/products/akg-k52/main.jpg",
+    hero: "/products/akg-k52/hero.jpg",
+    gallery: [
+      { src: "/products/akg-k52/main.jpg", alt: "AKG K52 closed-back studio headphones" },
+      { src: "/products/akg-k52/g1.jpg", alt: "AKG K52 headphones seen from the front" },
+      { src: "/products/akg-k52/g2.jpg", alt: "AKG K52 headphones ear cup close-up" },
+    ],
+    stats: [
+      { value: "40mm", label: "Drivers" },
+      { value: "18–20k Hz", label: "Frequency range" },
+      { value: "32Ω", label: "Impedance" },
+      { value: "200g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Closed-back",
+        body: "The closed ear cups keep sound in, so your mic does not pick up the click track, and outside noise stays out.",
+        image: "/products/akg-k52/g1.jpg",
+      },
+      {
+        title: "Clear, balanced sound",
+        body: "40mm drivers give firm bass and detailed highs for tracking and mixing.",
+        image: "/products/akg-k52/g2.jpg",
+      },
+      {
+        title: "Self-adjusting headband",
+        body: "It fits itself to your head with no sliders to break, and the light 200g build stays comfortable for hours.",
+        image: "/products/akg-k52/hero.jpg",
+      },
+      {
+        title: "Easy to connect",
+        body: "A 2.5m cable with a 3.5mm plug and a snap-on 6.3mm adapter.",
+        image: "/products/akg-k52/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Beginners and home studios", body: "Good first headphones for recording vocals and instruments." },
+      { title: "Students and podcasters", body: "Closed-back isolation at a low price." },
+    ],
+    notFor:
+      "Engineers who mix for long hours. The AKG K92 has wider range and a longer cable.",
+    specs: [
+      { label: "Type", value: "Over-ear, closed-back, wired" },
+      { label: "Drivers", value: "40mm" },
+      { label: "Frequency range", value: "18 Hz – 20 kHz" },
+      { label: "Impedance", value: "32 ohms" },
+      { label: "Sensitivity", value: "110 dB SPL/V at 1 kHz" },
+      { label: "Max input power", value: "200 mW" },
+      { label: "Cable", value: "2.5m, single-sided" },
+      { label: "Plug", value: "3.5mm (1/8in) with snap-on 6.3mm (1/4in) adapter" },
+      { label: "Earpads", value: "Replaceable" },
+      { label: "Foldable", value: "No" },
+      { label: "Weight", value: "About 200g" },
+    ],
+    specsNote:
+      "Photos: AKG. Specifications are AKG's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will they work with my phone or laptop?",
+        a: "Yes. They are 32 ohms, so phones, laptops and audio interfaces drive them easily. Use the 3.5mm plug, or the 6.3mm adapter for studio gear.",
+      },
+      {
+        q: "Can I replace the ear pads?",
+        a: "Yes. The ear pads are replaceable.",
+      },
+      {
+        q: "What is the difference between the K52, K72 and K92?",
+        a: "All three are closed-back with 40mm drivers. The K72 and K92 have a 3m cable and a screw-on adapter. The K92 has the widest range (16 Hz to 22 kHz) and a gold-plated adapter.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "k52",
+        name: "AKG K52 Closed-Back Studio Headphones",
+        price: 120_000,
+        includes: ["AKG K52 Closed-Back Studio Headphones", "K52 headphones", "Snap-on 3.5mm to 6.3mm adapter", "(standard AKG box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "akg-k72",
+    brand: "AKG",
+    name: "AKG K72 Closed-Back Studio Headphones",
+    category: "Audio",
+    tagline: "Closed-back studio headphones with a 3m cable",
+    headline: "Clear monitoring for tracking, mixing and listening.",
+    summary:
+      "The AKG K72 is an over-ear, closed-back studio headphone. Its 40mm drivers cover 16 Hz to 20 kHz with strong bass and clear highs, so kick drums, bass and vocals are easy to hear. The closed cups keep sound from leaking into your mic. It has a 3m cable, a 3.5mm plug with a screw-on 6.3mm adapter, and a self-adjusting headband.",
+    image: "/products/akg-k72/main.jpg",
+    hero: "/products/akg-k72/hero.jpg",
+    gallery: [
+      { src: "/products/akg-k72/main.jpg", alt: "AKG K72 closed-back studio headphones" },
+      { src: "/products/akg-k72/g1.jpg", alt: "AKG K72 headphones seen from the front" },
+      { src: "/products/akg-k72/g2.jpg", alt: "AKG K72 headphones ear cup close-up" },
+    ],
+    stats: [
+      { value: "40mm", label: "Drivers" },
+      { value: "16–20k Hz", label: "Frequency range" },
+      { value: "32Ω", label: "Impedance" },
+      { value: "200g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Closed-back",
+        body: "The closed ear cups keep sound in, so your mic does not pick up the click track, and outside noise stays out.",
+        image: "/products/akg-k72/g1.jpg",
+      },
+      {
+        title: "Clear, balanced sound",
+        body: "40mm drivers give firm bass and detailed highs for tracking and mixing.",
+        image: "/products/akg-k72/g2.jpg",
+      },
+      {
+        title: "Self-adjusting headband",
+        body: "It fits itself to your head with no sliders to break, and the light 200g build stays comfortable for hours.",
+        image: "/products/akg-k72/hero.jpg",
+      },
+      {
+        title: "Studio-length cable",
+        body: "A 3m cable gives room to move. The 6.3mm adapter screws on so it does not slip off.",
+        image: "/products/akg-k72/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Home and project studios", body: "A step up from entry headphones for tracking and mixing." },
+      { title: "Musicians and voice-over artists", body: "Isolation that keeps headphone sound out of the mic." },
+    ],
+    notFor:
+      "Anyone who wants a folding headphone for travel. The K72 does not fold.",
+    specs: [
+      { label: "Type", value: "Over-ear, closed-back, wired" },
+      { label: "Drivers", value: "40mm" },
+      { label: "Frequency range", value: "16 Hz – 20 kHz" },
+      { label: "Impedance", value: "32 ohms" },
+      { label: "Sensitivity", value: "112 dB SPL/V at 1 kHz" },
+      { label: "Max input power", value: "200 mW" },
+      { label: "Cable", value: "3m, single-sided" },
+      { label: "Plug", value: "3.5mm (1/8in) with screw-on 6.3mm (1/4in) adapter" },
+      { label: "Earpads", value: "Replaceable" },
+      { label: "Foldable", value: "No" },
+      { label: "Weight", value: "About 200g" },
+    ],
+    specsNote:
+      "Photos: AKG. Specifications are AKG's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will they work with my phone or laptop?",
+        a: "Yes. They are 32 ohms, so phones, laptops and audio interfaces drive them easily. Use the 3.5mm plug, or the 6.3mm adapter for studio gear.",
+      },
+      {
+        q: "Can I replace the ear pads?",
+        a: "Yes. The ear pads are replaceable.",
+      },
+      {
+        q: "What is the difference between the K72 and K92?",
+        a: "The K92 goes a little higher (to 22 kHz), is slightly more sensitive, and has a gold-plated adapter. Both have a 3m cable.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "k72",
+        name: "AKG K72 Closed-Back Studio Headphones",
+        price: 150_000,
+        includes: ["AKG K72 Closed-Back Studio Headphones", "K72 headphones", "Screw-on 3.5mm to 6.3mm adapter", "(standard AKG box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "akg-k92",
+    brand: "AKG",
+    name: "AKG K92 Closed-Back Studio Headphones",
+    category: "Audio",
+    tagline: "The top closed-back model in AKG's K series",
+    headline: "Detailed sound for mixing and mastering.",
+    summary:
+      "The AKG K92 is the top model in AKG's closed-back K series. Its 40mm drivers cover 16 Hz to 22 kHz for detailed highs and deep bass, which helps when you mix and master. The closed cups isolate you from the room and keep sound out of your mic. It has a 3m cable, a 3.5mm plug with a gold-plated screw-on 6.3mm adapter, and a self-adjusting headband.",
+    image: "/products/akg-k92/main.jpg",
+    hero: "/products/akg-k92/hero.jpg",
+    gallery: [
+      { src: "/products/akg-k92/main.jpg", alt: "AKG K92 closed-back studio headphones" },
+      { src: "/products/akg-k92/g1.jpg", alt: "AKG K92 headphones seen from the front" },
+      { src: "/products/akg-k92/g2.jpg", alt: "AKG K92 headphones ear cup close-up" },
+    ],
+    stats: [
+      { value: "40mm", label: "Drivers" },
+      { value: "16–22k Hz", label: "Frequency range" },
+      { value: "32Ω", label: "Impedance" },
+      { value: "200g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Closed-back",
+        body: "The closed ear cups keep sound in, so your mic does not pick up the click track, and outside noise stays out.",
+        image: "/products/akg-k92/g1.jpg",
+      },
+      {
+        title: "Clear, balanced sound",
+        body: "40mm drivers give firm bass and detailed highs for tracking and mixing.",
+        image: "/products/akg-k92/g2.jpg",
+      },
+      {
+        title: "Self-adjusting headband",
+        body: "It fits itself to your head with no sliders to break, and the light 200g build stays comfortable for hours.",
+        image: "/products/akg-k92/hero.jpg",
+      },
+      {
+        title: "Widest range in the series",
+        body: "16 Hz to 22 kHz, the widest of the K52, K72 and K92.",
+        image: "/products/akg-k92/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Producers and mix engineers", body: "Detailed, accurate sound for checking mixes." },
+      { title: "Studios on a budget", body: "Pro-style monitoring at a fair price." },
+    ],
+    notFor:
+      "Anyone who needs open-back headphones for a natural, wide soundstage.",
+    specs: [
+      { label: "Type", value: "Over-ear, closed-back, wired" },
+      { label: "Drivers", value: "40mm" },
+      { label: "Frequency range", value: "16 Hz – 22 kHz" },
+      { label: "Impedance", value: "32 ohms" },
+      { label: "Sensitivity", value: "113 dB SPL/V at 1 kHz" },
+      { label: "Max input power", value: "200 mW" },
+      { label: "Cable", value: "3m, single-sided" },
+      { label: "Plug", value: "3.5mm (1/8in) with gold-plated screw-on 6.3mm (1/4in) adapter" },
+      { label: "Earpads", value: "Replaceable" },
+      { label: "Foldable", value: "No" },
+      { label: "Weight", value: "About 200g" },
+    ],
+    specsNote:
+      "Photos: AKG. Specifications are AKG's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Will they work with my phone or laptop?",
+        a: "Yes. They are 32 ohms, so phones, laptops and audio interfaces drive them easily. Use the 3.5mm plug, or the 6.3mm adapter for studio gear.",
+      },
+      {
+        q: "Can I replace the ear pads?",
+        a: "Yes. The ear pads are replaceable.",
+      },
+      {
+        q: "What is the difference between the K92 and K72?",
+        a: "The K92 reaches 22 kHz instead of 20 kHz, is slightly more sensitive (113 vs 112 dB SPL/V) and has a gold-plated adapter.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "k92",
+        name: "AKG K92 Closed-Back Studio Headphones",
+        price: 250_000,
+        includes: ["AKG K92 Closed-Back Studio Headphones", "K92 headphones", "Gold-plated screw-on 3.5mm to 6.3mm adapter", "(standard AKG box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-extender-ef-1-4x-iii",
+    brand: "Canon",
+    name: "Canon Extender EF 1.4x III",
+    category: "Lenses",
+    tagline: "1.4x teleconverter for Canon EF L telephoto lenses",
+    headline: "Get 40% more reach from the telephoto lens you already own.",
+    summary:
+      "The Canon Extender EF 1.4x III fits between a compatible Canon EF L-series telephoto lens and your camera and multiplies the focal length by 1.4x. A 300mm lens becomes a 420mm lens, at the cost of one stop of light. Its 7-element optical design and coatings keep images sharp and cut ghosting and flare. A built-in microcomputer passes data between lens, extender and camera, and the body is sealed against dust and moisture.",
+    image: "/products/canon-extender-ef-1-4x-iii/main.jpg",
+    hero: "/products/canon-extender-ef-1-4x-iii/hero.jpg",
+    gallery: [
+      { src: "/products/canon-extender-ef-1-4x-iii/main.jpg", alt: "Canon Extender EF 1.4x III without caps" },
+      { src: "/products/canon-extender-ef-1-4x-iii/g1.jpg", alt: "Canon Extender EF 1.4x III with caps fitted" },
+      { src: "/products/canon-extender-ef-1-4x-iii/g2.jpg", alt: "Canon Extender EF 1.4x III side view" },
+    ],
+    stats: [
+      { value: "1.4x", label: "Focal length" },
+      { value: "1 stop", label: "Light loss" },
+      { value: "7", label: "Lens elements" },
+      { value: "225g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "More reach, small size",
+        body: "Turns a 300mm lens into 420mm, or a 70-200mm into 98-280mm, in a body only 27.2mm long.",
+        image: "/products/canon-extender-ef-1-4x-iii/g1.jpg",
+      },
+      {
+        title: "Sharp images",
+        body: "3 groups, 7 elements, with lens placement and coatings set to keep ghosting and flare low.",
+        image: "/products/canon-extender-ef-1-4x-iii/g2.jpg",
+      },
+      {
+        title: "Talks to your camera",
+        body: "A built-in microcomputer passes lens and extender data to the camera, so the correct focal length and aperture are recorded.",
+        image: "/products/canon-extender-ef-1-4x-iii/hero.jpg",
+      },
+      {
+        title: "Built for the field",
+        body: "Dust and moisture resistant, with an anti-smear coating on the glass.",
+        image: "/products/canon-extender-ef-1-4x-iii/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wildlife and bird photographers", body: "Extra reach from a telephoto lens you already own." },
+      { title: "Sports shooters", body: "Get closer to the action from the sideline." },
+    ],
+    notFor:
+      "Standard zooms, wide-angle lenses or non-L lenses. It only fits compatible EF L telephoto lenses, so check Canon's compatibility list first.",
+    specs: [
+      { label: "Magnification", value: "1.4x" },
+      { label: "Mount", value: "Canon EF" },
+      { label: "Light loss", value: "1 stop (for example f/2.8 becomes f/4)" },
+      { label: "Construction", value: "3 groups, 7 elements" },
+      { label: "Size (diameter x length)", value: "About 72.0 x 27.2mm" },
+      { label: "Weight", value: "About 225g" },
+      { label: "Dust and moisture resistance", value: "Yes" },
+      { label: "Caps", value: "Extender Cap EII" },
+      { label: "Case", value: "LP811" },
+    ],
+    specsNote:
+      "Photos: Canon. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which lenses does it fit?",
+        a: "Compatible Canon EF L-series telephoto lenses, such as the EF 70-200mm f/2.8L IS III and EF 100-400mm f/4.5-5.6L IS II. It does not fit standard or wide-angle lenses. Check Canon's compatibility list for your lens.",
+      },
+      {
+        q: "Will autofocus still work?",
+        a: "Yes, on compatible lenses. Autofocus may be slower, and the number of AF points depends on your camera and the final aperture.",
+      },
+      {
+        q: "Can I use it on a Canon mirrorless camera?",
+        a: "Yes. Fit the extender to your EF lens, then attach both to an RF-mount camera with a Canon EF-EOS R mount adapter.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ef14x3",
+        name: "Canon Extender EF 1.4x III",
+        price: 731_500,
+        includes: ["Canon Extender EF 1.4x III", "Extender EF 1.4x III", "Extender Cap EII (front and rear)", "Lens case LP811", "(standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-extender-rf-2x",
+    brand: "Canon",
+    name: "Canon Extender RF 2x",
+    category: "Lenses",
+    tagline: "2x teleconverter for Canon RF super-telephoto lenses",
+    headline: "Double the reach of your RF telephoto lens.",
+    summary:
+      "The Canon Extender RF 2x doubles the focal length of compatible Canon RF super-telephoto lenses. An RF 100-500mm becomes 600-1000mm, and an RF 800mm becomes 1600mm, at the cost of two stops of light. Built-in microprocessors keep autofocus precise, with AF coverage up to 100% x 100% of the frame on some lens and camera pairs. The body is dust and drip resistant, with a white heat-shield coating.",
+    image: "/products/canon-extender-rf-2x/main.jpg",
+    hero: "/products/canon-extender-rf-2x/hero.jpg",
+    gallery: [
+      { src: "/products/canon-extender-rf-2x/main.jpg", alt: "Canon Extender RF 2x side view" },
+      { src: "/products/canon-extender-rf-2x/g1.jpg", alt: "Moon shot on an EOS R5 with the RF800mm f/11 and Extender RF 2x" },
+      { src: "/products/canon-extender-rf-2x/g2.jpg", alt: "The same moon shot without the extender, for comparison" },
+    ],
+    stats: [
+      { value: "2x", label: "Focal length" },
+      { value: "2 stops", label: "Light loss" },
+      { value: "9", label: "Lens elements" },
+      { value: "340g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "Twice the reach",
+        body: "Doubles the focal length of compatible RF telephoto lenses, ideal for wildlife, sport and the moon.",
+        image: "/products/canon-extender-rf-2x/g1.jpg",
+      },
+      {
+        title: "High image quality",
+        body: "5 groups, 9 elements, with high-refraction, low-dispersion glass to keep images sharp corner to corner and reduce flare and ghosting.",
+        image: "/products/canon-extender-rf-2x/g2.jpg",
+      },
+      {
+        title: "Precise autofocus",
+        body: "Built-in microprocessors talk to the lens and camera. AF covers up to 100% x 100% of the frame with some lenses, depending on lens and body.",
+        image: "/products/canon-extender-rf-2x/hero.jpg",
+      },
+      {
+        title: "Tough build",
+        body: "Vibration and impact resistant, dust and drip resistant, with a white heat-shield coating.",
+        image: "/products/canon-extender-rf-2x/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wildlife and bird photographers", body: "Reach distant subjects without buying a longer lens." },
+      { title: "Sports and motorsport shooters", body: "Fill the frame from the stands or the trackside." },
+      { title: "Moon and astro shooters", body: "Turn an 800mm lens into 1600mm." },
+    ],
+    notFor:
+      "EF lenses or most standard RF lenses. It only fits compatible RF super-telephoto lenses.",
+    specs: [
+      { label: "Magnification", value: "2x" },
+      { label: "Mount", value: "Canon RF" },
+      { label: "Light loss", value: "2 stops (for example f/2.8 becomes f/5.6)" },
+      { label: "Construction", value: "5 groups, 9 elements" },
+      { label: "Size (diameter x length)", value: "About 71.2 x 39.3mm" },
+      { label: "Weight", value: "About 340g" },
+      { label: "Dust and drip resistance", value: "Yes" },
+      { label: "Coating", value: "White heat-shield coating" },
+      { label: "Caps", value: "Extender cap RF, Lens dust cap RF" },
+      { label: "Case", value: "LP811" },
+    ],
+    specsNote:
+      "Photos: Canon. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which lenses does it fit?",
+        a: "Canon lists the RF400mm f/2.8L, RF600mm f/4L, RF600mm f/11, RF800mm f/5.6L, RF800mm f/11, RF1200mm f/8L, RF100-300mm f/2.8L, RF100-400mm, RF100-500mm and RF200-800mm. It does not fit other RF lenses.",
+      },
+      {
+        q: "Does it work with the RF 100-500mm?",
+        a: "Yes, but the zoom range is limited to 300-500mm with the extender attached, giving 600-1000mm at f/11-14.",
+      },
+      {
+        q: "Will autofocus still work?",
+        a: "Yes. AF area depends on the lens and camera. For example, with the RF400mm f/2.8L or RF600mm f/4L, it covers up to 100% x 100% on recent EOS R bodies.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "rf2x",
+        name: "Canon Extender RF 2x",
+        price: 741_500,
+        includes: ["Canon Extender RF 2x", "Extender RF 2x", "Extender cap RF", "Lens dust cap RF", "Lens case LP811", "(standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "canon-eos-c300-mark-ii",
+    brand: "Canon",
+    name: "Canon EOS C300 Mark II",
+    category: "Camcorders",
+    tagline: "Super 35 4K cinema camera with EF mount",
+    headline: "Netflix-approved 4K with 15 stops of dynamic range.",
+    summary:
+      "The Canon EOS C300 Mark II is a Super 35 cinema camera that records 4K DCI (4096 x 2160) internally in 10-bit 4:2:2 XF-AVC at up to 410Mbps. Canon Log 2 gives up to 15 stops of dynamic range for grading, and Dual Pixel CMOS AF with the Focus Guide helps you nail focus in 4K. It takes Canon EF lenses, records to dual CFast 2.0 cards and has the pro connections a crew needs: 3G-SDI, HDMI, timecode, genlock and two XLR inputs.",
+    image: "/products/canon-eos-c300-mark-ii/main.jpg",
+    hero: "/products/canon-eos-c300-mark-ii/hero.jpg",
+    gallery: [
+      { src: "/products/canon-eos-c300-mark-ii/main.jpg", alt: "Canon EOS C300 Mark II with EF zoom lens, front three-quarter view" },
+      { src: "/products/canon-eos-c300-mark-ii/g1.jpg", alt: "Canon EOS C300 Mark II left side with lens" },
+      { src: "/products/canon-eos-c300-mark-ii/g2.jpg", alt: "Canon EOS C300 Mark II rear panel and connections" },
+    ],
+    stats: [
+      { value: "4K DCI", label: "Internal recording" },
+      { value: "15 stops", label: "Dynamic range (C-Log 2)" },
+      { value: "EF", label: "Lens mount" },
+      { value: "1,770g", label: "Body weight" },
+    ],
+    highlights: [
+      {
+        title: "Cinema-grade 4K",
+        body: "8.85MP Super 35 sensor records 4096 x 2160 in 10-bit 4:2:2 at 410Mbps, plus 2K in 12-bit RGB 4:4:4.",
+        image: "/products/canon-eos-c300-mark-ii/g1.jpg",
+      },
+      {
+        title: "Wide dynamic range",
+        body: "Canon Log 2 delivers up to 15 stops, so highlights and shadows hold up in the grade. Base ISO is 800, with ISO 160 to 102,400 available.",
+        image: "/products/canon-eos-c300-mark-ii/g2.jpg",
+      },
+      {
+        title: "Focus help for 4K",
+        body: "Dual Pixel CMOS AF covers about 80% x 80% of the frame, and the Dual Pixel Focus Guide shows whether you are in front of or behind focus.",
+        image: "/products/canon-eos-c300-mark-ii/hero.jpg",
+      },
+      {
+        title: "Built for crews",
+        body: "Built-in ND filters of 2, 4 and 6 stops (8 and 10 in expansion mode), 3G-SDI and HDMI out, timecode, genlock and two XLR audio inputs.",
+        image: "/products/canon-eos-c300-mark-ii/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Film and documentary makers", body: "Netflix-approved image quality with lots of room to grade." },
+      { title: "TV and broadcast crews", body: "SDI, timecode and genlock fit straight into a studio or OB setup." },
+      { title: "Canon EF lens owners", body: "Use the EF lenses you already have." },
+    ],
+    notFor:
+      "run-and-gun shooters who need a small, light camera. The body alone is 1.77kg, and it is bigger once rigged.",
+    specs: [
+      { label: "Sensor", value: "Super 35 CMOS, 8.85MP effective (26.4 x 13.8mm)" },
+      { label: "Lens mount", value: "Canon EF (PL mount available as a service option)" },
+      { label: "Max resolution", value: "4096 x 2160 (4K DCI)" },
+      { label: "Codec", value: "XF-AVC: 4K 10-bit 4:2:2 Intra 410Mbps; 2K 12-bit RGB 4:4:4 225Mbps" },
+      { label: "RAW", value: "RAW output via SDI to an external recorder" },
+      { label: "Dynamic range", value: "Up to 15 stops (Canon Log 2)" },
+      { label: "ISO", value: "Base 800 (C-Log 2/3); ISO 160 to 102,400" },
+      { label: "Autofocus", value: "Dual Pixel CMOS AF, Dual Pixel Focus Guide" },
+      { label: "ND filters", value: "2, 4, 6 stops (8 and 10 in expansion mode)" },
+      { label: "Media", value: "2 x CFast 2.0, 1 x SD" },
+      { label: "Outputs", value: "3G-SDI (MON and REC), HDMI" },
+      { label: "Audio", value: "2 x XLR, mic jack, headphone jack" },
+      { label: "Other I/O", value: "Timecode in/out, genlock, sync out, Remote A, DC in (4-pin)" },
+      { label: "Monitor", value: "4-inch LCD monitor unit" },
+      { label: "Viewfinder", value: "Built-in 0.46-inch EVF, 1.17M dots" },
+      { label: "Battery", value: "BP-A30 / BP-A60 (21.2W power draw)" },
+      { label: "Size (W x H x D)", value: "149 x 183 x 183mm" },
+      { label: "Weight", value: "About 1,770g (body only)" },
+    ],
+    specsNote:
+      "Photos: Canon. Specifications are Canon's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it shoot 4K internally?",
+        a: "Yes. It records 4096 x 2160 in 10-bit 4:2:2 XF-AVC at up to 410Mbps to CFast 2.0 cards.",
+      },
+      {
+        q: "Which lenses does it take?",
+        a: "Canon EF lenses. A PL mount version is available from Canon as a service option.",
+      },
+      {
+        q: "Can it record RAW?",
+        a: "It outputs 4K RAW over SDI to a compatible external recorder. Internal recording is XF-AVC.",
+      },
+      {
+        q: "What comes with it?",
+        a: "Kits vary. Message us to confirm the exact kit, monitor, handle and battery before you order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "c300m2",
+        name: "Canon EOS C300 Mark II",
+        price: 7_943_800,
+        includes: ["Canon EOS C300 Mark II", "Canon EOS C300 Mark II body", "(standard Canon box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "dji-rc",
+    brand: "DJI",
+    name: "DJI RC",
+    category: "Drones",
+    tagline: "Screen remote for DJI Mini 3 Pro, Air 2S and Mavic 3",
+    headline: "Fly without your phone: a bright 5.5-inch screen built in.",
+    summary:
+      "The DJI RC is a light remote controller with a built-in 5.5-inch full HD screen at 700 nits, so you can fly without connecting a phone. It runs DJI Fly, has a microSD slot for saving footage, and lasts about 4 hours per charge. It works with the DJI Mini 3 Pro, Air 2S, Mavic 3, Mavic 3 Classic and Mavic 3 Cine, with up to 15km range on supported drones (FCC).",
+    image: "/products/dji-rc/main.jpg",
+    hero: "/products/dji-rc/hero.jpg",
+    gallery: [
+      { src: "/products/dji-rc/main.jpg", alt: "DJI RC remote controller, front and back" },
+      { src: "/products/dji-rc/g1.jpg", alt: "DJI RC with 5.5-inch screen" },
+      { src: "/products/dji-rc/g2.jpg", alt: "DJI RC front with camera view on screen" },
+    ],
+    stats: [
+      { value: "5.5in", label: "1080p screen" },
+      { value: "700 nits", label: "Brightness" },
+      { value: "4 hrs", label: "Operating time" },
+      { value: "390g", label: "Weight" },
+    ],
+    highlights: [
+      {
+        title: "No phone needed",
+        body: "A 5.5-inch 1920 x 1080 touch screen runs DJI Fly, so calls and notifications never interrupt a flight.",
+        image: "/products/dji-rc/g1.jpg",
+      },
+      {
+        title: "Bright enough outdoors",
+        body: "700 nits brightness keeps the screen easy to read in daylight.",
+        image: "/products/dji-rc/g2.jpg",
+      },
+      {
+        title: "Long range",
+        body: "Up to 12km with the Mini 3 Pro and Air 2S, and up to 15km with the Mavic 3 series (FCC; 8km CE).",
+        image: "/products/dji-rc/hero.jpg",
+      },
+      {
+        title: "Light and simple",
+        body: "About 390g, removable control sticks, microSD storage and about 4 hours per charge.",
+        image: "/products/dji-rc/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Mini 3 Pro, Air 2S and Mavic 3 pilots", body: "Upgrade from the phone-holder remote." },
+      { title: "Wedding and event drone operators", body: "Quick setup between flights with no phone to connect." },
+      { title: "Anyone flying in bright sun", body: "A screen you can actually see outdoors." },
+    ],
+    notFor:
+      "newer drones such as the Mini 4 Pro, Air 3 or Air 3S. Those use the DJI RC 2.",
+    specs: [
+      { label: "Model", value: "RM330" },
+      { label: "Screen", value: "5.5-inch, 1920 x 1080, 60fps" },
+      { label: "Brightness", value: "700 nits" },
+      { label: "Touch", value: "10-point multi-touch" },
+      { label: "Video transmission", value: "O3 (Mini 3 Pro, Air 2S), O3+ (Mavic 3 series)" },
+      { label: "Max range", value: "Up to 15km FCC / 8km CE, depending on drone" },
+      { label: "Frequency", value: "2.4GHz and 5.8GHz" },
+      { label: "Supported drones", value: "DJI Mini 3 Pro, Air 2S, Mavic 3, Mavic 3 Classic, Mavic 3 Cine" },
+      { label: "Battery", value: "Li-ion 5,200mAh at 3.6V" },
+      { label: "Operating time", value: "About 4 hours" },
+      { label: "Charging time", value: "1.5 hours (5V/3A charger)" },
+      { label: "Storage", value: "microSD (UHS-I U3 or faster)" },
+      { label: "GNSS", value: "GPS + BeiDou + Galileo" },
+      { label: "Video output port", value: "None" },
+      { label: "Operating temperature", value: "-10 to 40°C" },
+      { label: "Size (L x W x H)", value: "168.4 x 123.7 x 62.7mm with sticks" },
+      { label: "Weight", value: "About 390g" },
+    ],
+    specsNote:
+      "Photos: DJI. Specifications are DJI's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Which drones does it work with?",
+        a: "DJI lists the Mini 3 Pro, Air 2S, Mavic 3, Mavic 3 Classic and Mavic 3 Cine.",
+      },
+      {
+        q: "Does it work with the Mini 4 Pro or Air 3?",
+        a: "No. Those drones use the DJI RC 2 or RC-N2.",
+      },
+      {
+        q: "Can I save footage on the remote?",
+        a: "Yes. It has a microSD slot for saving cached video and photos.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "djirc",
+        name: "DJI RC",
+        price: 580_000,
+        includes: ["DJI RC", "DJI RC remote controller", "(standard DJI box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "amaran-ray-360c",
+    brand: "Amaran",
+    name: "Amaran Ray 360c",
+    category: "Lenses",
+    tagline: "360W full-colour Bowens-mount COB light",
+    headline: "All-in-one 360W colour light, powered by one AC cable.",
+    summary:
+      "The Amaran Ray 360c is a 360W full-colour COB light with the power supply built into the head, so you run it from a single AC cable with no separate ballast. The OmniColor engine gives CRI and TLCI 95+ with SSI scores of 87 (tungsten) and 80 (D56) for clean whites and true skin tones. It puts out up to 17,130 lux at 1m bare, is IP54 weather resistant, uses a Bowens mount and can be controlled on the light, from the amaran app over Bluetooth, or by DMX via USB-C.",
+    image: "/products/amaran-ray-360c/main.jpg",
+    hero: "/products/amaran-ray-360c/hero.jpg",
+    gallery: [
+      { src: "/products/amaran-ray-360c/main.jpg", alt: "Amaran Ray 360c full-colour COB light with reflector, front three-quarter view" },
+      { src: "/products/amaran-ray-360c/g1.jpg", alt: "Amaran Ray 360c rear control panel with screen and FlowTurn knob" },
+      { src: "/products/amaran-ray-360c/g2.jpg", alt: "Amaran Ray 360c with reflector, AC cable, Bowens cover and carrying case" },
+    ],
+    stats: [
+      { value: "360W", label: "Max output" },
+      { value: "17,130 lux", label: "@ 1m, bare" },
+      { value: "95+", label: "CRI and TLCI" },
+      { value: "IP54", label: "Weather resistance" },
+    ],
+    highlights: [
+      {
+        title: "All-in-one monolight",
+        body: "The power supply is built in. Plug in one AC cable (100 to 240V) and you are ready, with no ballast or extra cable to manage.",
+        image: "/products/amaran-ray-360c/g1.jpg",
+      },
+      {
+        title: "True-to-life colour",
+        body: "OmniColor engine with CRI 95+, TLCI 95+, SSI 87 (P3200) and 80 (D56), and TM-30 Rf 94 / Rg 100. CCT runs 2,300K to 10,000K, expandable to 1,800K to 20,000K.",
+        image: "/products/amaran-ray-360c/g2.jpg",
+      },
+      {
+        title: "Bright and quiet",
+        body: "Up to 23,174 lumens and 17,130 lux at 1m bare, over 80% brighter than the amaran 300c. Active cooling stays at a max of 28dBA.",
+        image: "/products/amaran-ray-360c/hero.jpg",
+      },
+      {
+        title: "Easy control",
+        body: "FlowTurn knob and TFT screen on the light, NFC pairing, the amaran app over Bluetooth (up to 80m), and DMX via USB-C with an optional adapter.",
+        image: "/products/amaran-ray-360c/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "YouTubers and content creators", body: "A strong key light for studio and home setups that is quick to set up." },
+      { title: "Photo and video studios", body: "Bowens mount fits softboxes, domes and Fresnels you may already own." },
+      { title: "Event and outdoor shooters", body: "IP54 weather resistance handles light rain and dust." },
+    ],
+    notFor:
+      "shoots far from mains power. It runs on AC only, so you need a power point or generator.",
+    specs: [
+      { label: "Max power output", value: "360W" },
+      { label: "Max power draw", value: "410W" },
+      { label: "Light output", value: "17,130 lux @ 1m (bare)" },
+      { label: "Lumens", value: "23,174" },
+      { label: "CCT", value: "2,300K to 10,000K (expanded 1,800K to 20,000K)" },
+      { label: "CRI / TLCI", value: "95+ / 95+" },
+      { label: "SSI", value: "87 (P3200), 80 (D56)" },
+      { label: "TM-30", value: "Rf 94, Rg 100" },
+      { label: "Beam angle", value: "70 degrees bare, 45 degrees with reflector" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Power", value: "AC 100 to 240V, 50/60Hz (built-in power supply)" },
+      { label: "Control", value: "On-board, amaran app (Bluetooth, up to 80m), DMX via USB-C (adapter sold separately), NFC" },
+      { label: "Screen", value: "TFT" },
+      { label: "Cooling", value: "Active, max 28dBA" },
+      { label: "Weather resistance", value: "IP54" },
+      { label: "Operating temperature", value: "-10 to 40 degrees C" },
+    ],
+    specsNote:
+      "Photos: Amaran. Specifications are Amaran's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "Does it need a separate power supply?",
+        a: "No. The power supply is built into the light, so you only need the 5m AC cable that comes in the box.",
+      },
+      {
+        q: "Can I use my Bowens softbox with it?",
+        a: "Yes. It has a standard Bowens mount, so Bowens-mount softboxes, domes and modifiers fit.",
+      },
+      {
+        q: "Does it support DMX?",
+        a: "Yes, over USB-C. You need the amaran USB-C to 5-pin DMX adapter, which is sold separately.",
+      },
+      {
+        q: "Can it run on batteries?",
+        a: "No. It is an AC-powered light. Use mains power or a generator.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ray360c",
+        name: "Amaran Ray 360c",
+        price: 600_000,
+        includes: ["Amaran Ray 360c lens", "Amaran Ray 360c", "Amaran reflector", "Amaran AC power cable (5m)", "Bowens mount protection cover", "EPP carrying case", "(standard Amaran box contents; confirmed when you order)"],
+      },
+    ],
+  },
+  {
+    slug: "amaran-ray-660c",
+    brand: "Amaran",
+    name: "Amaran Ray 660c",
+    category: "Lenses",
+    tagline: "660W full-colour Bowens-mount COB light",
+    headline: "Amaran's brightest COB: 660W of colour from one AC cable.",
+    summary:
+      "The Amaran Ray 660c is the most powerful amaran COB light, with 660W of full-colour output and up to 38,500 lux at 1m bare. Like the Ray 360c it has the power supply built in, so one AC cable runs everything. The OmniColor engine gives CRI and TLCI 95+ and SSI scores of 87 (tungsten) and 80 (D56). It is IP54 weather resistant, uses a Bowens mount and can be run on the light, from the amaran app, or by DMX via USB-C for bigger studio setups.",
+    image: "/products/amaran-ray-660c/main.jpg",
+    hero: "/products/amaran-ray-660c/hero.jpg",
+    gallery: [
+      { src: "/products/amaran-ray-660c/main.jpg", alt: "Amaran Ray 660c full-colour COB light with reflector on its yoke, front three-quarter view" },
+      { src: "/products/amaran-ray-660c/g1.jpg", alt: "Amaran Ray 660c rear control panel on its yoke" },
+      { src: "/products/amaran-ray-660c/g2.jpg", alt: "Amaran Ray 660c with reflector, AC cable and carrying case" },
+    ],
+    stats: [
+      { value: "660W", label: "Max output" },
+      { value: "38,500 lux", label: "@ 1m, bare" },
+      { value: "95+", label: "CRI and TLCI" },
+      { value: "5.7kg", label: "Fixture weight" },
+    ],
+    highlights: [
+      {
+        title: "Most powerful amaran COB",
+        body: "Up to 45,904 lumens and 38,500 lux at 1m bare, enough to light larger spaces and wider frames.",
+        image: "/products/amaran-ray-660c/g1.jpg",
+      },
+      {
+        title: "All-in-one monolight",
+        body: "The first full-colour COB in its power class with a built-in power supply. One AC cable (100 to 240V) and you are set up.",
+        image: "/products/amaran-ray-660c/g2.jpg",
+      },
+      {
+        title: "True-to-life colour",
+        body: "OmniColor engine with CRI 95+, TLCI 95+, SSI 87 (P3200) and 80 (D56), and TM-30 Rf 94 / Rg 100. CCT runs 2,300K to 10,000K, expandable to 1,800K to 20,000K.",
+        image: "/products/amaran-ray-660c/hero.jpg",
+      },
+      {
+        title: "Studio control",
+        body: "FlowTurn knob and TFT screen, NFC pairing, the amaran app over Bluetooth (up to 80m), and DMX via USB-C with an optional adapter for consoles.",
+        image: "/products/amaran-ray-660c/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Studios and production houses", body: "Enough output to light large sets, or to push through big modifiers." },
+      { title: "Filmmakers", body: "Accurate colour and DMX control fit a proper lighting workflow." },
+      { title: "Event and outdoor shooters", body: "IP54 weather resistance handles light rain and dust." },
+    ],
+    notFor:
+      "needs a light that runs on batteries or packs into a small bag. It is AC-only and the head alone weighs 5.7kg.",
+    specs: [
+      { label: "Max power output", value: "660W" },
+      { label: "Max power draw", value: "750W" },
+      { label: "Light output", value: "38,500 lux @ 1m (bare)" },
+      { label: "Lumens", value: "45,904" },
+      { label: "CCT", value: "2,300K to 10,000K (expanded 1,800K to 20,000K)" },
+      { label: "CRI / TLCI", value: "95+ / 95+" },
+      { label: "SSI", value: "87 (P3200), 80 (D56)" },
+      { label: "TM-30", value: "Rf 94, Rg 100" },
+      { label: "Beam angle", value: "70 degrees bare, 45 degrees with reflector" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Power", value: "AC 100 to 240V, 50/60Hz (built-in power supply)" },
+      { label: "Control", value: "On-board, amaran app (Bluetooth, up to 80m), DMX via USB-C (adapter sold separately), NFC" },
+      { label: "Screen", value: "TFT" },
+      { label: "Cooling", value: "Active, max 28dBA" },
+      { label: "Weather resistance", value: "IP54" },
+      { label: "Size with yoke", value: "29.9 x 24.1 x 42.0cm" },
+      { label: "Weight", value: "5.7kg (fixture)" },
+    ],
+    specsNote:
+      "Photos: Amaran. Specifications are Amaran's. Box contents can vary by region, so message us to confirm exactly what's in the box with your order.",
+    faqs: [
+      {
+        q: "How does it compare with the Ray 360c?",
+        a: "It has the same all-in-one design and colour engine but over twice the output: 38,500 lux at 1m against 17,130 lux.",
+      },
+      {
+        q: "Does it need a separate power supply?",
+        a: "No. The power supply is built in, and a 5m AC cable comes in the box.",
+      },
+      {
+        q: "Does it support DMX?",
+        a: "Yes, over USB-C. You need the amaran USB-C to 5-pin DMX adapter, which is sold separately.",
+      },
+      {
+        q: "Can it run on batteries?",
+        a: "No. It is an AC-powered light. Use mains power or a generator.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "ray660c",
+        name: "Amaran Ray 660c",
+        price: 991_000,
+        includes: ["Amaran Ray 660c lens", "Amaran Ray 660c", "Amaran reflector", "Amaran AC power cable (5m)", "Bowens mount protection cover", "EPP carrying case", "(standard Amaran box contents; confirmed when you order)"],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {
