@@ -33340,6 +33340,347 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "sutefoto-p100-bi",
+    brand: "Sutefoto",
+    name: "Sutefoto P100 Bi",
+    category: "Lighting",
+    tagline: "A 100W bi-colour light that takes Bowens modifiers",
+    headline: "A 100W bi-colour LED with a Bowens mount, app control, six lighting effects and a battery option.",
+    summary:
+      "The Sutefoto P100 Bi is a compact 100W continuous LED for video, livestreams and portraits. You can adjust the colour temperature from warm to cool, control it from your phone, and fit any Bowens-mount softbox, lantern or reflector. It can also run on battery, so you can take it on location without a wall socket.",
+    image: "/products/sutefoto-p100-bi/main.jpg",
+    hero: "/products/sutefoto-p100-bi/hero.jpg",
+    gallery: [
+      { src: "/products/sutefoto-p100-bi/main.jpg", alt: "Sutefoto P100 Bi LED light with reflector" },
+      { src: "/products/sutefoto-p100-bi/g1.jpg", alt: "Sutefoto P100 Bi controlled from a phone app" },
+      { src: "/products/sutefoto-p100-bi/g2.jpg", alt: "Sutefoto P100 Bi in a parabolic softbox, held by hand" },
+    ],
+    stats: [
+      { value: "100W", label: "Power" },
+      { value: "Bi-colour", label: "Warm to cool" },
+      { value: "Bowens", label: "Mount" },
+      { value: "6", label: "Lighting effects" },
+    ],
+    highlights: [
+      {
+        title: "Fits standard modifiers",
+        body: "The Bowens mount takes the softboxes, lanterns, snoots and reflectors most studios already own.",
+        image: "/products/sutefoto-p100-bi/h1.jpg",
+      },
+      {
+        title: "Battery option for location work",
+        body: "It can run on battery, so you can put it in a softbox and work handheld or away from a power point.",
+        image: "/products/sutefoto-p100-bi/h2.jpg",
+      },
+      {
+        title: "Control from your phone",
+        body: "Change brightness and colour temperature from the app without walking back to the light.",
+        image: "/products/sutefoto-p100-bi/g1.jpg",
+      },
+      {
+        title: "Six built-in effects",
+        body: "Built-in effects such as flash and lightning add movement to music videos and short clips.",
+        image: "/products/sutefoto-p100-bi/main.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Content creators", body: "A strong key light for talking-head videos." },
+      { title: "Livestreamers", body: "Constant, adjustable light for long sessions." },
+      { title: "Portrait shooters", body: "Use your Bowens softboxes for soft light." },
+      { title: "Small studios", body: "An affordable first or second light." },
+    ],
+    notFor:
+      "Large sets or lighting from far away. For more output, look at the P160 Bi or P230 Bi.",
+    specs: [
+      { label: "Power", value: "100W" },
+      { label: "Colour", value: "Bi-colour (adjustable colour temperature)" },
+      { label: "Brightness", value: "58,600 lux (manufacturer figure)*" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Effects", value: "6 built-in lighting effects" },
+      { label: "Control", value: "On-light controls and phone app" },
+      { label: "Power options", value: "Mains or battery" },
+    ],
+    specsNote:
+      "*These specs are taken from Sutefoto's product images. The test distance for the lux figure isn't stated. Message us on WhatsApp to confirm details before you buy.",
+    faqs: [
+      {
+        q: "Will my Bowens softbox fit?",
+        a: "Yes. The P100 Bi has a standard Bowens mount, so Bowens-mount softboxes, lanterns and reflectors fit directly.",
+      },
+      {
+        q: "What's in the box?",
+        a: "Contents can vary by batch. Message us on WhatsApp and we'll confirm exactly what comes with the light before you pay.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 250_000,
+        includes: ["Sutefoto P100 Bi LED light"],
+      },
+    ],
+  },
+  {
+    slug: "sutefoto-p100-rgb",
+    brand: "Sutefoto",
+    name: "Sutefoto P100 RGB",
+    category: "Lighting",
+    tagline: "Full-colour RGB light with a Bowens mount",
+    headline: "An RGB LED with 36,000 colours, colour temperature from 2800K to 10000K, a Bowens mount and app control.",
+    summary:
+      "The Sutefoto P100 RGB works as a white light and a colour light. Use it as a clean key light from warm 2800K to cool 10000K, or pick from 36,000 colours for background washes, music videos and social content. It has a Bowens mount for standard modifiers, and you control it from your phone.",
+    image: "/products/sutefoto-p100-rgb/main.jpg",
+    hero: "/products/sutefoto-p100-rgb/hero.jpg",
+    gallery: [
+      { src: "/products/sutefoto-p100-rgb/main.jpg", alt: "Sutefoto P100 RGB LED light with reflector" },
+      { src: "/products/sutefoto-p100-rgb/g1.jpg", alt: "Sutefoto P100 RGB scenes in different colours with app control" },
+      { src: "/products/sutefoto-p100-rgb/g2.jpg", alt: "The same scene lit from 2800K to 10000K" },
+    ],
+    stats: [
+      { value: "36,000", label: "Colours" },
+      { value: "2800–10000K", label: "White light" },
+      { value: "Bowens", label: "Mount" },
+      { value: "App", label: "Control" },
+    ],
+    highlights: [
+      {
+        title: "Pick a colour from your phone",
+        body: "Choose any of 36,000 colours or a white light setting in the app, and the light changes straight away.",
+        image: "/products/sutefoto-p100-rgb/h1.jpg",
+      },
+      {
+        title: "White light from 2800K to 10000K",
+        body: "Match warm room light, daylight or a cool blue look without gels.",
+        image: "/products/sutefoto-p100-rgb/h2.jpg",
+      },
+      {
+        title: "Fits standard modifiers",
+        body: "The Bowens mount takes standard softboxes, lanterns and reflectors.",
+        image: "/products/sutefoto-p100-rgb/main.jpg",
+      },
+      {
+        title: "Colour for any mood",
+        body: "Light a background, add a coloured rim light or set the mood for a music video.",
+        image: "/products/sutefoto-p100-rgb/g1.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Content creators", body: "Coloured backgrounds that stand out on social media." },
+      { title: "Music videos", body: "Bold colour without buying a box of gels." },
+      { title: "Streamers", body: "Change your set's colour from your phone." },
+      { title: "Product shoots", body: "Coloured accents and clean white light from one unit." },
+    ],
+    notFor:
+      "If you only need white light, the P100 Bi costs less and does the same job.",
+    specs: [
+      { label: "Colour", value: "Full RGB, 36,000 colours" },
+      { label: "Colour temperature", value: "2800K to 10000K" },
+      { label: "Mount", value: "Bowens" },
+      { label: "Control", value: "On-light controls and phone app" },
+    ],
+    specsNote:
+      "*These specs are taken from Sutefoto's product images. Message us on WhatsApp to confirm power output and what's in the box before you buy.",
+    faqs: [
+      {
+        q: "What's the difference from the P100 Bi?",
+        a: "The P100 Bi only does white light, from warm to cool. The P100 RGB also does 36,000 colours for creative effects.",
+      },
+      {
+        q: "Will my Bowens softbox fit?",
+        a: "Yes. It has a standard Bowens mount.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 270_000,
+        includes: ["Sutefoto P100 RGB LED light"],
+      },
+    ],
+  },
+  {
+    slug: "sutefoto-p160-bi",
+    brand: "Sutefoto",
+    name: "Sutefoto P160 Bi",
+    category: "Lighting",
+    tagline: "Bright, accurate bi-colour light in a 1 kg body",
+    headline: "A bi-colour LED with CRI 96+, 81,300 lux at 0.5 m, a quiet fan, an LCD screen and app control.",
+    summary:
+      "The Sutefoto P160 Bi is a bi-colour LED monolight for video and photo work. It renders colour accurately at CRI 96+ and TLCI 95+, dims smoothly from 0 to 100%, and keeps cool with a fan that has a quiet mode. The body weighs about 1 kg, so it's easy to carry. You can control it from the LCD screen, the SS LED phone app or an optional 2.4G remote.",
+    image: "/products/sutefoto-p160-bi/main.jpg",
+    hero: "/products/sutefoto-p160-bi/hero.jpg",
+    gallery: [
+      { src: "/products/sutefoto-p160-bi/main.jpg", alt: "Sutefoto P160 Bi LED light with reflector" },
+      { src: "/products/sutefoto-p160-bi/g1.jpg", alt: "Two Sutefoto P-series lights, one warm and one cool" },
+      { src: "/products/sutefoto-p160-bi/g2.jpg", alt: "Cooling fan on the back of the Sutefoto P160 Bi" },
+    ],
+    stats: [
+      { value: "96+", label: "CRI" },
+      { value: "95+", label: "TLCI" },
+      { value: "81,300 lux", label: "At 0.5 m" },
+      { value: "≈1 kg", label: "Body weight" },
+    ],
+    highlights: [
+      {
+        title: "Small and light",
+        body: "The body weighs about 1 kg, so it's easy to carry, rig and set up quickly on location.",
+        image: "/products/sutefoto-p160-bi/h1.jpg",
+      },
+      {
+        title: "Control from your phone",
+        body: "Adjust brightness and colour temperature in the SS LED app, or add the optional 2.4G remote.",
+        image: "/products/sutefoto-p160-bi/h2.jpg",
+      },
+      {
+        title: "Accurate colour",
+        body: "CRI 96+ and TLCI 95+ keep skin tones and products looking natural on camera.",
+        image: "/products/sutefoto-p160-bi/g1.jpg",
+      },
+      {
+        title: "Quiet cooling",
+        body: "A fan keeps it cool on long takes, and a quiet mode helps when you're recording sound.",
+        image: "/products/sutefoto-p160-bi/g2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Video creators", body: "Accurate, flicker-free key light for interviews." },
+      { title: "Small studios", body: "Bright enough for softboxes and diffusion." },
+      { title: "Product photography", body: "High CRI for true-to-life colour." },
+      { title: "Location shoots", body: "A light body that's easy to carry." },
+    ],
+    notFor:
+      "If you need more output for bigger modifiers or a larger space, the P230 Bi is about 50% brighter.",
+    specs: [
+      { label: "Colour", value: "Bi-colour (adjustable colour temperature)" },
+      { label: "Brightness", value: "81,300 lux at 0.5 m, 5600K, with standard reflector" },
+      { label: "Colour accuracy", value: "CRI 96+, TLCI 95+" },
+      { label: "Dimming", value: "0 to 100%" },
+      { label: "Control", value: "LCD screen, SS LED app, optional 2.4G remote" },
+      { label: "Cooling", value: "Fan with quiet mode" },
+      { label: "Weight", value: "About 1 kg (body)" },
+    ],
+    specsNote:
+      "*These specs are taken from Sutefoto's product images. Message us on WhatsApp to confirm power output, mount and what's in the box before you buy.",
+    faqs: [
+      {
+        q: "How is it different from the P230 Bi?",
+        a: "The P230 Bi has the same features but is brighter: 123,000 lux at 0.5 m against 81,300 lux for the P160 Bi.",
+      },
+      {
+        q: "Is the remote included?",
+        a: "The 2.4G remote is optional. Ask us on WhatsApp if you'd like one with your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 300_000,
+        includes: ["Sutefoto P160 Bi LED light"],
+      },
+    ],
+  },
+  {
+    slug: "sutefoto-p230-bi",
+    brand: "Sutefoto",
+    name: "Sutefoto P230 Bi",
+    category: "Lighting",
+    tagline: "The brightest bi-colour light in Sutefoto's P series",
+    headline: "A bi-colour LED with 123,000 lux at 0.5 m, CRI 96+, a quiet fan, an LCD screen and app control.",
+    summary:
+      "The Sutefoto P230 Bi is the brightest bi-colour light in Sutefoto's P series. It puts out 123,000 lux at 0.5 m with the standard reflector, with CRI 96+ and TLCI 95+ for accurate colour. It dims smoothly from 0 to 100%, and a fan with a quiet mode keeps it cool. The body weighs about 1 kg, and you control it from the LCD screen, the SS LED app or an optional 2.4G remote.",
+    image: "/products/sutefoto-p230-bi/main.jpg",
+    hero: "/products/sutefoto-p230-bi/hero.jpg",
+    gallery: [
+      { src: "/products/sutefoto-p230-bi/main.jpg", alt: "Sutefoto P230 Bi LED light with reflector" },
+      { src: "/products/sutefoto-p230-bi/g1.jpg", alt: "Two Sutefoto P-series lights, one warm and one cool" },
+      { src: "/products/sutefoto-p230-bi/g2.jpg", alt: "Cooling fan on the back of the Sutefoto P230 Bi" },
+    ],
+    stats: [
+      { value: "123,000 lux", label: "At 0.5 m" },
+      { value: "96+", label: "CRI" },
+      { value: "95+", label: "TLCI" },
+      { value: "≈1 kg", label: "Body weight" },
+    ],
+    highlights: [
+      {
+        title: "Small and light",
+        body: "The body weighs about 1 kg, so you can carry it and set it up easily.",
+        image: "/products/sutefoto-p230-bi/h1.jpg",
+      },
+      {
+        title: "Control from your phone",
+        body: "Adjust brightness and colour temperature in the SS LED app, or add the optional 2.4G remote.",
+        image: "/products/sutefoto-p230-bi/h2.jpg",
+      },
+      {
+        title: "Bright enough for big modifiers",
+        body: "123,000 lux at 0.5 m gives you enough output for large softboxes, diffusion and bouncing.",
+        image: "/products/sutefoto-p230-bi/g1.jpg",
+      },
+      {
+        title: "Quiet cooling",
+        body: "A fan keeps it cool on long takes, and a quiet mode helps when you're recording sound.",
+        image: "/products/sutefoto-p230-bi/g2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Video productions", body: "A strong key light for interviews and short films." },
+      { title: "Studios", body: "Enough output for large softboxes." },
+      { title: "Product and food shoots", body: "High CRI for accurate colour." },
+      { title: "Events and churches", body: "Bright, steady light for long sessions." },
+    ],
+    notFor:
+      "Small desk setups. If you're lighting a single person up close, the P100 Bi or P160 Bi costs less.",
+    specs: [
+      { label: "Colour", value: "Bi-colour (adjustable colour temperature)" },
+      { label: "Brightness", value: "123,000 lux at 0.5 m, 5600K, with standard reflector" },
+      { label: "Colour accuracy", value: "CRI 96+, TLCI 95+" },
+      { label: "Dimming", value: "0 to 100%" },
+      { label: "Control", value: "LCD screen, SS LED app, optional 2.4G remote" },
+      { label: "Cooling", value: "Fan with quiet mode" },
+      { label: "Weight", value: "About 1 kg (body)" },
+    ],
+    specsNote:
+      "*These specs are taken from Sutefoto's product images. Message us on WhatsApp to confirm power output, mount and what's in the box before you buy.",
+    faqs: [
+      {
+        q: "How is it different from the P160 Bi?",
+        a: "It has the same features but is about 50% brighter: 123,000 lux at 0.5 m against 81,300 lux for the P160 Bi.",
+      },
+      {
+        q: "Is the remote included?",
+        a: "The 2.4G remote is optional. Ask us on WhatsApp if you'd like one with your order.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 350_000,
+        includes: ["Sutefoto P230 Bi LED light"],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {
