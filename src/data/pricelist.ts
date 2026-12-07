@@ -590,10 +590,10 @@ export const priceList: PriceCategory[] = [
         items: [
           ["Hollyland Pyro H", 500_000, "hollyland-pyro-h"],
           ["Hollyland Pyro S", 600_000, "hollyland-pyro-s"],
-          ["Hollyland Mars 300", 650_000],
+          ["Hollyland Mars 300", 650_000, "hollyland-mars-300-pro"],
           ["Hollyland Mars 300 Pro", 700_000, "hollyland-mars-300-pro"],
           ["Hollyland Mars 400 Pro", 850_000],
-          ["Hollyland Mars 400S", 900_000],
+          ["Hollyland Mars 400S", 900_000, "hollyland-mars-400s-pro"],
           ["Hollyland Mars 400S Pro", 900_000, "hollyland-mars-400s-pro"],
           ["Hollyland Mars 4K", 1_000_000, "hollyland-mars-4k"],
           ["DJI SDR Transmission Combo", 1_150_000, "dji-sdr-transmission"],
