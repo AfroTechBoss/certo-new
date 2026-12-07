@@ -33952,6 +33952,279 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "sennheiser-ew-112p-g4",
+    brand: "Sennheiser",
+    name: "Sennheiser EW 112P G4 Wireless Lavalier Set",
+    category: "Audio",
+    tagline: "Broadcast-grade wireless lav for your camera",
+    headline:
+      "The Sennheiser EW 112P G4 is a camera-mount UHF lavalier set with an SK 100 G4 bodypack, ME 2 clip-on mic and EK 100 G4 receiver, up to 100 m range and about 8 hours on AA batteries.",
+    summary:
+      "The EW 112P G4 is the wireless lavalier set you see on news crews, wedding videographers and documentary shoots. The presenter wears the SK 100 G4 bodypack with the ME 2 omnidirectional clip-on mic, and the EK 100 G4 receiver sits on your camera's shoe and feeds it through a 3.5 mm or XLR cable. It covers up to 100 m, runs about 8 hours on two AA batteries per unit, and has 20 frequency banks with factory-preset channels, so you can find a clean channel quickly at busy events.",
+    image: "/products/sennheiser-ew-112p-g4/main.jpg",
+    hero: "/products/sennheiser-ew-112p-g4/hero.jpg",
+    gallery: [
+      { src: "/products/sennheiser-ew-112p-g4/main.jpg", alt: "Sennheiser EW 112P G4 bodypack transmitter, ME 2 mic and EK 100 G4 receiver" },
+      { src: "/products/sennheiser-ew-112p-g4/g1.jpg", alt: "Sennheiser EK 100 G4 camera receiver" },
+      { src: "/products/sennheiser-ew-112p-g4/g2.jpg", alt: "Sennheiser SK 100 G4 bodypack transmitter" },
+    ],
+    stats: [
+      { value: "100 m", label: "Range" },
+      { value: "~8 h", label: "On AA batteries" },
+      { value: "20", label: "Frequency banks" },
+      { value: "ME 2", label: "Omni clip-on mic" },
+    ],
+    highlights: [
+      {
+        title: "Made for the camera",
+        body: "The EK 100 G4 receiver mounts on the camera shoe and plugs in with the 3.5 mm cable or the XLR adapter cable, both in the box.",
+        image: "/products/sennheiser-ew-112p-g4/g1.jpg",
+      },
+      {
+        title: "Discreet clip-on mic",
+        body: "The ME 2 is a small omnidirectional lav that clips to a collar or lapel and picks up clear speech without pointing it exactly at the mouth.",
+        image: "/products/sennheiser-ew-112p-g4/main.jpg",
+      },
+      {
+        title: "Finds a clean channel fast",
+        body: "Twenty frequency banks with factory-preset, intermodulation-free channels help you avoid interference at weddings, events and crowded venues.",
+        image: "/products/sennheiser-ew-112p-g4/g2.jpg",
+      },
+      {
+        title: "Runs on AA batteries",
+        body: "Each unit takes two AA batteries for about 8 hours, so a quick swap keeps you going through a long shoot.",
+        image: "/products/sennheiser-ew-112p-g4/h1.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Wedding and event videographers", body: "Reliable wireless audio for vows and speeches." },
+      { title: "News and documentary crews", body: "Clean interview sound on location." },
+      { title: "Church and conference media", body: "Mic a speaker and record straight to camera." },
+      { title: "YouTubers and filmmakers", body: "A step up from compact 2.4 GHz kits." },
+    ],
+    notFor:
+      "Handheld interviews or stage singing. For a handheld mic, look at the EW 135P G4.",
+    specs: [
+      { label: "In the box", value: "EK 100 G4 receiver, SK 100 G4 bodypack, ME 2 mic, 4 AA batteries, CA 2 camera adapter, CL 1 3.5 mm cable, CL 100 XLR to 3.5 mm cable" },
+      { label: "Range", value: "Up to 100 m" },
+      { label: "Operating time", value: "Typically 8 hours (2 AA batteries per unit)" },
+      { label: "Channels", value: "20 banks with up to 12 factory-preset channels each, plus 1 programmable bank" },
+      { label: "Microphone", value: "ME 2, omnidirectional condenser" },
+      { label: "Frequency response", value: "Mic input 80 – 18,000 Hz" },
+      { label: "Receiver output", value: "3.5 mm jack, up to +12 dBu" },
+      { label: "Weight", value: "About 160 g per unit with batteries" },
+    ],
+    specsNote:
+      "Specs are from Sennheiser's product specification sheet. The G4 series has been replaced at Sennheiser, and each set is built for one frequency range (for example A, B, G or K+). Message us on WhatsApp to confirm which range we have before you buy.",
+    faqs: [
+      {
+        q: "Does it work with any camera?",
+        a: "It works with any camera that has a 3.5 mm mic input or an XLR input. Both cables come in the box.",
+      },
+      {
+        q: "Which frequency range is it?",
+        a: "Each set is built for one frequency range. Message us on WhatsApp and we'll confirm the range of the set we have.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Lavalier set",
+        price: 1_000_000,
+        includes: ["EK 100 G4 receiver", "SK 100 G4 bodypack transmitter", "ME 2 clip-on mic", "Camera mount and cables"],
+      },
+    ],
+  },
+  {
+    slug: "sennheiser-ew-135p-g4",
+    brand: "Sennheiser",
+    name: "Sennheiser EW 135P G4 Wireless Handheld Set",
+    category: "Audio",
+    tagline: "Rugged wireless handheld mic for reporters and hosts",
+    headline:
+      "The Sennheiser EW 135P G4 pairs an SKM 100 G4 handheld mic with an MMD 835-1 cardioid head and an EK 100 G4 camera receiver, with up to 100 m range and about 8 hours on AA batteries.",
+    summary:
+      "The EW 135P G4 is the wireless handheld set for reporters, presenters and MCs. The SKM 100 G4 handheld uses the rugged MMD 835-1 cardioid head, the same capsule as the Sennheiser e 835, so it focuses on the voice and rejects noise from the sides and back. The EK 100 G4 receiver mounts on your camera and feeds it through a 3.5 mm or XLR cable. It covers up to 100 m and runs about 8 hours on two AA batteries per unit.",
+    image: "/products/sennheiser-ew-135p-g4/main.jpg",
+    hero: "/products/sennheiser-ew-135p-g4/hero.jpg",
+    gallery: [
+      { src: "/products/sennheiser-ew-135p-g4/main.jpg", alt: "Sennheiser EW 135P G4 handheld microphone and EK 100 G4 receiver" },
+      { src: "/products/sennheiser-ew-135p-g4/g1.jpg", alt: "Sennheiser SKM 100 G4 handheld transmitter display" },
+      { src: "/products/sennheiser-ew-135p-g4/g2.jpg", alt: "Sennheiser EK 100 G4 camera receiver" },
+    ],
+    stats: [
+      { value: "100 m", label: "Range" },
+      { value: "~8 h", label: "On AA batteries" },
+      { value: "Cardioid", label: "MMD 835-1 head" },
+      { value: "20", label: "Frequency banks" },
+    ],
+    highlights: [
+      {
+        title: "Tough handheld for the field",
+        body: "The MMD 835-1 head is built for street interviews and outdoor events, and it focuses on the voice in front of it.",
+        image: "/products/sennheiser-ew-135p-g4/main.jpg",
+      },
+      {
+        title: "Clear display on the handle",
+        body: "The SKM 100 G4 shows the channel, frequency and battery level, so you can check the mic before you go live.",
+        image: "/products/sennheiser-ew-135p-g4/g1.jpg",
+      },
+      {
+        title: "Straight into your camera",
+        body: "The EK 100 G4 receiver sits on the camera shoe and connects with the 3.5 mm cable or the XLR adapter cable, both included.",
+        image: "/products/sennheiser-ew-135p-g4/g2.jpg",
+      },
+      {
+        title: "Runs on AA batteries",
+        body: "Two AA batteries per unit give about 8 hours. Swap them in seconds between takes.",
+        image: "/products/sennheiser-ew-135p-g4/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "TV and online reporters", body: "Vox pops and interviews on the street." },
+      { title: "MCs and event hosts", body: "A wireless mic recorded straight to camera." },
+      { title: "Church and conference media", body: "Capture speakers and Q&A sessions." },
+      { title: "Video podcasters", body: "A classic handheld look on camera." },
+    ],
+    notFor:
+      "Hands-free recording. For a clip-on mic, look at the EW 112P G4 lavalier set.",
+    specs: [
+      { label: "In the box", value: "EK 100 G4 receiver, SKM 100 G4 handheld with MMD 835-1 head, MZQ 1 mic clamp, 4 AA batteries, CA 2 camera adapter, CL 1 3.5 mm cable, CL 100 XLR to 3.5 mm cable" },
+      { label: "Microphone head", value: "MMD 835-1, cardioid dynamic" },
+      { label: "Range", value: "Up to 100 m" },
+      { label: "Operating time", value: "Typically 8 hours (2 AA batteries per unit)" },
+      { label: "Channels", value: "20 banks with up to 12 factory-preset channels each, plus 1 programmable bank" },
+      { label: "Receiver output", value: "3.5 mm jack, up to +12 dBu" },
+    ],
+    specsNote:
+      "Specs are from Sennheiser's product specification sheet. The G4 series has been replaced at Sennheiser, and each set is built for one frequency range (for example A, B, G or K+). Message us on WhatsApp to confirm which range we have before you buy.",
+    faqs: [
+      {
+        q: "Can I use it with a mixer instead of a camera?",
+        a: "Yes. The receiver's output can go to a mixer or recorder with the XLR adapter cable in the box.",
+      },
+      {
+        q: "Which frequency range is it?",
+        a: "Each set is built for one frequency range. Message us on WhatsApp and we'll confirm the range of the set we have.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Handheld set",
+        price: 1_000_000,
+        includes: ["EK 100 G4 receiver", "SKM 100 G4 handheld with MMD 835-1 head", "MZQ 1 mic clamp", "Camera mount and cables"],
+      },
+    ],
+  },
+  {
+    slug: "rode-vlogger-kit",
+    brand: "Rode",
+    name: "Rode Vlogger Kit",
+    category: "Audio",
+    tagline: "A complete phone filmmaking kit: mic, light and tripod",
+    headline:
+      "The Rode Vlogger Kit puts a directional mic, the MicroLED light and a tripod with a gimbal head on your phone, in Universal (3.5 mm), Lightning or USB-C editions.",
+    summary:
+      "The Rode Vlogger Kit turns your phone into a small filmmaking rig. A directional mic picks up your voice and cuts background noise, the MicroLED light lights your face for over four hours on a charge, and the tripod works as a handheld grip or a stand. An all-metal mount with rubber grips holds phones 65 mm to 85 mm wide. Choose the edition that matches your phone: Universal with the VideoMicro on a 3.5 mm cable, Lightning with the VideoMic Me-L for iPhone, or USB-C with the VideoMic Me-C for Android.",
+    image: "/products/rode-vlogger-kit/main.jpg",
+    hero: "/products/rode-vlogger-kit/hero.jpg",
+    gallery: [
+      { src: "/products/rode-vlogger-kit/main.jpg", alt: "Rode Vlogger Kit Universal with VideoMicro, MicroLED and tripod" },
+      { src: "/products/rode-vlogger-kit/g1.jpg", alt: "Rode Vlogger Kit Lightning edition on a tripod" },
+      { src: "/products/rode-vlogger-kit/g2.jpg", alt: "Rode Vlogger Kit USB-C edition on a tripod" },
+      { src: "/products/rode-vlogger-kit/h1.jpg", alt: "Creator filming with the Rode Vlogger Kit USB-C" },
+    ],
+    stats: [
+      { value: "3", label: "Editions" },
+      { value: "4+ h", label: "MicroLED run time" },
+      { value: "65–85 mm", label: "Phone width" },
+      { value: "3-in-1", label: "Mic, light, tripod" },
+    ],
+    highlights: [
+      {
+        title: "Better sound than your phone's mic",
+        body: "The directional mic focuses on the person in front of the phone and reduces background noise.",
+        image: "/products/rode-vlogger-kit/h1.jpg",
+      },
+      {
+        title: "Light where you need it",
+        body: "The MicroLED runs for over four hours on a single charge and lifts your face in dim rooms.",
+        image: "/products/rode-vlogger-kit/main.jpg",
+      },
+      {
+        title: "Handheld or on a table",
+        body: "The three-position tripod works as a grip, a selfie handle or a stand, and the gimbal head lets you angle the phone accurately.",
+        image: "/products/rode-vlogger-kit/g1.jpg",
+      },
+      {
+        title: "Ready for outdoor shoots",
+        body: "A furry windshield comes in the kit to cut wind noise when you film outside.",
+        image: "/products/rode-vlogger-kit/h2.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Phone vloggers", body: "Everything in one box to start filming." },
+      { title: "Small businesses", body: "Product videos and reels with clear sound." },
+      { title: "Students and teachers", body: "Online lessons and presentations." },
+      { title: "Church and event media", body: "Quick phone recordings and lives." },
+    ],
+    notFor:
+      "Recording people far from the phone. For interviews at a distance, a wireless lav system such as the Rode Wireless GO II is a better fit.",
+    specs: [
+      { label: "Universal edition", value: "VideoMicro (3.5 mm), DCS-1 dual cold shoe mount, Rycote Lyre shock mount, WS9 furry windshield" },
+      { label: "Lightning edition", value: "VideoMic Me-L for iPhone and iPad with a Lightning port (iOS 11 or later), mic clip, furry windshield" },
+      { label: "USB-C edition", value: "VideoMic Me-C for USB-C phones on Android 10 or later, mic clip, furry windshield" },
+      { label: "Light", value: "MicroLED, over 4 hours per charge" },
+      { label: "Tripod", value: "Three-position tripod with gimbal head" },
+      { label: "Phone mount", value: "All-metal with rubber grips, for phones 65 – 85 mm wide" },
+    ],
+    specsNote:
+      "Kit contents are from Rode's product pages. Message us on WhatsApp to confirm which edition is in stock before you buy.",
+    faqs: [
+      {
+        q: "Which edition should I pick?",
+        a: "Pick Lightning for an iPhone with a Lightning port and USB-C for an Android phone with USB-C. Pick Universal if your phone has a 3.5 mm headphone jack or you want to use the mic on a camera too.",
+      },
+      {
+        q: "Will it work with an iPhone 15 or later?",
+        a: "Newer iPhones have USB-C instead of Lightning. Rode lists the USB-C edition for Android 10 or later, so message us on WhatsApp and we'll help you choose before you buy.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "universal",
+        name: "Universal (3.5 mm)",
+        price: 230_000,
+        includes: ["VideoMicro", "MicroLED", "Tripod with gimbal head", "Phone mount", "Dual cold shoe mount", "Furry windshield"],
+      },
+      {
+        id: "lightning",
+        name: "Lightning (iPhone)",
+        price: 230_000,
+        includes: ["VideoMic Me-L", "MicroLED", "Tripod with gimbal head", "Phone mount", "Mic clip", "Furry windshield"],
+      },
+      {
+        id: "usb-c",
+        name: "USB-C (Android)",
+        price: 230_000,
+        includes: ["VideoMic Me-C", "MicroLED", "Tripod with gimbal head", "Phone mount", "Mic clip", "Furry windshield"],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {
