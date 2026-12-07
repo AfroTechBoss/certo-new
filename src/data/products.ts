@@ -34599,6 +34599,337 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "godox-ad200",
+    brand: "Godox",
+    name: "Godox AD200",
+    category: "Lighting",
+    tagline: "200Ws of flash that fits in a pocket.",
+    headline: "The AD200 packs 200Ws into a pocket-sized body, with a speedlite head and a bare-bulb head you can swap in seconds and the Godox 2.4G X wireless system built in.",
+    summary: "The Godox AD200 is a battery-powered pocket flash with about three times the power of a typical speedlite. It comes with two interchangeable heads: a speedlite-style fresnel head with an LED modelling lamp (GN52) and a bare-bulb head (GN60 at ISO 100) that spreads light evenly into softboxes and umbrellas. The Godox 2.4G X wireless system is built in, so it works as master or slave with Godox triggers and flashes, with TTL for Canon (E-TTL II), Nikon (i-TTL) and Sony. A 14.4 V / 2900 mAh lithium battery gives about 520 full-power flashes, with recycling from 0.01 to 2.1 seconds.",
+    image: "/products/godox-ad200/main.jpg",
+    hero: "/products/godox-ad200/hero.jpg",
+    gallery: [
+      {
+        src: "/products/godox-ad200/main.jpg",
+        alt: "Godox AD200 with speedlite head and bare-bulb head",
+      },
+      {
+        src: "/products/godox-ad200/g1.jpg",
+        alt: "Godox AD200 with both interchangeable heads",
+      },
+      {
+        src: "/products/godox-ad200/g2.jpg",
+        alt: "Godox AD200 rear LCD and controls",
+      },
+      {
+        src: "/products/godox-ad200/g3.jpg",
+        alt: "Godox AD200 in a jeans pocket",
+      },
+    ],
+    stats: [
+      {
+        value: "200Ws",
+        label: "Power",
+      },
+      {
+        value: "GN60",
+        label: "Bare bulb, ISO 100",
+      },
+      {
+        value: "520",
+        label: "Full-power flashes",
+      },
+      {
+        value: "2.4G X",
+        label: "Wireless",
+      },
+    ],
+    highlights: [
+      {
+        title: "Two heads in the box",
+        body: "Swap between a speedlite-style fresnel head with an LED modelling lamp and a bare-bulb head for modifiers.",
+        image: "/products/godox-ad200/h1.jpg",
+      },
+      {
+        title: "Godox X wireless built in",
+        body: "Control it from a Godox X1, XPro or other X-system trigger, or use it as a master for other Godox lights.",
+        image: "/products/godox-ad200/h2.jpg",
+      },
+      {
+        title: "TTL or manual",
+        body: "Supports Canon E-TTL II, Nikon i-TTL and Sony TTL, plus full manual control from the rear panel.",
+        image: "/products/godox-ad200/h3.jpg",
+      },
+      {
+        title: "Takes real modifiers",
+        body: "Bare-bulb output fills softboxes, beauty dishes and umbrellas far more evenly than a speedlite.",
+        image: "/products/godox-ad200/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Outdoor portraits",
+        body: "Enough power to compete with daylight.",
+      },
+      {
+        title: "Weddings",
+        body: "Small enough to carry all day.",
+      },
+      {
+        title: "Location shoots",
+        body: "No mains power or cables needed.",
+      },
+      {
+        title: "Small studios",
+        body: "A compact light for softboxes.",
+      },
+    ],
+    notFor: "Anyone buying new at this price. The newer AD200Pro II costs the same here, so ask us to compare both before you buy.",
+    specs: [
+      {
+        label: "Power",
+        value: "200Ws",
+      },
+      {
+        label: "Guide number",
+        value: "GN60 (bare bulb), GN52 (speedlite head), m, ISO 100",
+      },
+      {
+        label: "Heads",
+        value: "Speedlite fresnel head with LED modelling lamp; bare-bulb head",
+      },
+      {
+        label: "TTL",
+        value: "Canon E-TTL II, Nikon i-TTL, Sony TTL",
+      },
+      {
+        label: "Wireless",
+        value: "Godox 2.4G X system, master or slave",
+      },
+      {
+        label: "Battery",
+        value: "14.4 V / 2900 mAh lithium",
+      },
+      {
+        label: "Recycle time",
+        value: "0.01–2.1 s",
+      },
+      {
+        label: "Full-power flashes",
+        value: "About 520",
+      },
+    ],
+    specsNote: "Figures are Godox's. Godox has since released the AD200Pro and AD200Pro II, so stock of the original AD200 is limited. We confirm the box contents before you pay.",
+    faqs: [
+      {
+        q: "Do I need a trigger?",
+        a: "For off-camera TTL or remote control, yes: use a Godox X-system trigger such as the X1, XPro or X2T for your camera brand.",
+      },
+      {
+        q: "Which head should I use?",
+        a: "The speedlite head for a punchy, direct light, and the bare-bulb head inside softboxes or umbrellas.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Godox AD200",
+        price: 500_000,
+        includes: [
+          "AD200 flash",
+          "Speedlite head",
+          "Bare-bulb head",
+          "Lithium battery",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "godox-v860ii",
+    brand: "Godox",
+    name: "Godox V860II",
+    category: "Lighting",
+    tagline: "A TTL speedlite with a lithium battery and Godox X wireless.",
+    headline: "The V860II is a GN60 TTL speedlite for Canon or Nikon, with HSS to 1/8000, a 20–200 mm zoom head and a 2000 mAh lithium battery that gives about 650 full-power flashes.",
+    summary: "The Godox V860II is an on-camera speedlite that runs on a rechargeable lithium battery instead of AAs. It supports TTL (E-TTL II on the Canon version, i-TTL on the Nikon version) and manual flash in 22 steps from 1/1 to 1/128, high-speed sync up to 1/8000 s, first- and second-curtain sync, multi flash, flash exposure compensation and bracketing. The head zooms from 20 to 200 mm (14 mm with the wide panel) and tilts and swivels for bounce. The Godox 2.4G X wireless system is built in, with 32 channels, groups A, B and C, and a range of about 100 m, so it can trigger or be triggered by other Godox flashes. The 11.1 V / 2000 mAh battery recycles in under 1.5 s and lasts about 650 full-power flashes.",
+    image: "/products/godox-v860ii/main.jpg",
+    hero: "/products/godox-v860ii/hero.jpg",
+    gallery: [
+      {
+        src: "/products/godox-v860ii/main.jpg",
+        alt: "Godox V860II speedlites for Canon, Nikon and Sony",
+      },
+      {
+        src: "/products/godox-v860ii/g1.jpg",
+        alt: "Godox V860II flash head",
+      },
+      {
+        src: "/products/godox-v860ii/g2.jpg",
+        alt: "Godox V860II lithium battery",
+      },
+      {
+        src: "/products/godox-v860ii/g3.jpg",
+        alt: "Godox V860II hot shoe and ports",
+      },
+    ],
+    stats: [
+      {
+        value: "GN60",
+        label: "ISO 100, 200 mm",
+      },
+      {
+        value: "1/8000",
+        label: "HSS",
+      },
+      {
+        value: "650",
+        label: "Full-power flashes",
+      },
+      {
+        value: "<1.5 s",
+        label: "Recycle time",
+      },
+    ],
+    highlights: [
+      {
+        title: "Full TTL",
+        body: "E-TTL II on the Canon version and i-TTL on the Nikon version, with manual mode in 22 steps.",
+        image: "/products/godox-v860ii/h1.jpg",
+      },
+      {
+        title: "Godox X wireless",
+        body: "Built-in 2.4G radio with 32 channels and groups A, B and C, plus optical master and slave modes.",
+        image: "/products/godox-v860ii/h2.jpg",
+      },
+      {
+        title: "Lithium battery",
+        body: "The 2000 mAh pack gives about 650 full-power flashes and recycles in under 1.5 seconds.",
+        image: "/products/godox-v860ii/h3.jpg",
+      },
+      {
+        title: "HSS and more",
+        body: "High-speed sync to 1/8000 s, second-curtain sync, multi flash, FEC and FEB.",
+        image: "/products/godox-v860ii/h4.jpg",
+      },
+    ],
+    idealFor: [
+      {
+        title: "Events",
+        body: "Fast recycling for long receptions.",
+      },
+      {
+        title: "Weddings",
+        body: "TTL for changing light.",
+      },
+      {
+        title: "Portraits",
+        body: "HSS for wide apertures outdoors.",
+      },
+      {
+        title: "Off-camera setups",
+        body: "Pairs with Godox triggers and lights.",
+      },
+    ],
+    notFor: "Sony or Fujifilm shooters. We stock the Canon and Nikon versions only. The newer V860III is also in stock.",
+    specs: [
+      {
+        label: "Versions",
+        value: "V860II-C (Canon E-TTL II), V860II-N (Nikon i-TTL)",
+      },
+      {
+        label: "Guide number",
+        value: "60 m (ISO 100, 200 mm)",
+      },
+      {
+        label: "Power output",
+        value: "1/1 to 1/128, 22 steps",
+      },
+      {
+        label: "Zoom",
+        value: "20–200 mm (14 mm with wide panel)",
+      },
+      {
+        label: "Swivel / tilt",
+        value: "0–360° horizontal, −7° to 90° vertical",
+      },
+      {
+        label: "Flash duration",
+        value: "1/300 to 1/20000 s",
+      },
+      {
+        label: "Sync",
+        value: "HSS to 1/8000 s, first- and second-curtain",
+      },
+      {
+        label: "Wireless",
+        value: "Godox 2.4G (32 channels, groups A/B/C, ~100 m); optical master/slave",
+      },
+      {
+        label: "Battery",
+        value: "11.1 V / 2000 mAh Li-ion",
+      },
+      {
+        label: "Recycle time",
+        value: "Under 1.5 s",
+      },
+      {
+        label: "Full-power flashes",
+        value: "About 650",
+      },
+      {
+        label: "Colour temperature",
+        value: "5600 ± 200 K",
+      },
+      {
+        label: "Size",
+        value: "64 × 76 × 190 mm",
+      },
+      {
+        label: "Weight",
+        value: "430 g without battery, 540 g with battery",
+      },
+    ],
+    specsNote: "Figures are Godox's. Godox has since released the V860III, so stock of the V860II is limited. We confirm the box contents before you pay.",
+    faqs: [
+      {
+        q: "Will the Canon version work on a Nikon?",
+        a: "Only in basic manual mode. Pick the version that matches your camera for TTL and HSS.",
+      },
+      {
+        q: "Can it trigger an AD200 or other Godox flashes?",
+        a: "Yes. As a 2.4G master it can control other Godox X-system flashes and strobes.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "canon",
+        name: "Godox V860II-C (Canon)",
+        price: 150_000,
+        includes: [
+          "V860II-C flash",
+          "Li-ion battery",
+        ],
+      },
+      {
+        id: "nikon",
+        name: "Godox V860II-N (Nikon)",
+        price: 150_000,
+        includes: [
+          "V860II-N flash",
+          "Li-ion battery",
+        ],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {
