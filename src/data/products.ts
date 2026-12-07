@@ -34225,6 +34225,380 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "blackmagic-atem-television-studio-pro-4k",
+    brand: "Blackmagic Design",
+    name: "Blackmagic ATEM Television Studio Pro 4K",
+    category: "Live production",
+    tagline: "An 8-input Ultra HD switcher with its own control panel built in.",
+    headline:
+      "The ATEM Television Studio Pro 4K switches eight 12G-SDI cameras up to 2160p60, with a built-in control panel, Fairlight audio, chroma key and talkback.",
+    summary:
+      "The ATEM Television Studio Pro 4K is a broadcast switcher and control panel in one desktop unit. It takes eight 12G-SDI inputs in HD or Ultra HD up to 2160p60, and every input has re-sync and a standards converter, so cameras running different formats still switch cleanly. The program goes out on nine SDI outputs plus an aux, and a 10-view multiview runs on SDI and HDMI at the same time. A 12-input Fairlight audio mixer adds compression, gating, limiting and 6-band EQ, and the two XLR inputs bring in microphones or a desk feed. You also get an advanced chroma keyer, two downstream keyers, a media pool for stills and motion clips, talkback for camera operators and camera control from the panel.",
+    image: "/products/blackmagic-atem-television-studio-pro-4k/main.jpg",
+    hero: "/products/blackmagic-atem-television-studio-pro-4k/hero.jpg",
+    gallery: [
+      { src: "/products/blackmagic-atem-television-studio-pro-4k/main.jpg", alt: "Blackmagic ATEM Television Studio Pro 4K switcher" },
+      { src: "/products/blackmagic-atem-television-studio-pro-4k/g1.jpg", alt: "ATEM Television Studio Pro 4K built-in control panel from above" },
+      { src: "/products/blackmagic-atem-television-studio-pro-4k/g2.jpg", alt: "ATEM Television Studio Pro 4K rear panel with SDI and XLR connections" },
+    ],
+    stats: [
+      { value: "8", label: "12G-SDI inputs" },
+      { value: "2160p60", label: "Max video format" },
+      { value: "12", label: "Fairlight audio inputs" },
+      { value: "10", label: "Multiview windows" },
+    ],
+    highlights: [
+      {
+        title: "Switcher and panel in one",
+        body: "The control panel is built into the unit, with program and preview buttons, transition controls and camera control for Blackmagic cameras.",
+        image: "/products/blackmagic-atem-television-studio-pro-4k/h1.jpg",
+      },
+      {
+        title: "Eight inputs, any format",
+        body: "Every SDI input has re-sync and a format converter, so cameras running different HD and Ultra HD formats still switch cleanly.",
+        image: "/products/blackmagic-atem-television-studio-pro-4k/h2.jpg",
+      },
+      {
+        title: "Fairlight audio",
+        body: "A 12-input mixer with compressor, gate, limiter and 6-band EQ on every input, plus two XLR inputs for microphones or a desk feed.",
+        image: "/products/blackmagic-atem-television-studio-pro-4k/h3.jpg",
+      },
+      {
+        title: "Keys, graphics and talkback",
+        body: "An advanced chroma keyer, two downstream keyers, a media pool for stills and clips, and talkback for your camera operators.",
+        image: "/products/blackmagic-atem-television-studio-pro-4k/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Churches", body: "Run multi-camera services from one desk." },
+      { title: "TV and OB studios", body: "Eight SDI cameras in HD or Ultra HD." },
+      { title: "Events", body: "Switch, key graphics and mix sound in one unit." },
+      { title: "Production companies", body: "A broadcast switcher with its own panel." },
+    ],
+    notFor:
+      "HDMI-only setups or small streams. It has no HDMI inputs and no built-in streaming, so look at the ATEM Mini range for those.",
+    specs: [
+      { label: "Video inputs", value: "8 × 12G-SDI, HD and Ultra HD switchable" },
+      { label: "Video formats", value: "720p, 1080i, 1080p and 2160p up to 2160p60" },
+      { label: "Input conversion", value: "Re-sync and standards converter on all 8 inputs" },
+      { label: "Program outputs", value: "9 × SDI, plus 1 aux output" },
+      { label: "Multiview", value: "10 views, on SDI and HDMI" },
+      { label: "Audio inputs", value: "2 × XLR, 1 × microphone, plus embedded SDI audio" },
+      { label: "Audio mixer", value: "Fairlight, 12 input, with compressor, gate, limiter and 6-band EQ" },
+      { label: "Keyers", value: "1 upstream keyer with chroma, linear and luma key; 2 downstream keyers" },
+      { label: "Media pool", value: "20 stills and 2 clips" },
+      { label: "Talkback", value: "Yes, with headset connection" },
+      { label: "Reference input", value: "Tri-Sync or Black Burst" },
+      { label: "Control", value: "Built-in panel; works with ATEM Advanced Panels and ATEM Software Control" },
+      { label: "Power", value: "Built-in AC supply, plus 12 V DC input" },
+      { label: "Blackmagic list price", value: "US$2,995" },
+    ],
+    specsNote:
+      "Figures are Blackmagic Design's. Blackmagic has since replaced this model with the ATEM Television Studio 4K8, so stock is limited. We confirm the box contents before you pay.",
+    faqs: [
+      {
+        q: "Can it stream to YouTube on its own?",
+        a: "No. It has no built-in streaming. Send its SDI program output to a streaming encoder such as the Blackmagic Web Presenter.",
+      },
+      {
+        q: "Can I use HDMI cameras?",
+        a: "Not directly. All eight inputs are SDI, so HDMI cameras need an HDMI-to-SDI converter each.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Blackmagic ATEM Television Studio Pro 4K",
+        price: 9_200_000,
+        includes: ["ATEM Television Studio Pro 4K"],
+      },
+    ],
+  },
+  {
+    slug: "blackmagic-web-presenter-hd",
+    brand: "Blackmagic Design",
+    name: "Blackmagic Web Presenter HD",
+    category: "Live production",
+    tagline: "Stream any SDI source to YouTube, Facebook or Zoom.",
+    headline:
+      "The Web Presenter HD takes a 12G-SDI feed and streams it over Ethernet with RTMP or SRT at up to 1080p60, or plugs into a computer as a USB webcam.",
+    summary:
+      "The Blackmagic Web Presenter HD is a standalone streaming encoder for SDI productions. Feed it the program output from a switcher or camera on its 12G-SDI input, and it streams straight to YouTube, Facebook, Twitch and other platforms over Gigabit Ethernet, using RTMP or SRT with H.264 encoding at up to 1080p60. No computer is needed. Plug it into a computer over USB-C instead and it shows up as a webcam at up to 1080p60 for Zoom, Teams, OBS and vMix. A 2.2-inch LCD and front-panel buttons let you set up and start the stream, with SDI loop and monitor outputs and an HDMI monitor output so you can watch what is going out. Power is built in, with a 12 V XLR input as a backup.",
+    image: "/products/blackmagic-web-presenter-hd/main.jpg",
+    hero: "/products/blackmagic-web-presenter-hd/hero.jpg",
+    gallery: [
+      { src: "/products/blackmagic-web-presenter-hd/main.jpg", alt: "Blackmagic Web Presenter HD streaming encoder" },
+      { src: "/products/blackmagic-web-presenter-hd/g1.jpg", alt: "Blackmagic Web Presenter HD front panel with LCD and controls" },
+      { src: "/products/blackmagic-web-presenter-hd/g2.jpg", alt: "Blackmagic Web Presenter HD connections diagram" },
+      { src: "/products/blackmagic-web-presenter-hd/g3.jpg", alt: "Blackmagic Web Presenter HD dimensions" },
+    ],
+    stats: [
+      { value: "1080p60", label: "Max stream" },
+      { value: "12G-SDI", label: "Input" },
+      { value: "RTMP + SRT", label: "Protocols" },
+      { value: "USB-C", label: "Webcam output" },
+    ],
+    highlights: [
+      {
+        title: "Stream without a computer",
+        body: "Connect Ethernet, pick a platform and stream key on the front panel, and press On Air. The encoder handles the rest.",
+        image: "/products/blackmagic-web-presenter-hd/h1.jpg",
+      },
+      {
+        title: "SDI in, monitoring out",
+        body: "A 12G-SDI input takes any HD or Ultra HD source, with SDI loop and monitor outputs plus an HDMI monitor output.",
+        image: "/products/blackmagic-web-presenter-hd/h2.jpg",
+      },
+      {
+        title: "Works as a webcam",
+        body: "Over USB-C it shows up as a webcam, so your SDI production can feed Zoom, Teams, OBS or vMix.",
+        image: "/products/blackmagic-web-presenter-hd/h3.jpg",
+      },
+      {
+        title: "RTMP and SRT",
+        body: "Stream with RTMP to the big platforms, or with SRT for more reliable links over the public internet.",
+        image: "/products/blackmagic-web-presenter-hd/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Churches", body: "Send the switcher's program feed live every service." },
+      { title: "SDI studios", body: "Add streaming to an existing broadcast setup." },
+      { title: "Events", body: "A dedicated encoder that doesn't tie up a laptop." },
+      { title: "Video calls", body: "Use broadcast cameras in Zoom and Teams." },
+    ],
+    notFor:
+      "HDMI-only setups. It has no HDMI input, so HDMI cameras need a converter, or look at an ATEM Mini with built-in streaming instead.",
+    specs: [
+      { label: "Video input", value: "1 × 12G-SDI (1.5G, 3G, 6G and 12G)" },
+      { label: "Video outputs", value: "SDI loop out, SDI monitor out, HDMI monitor out" },
+      { label: "Input formats", value: "HD and Ultra HD up to 2160p60" },
+      { label: "Streaming", value: "720p25 to 1080p60, RTMP and SRT" },
+      { label: "Encoding", value: "H.264" },
+      { label: "Webcam output", value: "USB-C, up to 1080p60" },
+      { label: "Network", value: "Gigabit Ethernet" },
+      { label: "Captions", value: "CEA-608/708" },
+      { label: "Display and control", value: "2.2-inch LCD, front-panel buttons, USB-C or Ethernet" },
+      { label: "Platforms", value: "YouTube, Facebook, Twitch and other RTMP or SRT services" },
+      { label: "Power", value: "Built-in 100–240 V AC, plus 12 V DC on 4-pin XLR; 21 W" },
+      { label: "Warranty", value: "3 years (Blackmagic Design)" },
+      { label: "Blackmagic list price", value: "US$515" },
+    ],
+    specsNote:
+      "Figures are Blackmagic Design's. Blackmagic has since replaced this model with the Blackmagic Streaming Processor range, so stock is limited. We confirm the box contents before you pay.",
+    faqs: [
+      {
+        q: "Do I need a computer to stream?",
+        a: "No. It streams on its own over Ethernet. You only need a computer for the first setup or to use it as a webcam.",
+      },
+      {
+        q: "Can I connect an HDMI camera?",
+        a: "Not directly. The input is SDI, so you need an HDMI-to-SDI converter.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Blackmagic Web Presenter HD",
+        price: 1_300_000,
+        includes: ["Blackmagic Web Presenter HD"],
+      },
+    ],
+  },
+  {
+    slug: "blackmagic-web-presenter-4k",
+    brand: "Blackmagic Design",
+    name: "Blackmagic Web Presenter 4K",
+    category: "Live production",
+    tagline: "Stream in Ultra HD from any SDI source.",
+    headline:
+      "The Web Presenter 4K takes a 12G-SDI feed and streams it over Ethernet with RTMP or SRT at up to 2160p60, or plugs into a computer as a USB webcam.",
+    summary:
+      "The Blackmagic Web Presenter 4K is a standalone streaming encoder for SDI productions. Feed it the program output from a switcher or camera on its 12G-SDI input, and it streams straight to YouTube, Facebook, Twitch and other platforms over Gigabit Ethernet, using RTMP or SRT with H.264 and H.265 encoding at up to 2160p60. No computer is needed. Plug it into a computer over USB-C instead and it shows up as a webcam at up to 2160p60 for Zoom, Teams, OBS and vMix. A 2.2-inch LCD and front-panel buttons let you set up and start the stream, with SDI loop and monitor outputs and an HDMI monitor output so you can watch what is going out. Power is built in, with a 12 V XLR input as a backup.",
+    image: "/products/blackmagic-web-presenter-4k/main.jpg",
+    hero: "/products/blackmagic-web-presenter-4k/hero.jpg",
+    gallery: [
+      { src: "/products/blackmagic-web-presenter-4k/main.jpg", alt: "Blackmagic Web Presenter 4K streaming encoder" },
+      { src: "/products/blackmagic-web-presenter-4k/g1.jpg", alt: "Blackmagic Web Presenter 4K front panel with LCD and controls" },
+      { src: "/products/blackmagic-web-presenter-4k/g2.jpg", alt: "Blackmagic Web Presenter 4K connections diagram" },
+      { src: "/products/blackmagic-web-presenter-4k/g3.jpg", alt: "Blackmagic Web Presenter 4K dimensions" },
+    ],
+    stats: [
+      { value: "2160p60", label: "Max stream" },
+      { value: "12G-SDI", label: "Input" },
+      { value: "RTMP + SRT", label: "Protocols" },
+      { value: "USB-C", label: "Webcam output" },
+    ],
+    highlights: [
+      {
+        title: "Stream without a computer",
+        body: "Connect Ethernet, pick a platform and stream key on the front panel, and press On Air. The encoder handles the rest.",
+        image: "/products/blackmagic-web-presenter-4k/h1.jpg",
+      },
+      {
+        title: "SDI in, monitoring out",
+        body: "A 12G-SDI input takes any HD or Ultra HD source, with SDI loop and monitor outputs plus an HDMI monitor output.",
+        image: "/products/blackmagic-web-presenter-4k/h2.jpg",
+      },
+      {
+        title: "Works as a webcam",
+        body: "Over USB-C it shows up as a webcam at up to 2160p60, so your SDI production can feed Zoom, Teams, OBS or vMix.",
+        image: "/products/blackmagic-web-presenter-4k/h3.jpg",
+      },
+      {
+        title: "RTMP and SRT",
+        body: "Stream with RTMP to the big platforms, or with SRT in H.264 or H.265 for more reliable links over the public internet.",
+        image: "/products/blackmagic-web-presenter-4k/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Churches", body: "Send the switcher's program feed live every service." },
+      { title: "SDI studios", body: "Add streaming to an existing broadcast setup." },
+      { title: "Events", body: "A dedicated encoder that doesn't tie up a laptop." },
+      { title: "Video calls", body: "Use broadcast cameras in Zoom and Teams." },
+    ],
+    notFor:
+      "HDMI-only setups. It has no HDMI input, so HDMI cameras need a converter, or look at an ATEM Mini with built-in streaming instead.",
+    specs: [
+      { label: "Video input", value: "1 × 12G-SDI (1.5G, 3G, 6G and 12G)" },
+      { label: "Video outputs", value: "SDI loop out, SDI monitor out, HDMI monitor out" },
+      { label: "Input formats", value: "HD and Ultra HD up to 2160p60" },
+      { label: "Streaming", value: "720p25 to 2160p60, RTMP and SRT" },
+      { label: "Encoding", value: "H.264 and H.265" },
+      { label: "Webcam output", value: "USB-C, up to 2160p60" },
+      { label: "Network", value: "Gigabit Ethernet" },
+      { label: "Captions", value: "CEA-608/708" },
+      { label: "Display and control", value: "2.2-inch LCD, front-panel buttons, USB-C or Ethernet" },
+      { label: "Platforms", value: "YouTube, Facebook, Twitch and other RTMP or SRT services" },
+      { label: "Power", value: "Built-in 100–240 V AC, plus 12 V DC on 4-pin XLR; 25 W" },
+      { label: "Warranty", value: "3 years (Blackmagic Design)" },
+      { label: "Blackmagic list price", value: "US$675" },
+    ],
+    specsNote:
+      "Figures are Blackmagic Design's. Blackmagic has since replaced this model with the Blackmagic Streaming Processor range, so stock is limited. We confirm the box contents before you pay.",
+    faqs: [
+      {
+        q: "Do I need a computer to stream?",
+        a: "No. It streams on its own over Ethernet. You only need a computer for the first setup or to use it as a webcam.",
+      },
+      {
+        q: "Can I connect an HDMI camera?",
+        a: "Not directly. The input is SDI, so you need an HDMI-to-SDI converter.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Blackmagic Web Presenter 4K",
+        price: 1_800_000,
+        includes: ["Blackmagic Web Presenter 4K"],
+      },
+    ],
+  },
+  {
+    slug: "blackmagic-ultrastudio-hd-mini",
+    brand: "Blackmagic Design",
+    name: "Blackmagic UltraStudio HD Mini",
+    category: "Live production",
+    tagline: "SDI and HDMI capture and playback over Thunderbolt 3.",
+    headline:
+      "The UltraStudio HD Mini captures and plays back HD video over Thunderbolt 3, with 3G-SDI in, fill-and-key SDI out, HDMI out and deck control.",
+    summary:
+      "The Blackmagic UltraStudio HD Mini is a compact capture and playback box that connects to a Mac or PC over Thunderbolt 3 and runs on bus power. It captures from 3G-SDI or analog video, and plays out on two 3G-SDI outputs for fill and key graphics plus an HDMI 1.4b output for monitoring. Balanced analog audio inputs, a reference input and RS-422 deck control make it at home in edit suites and broadcast graphics. It works with DaVinci Resolve, Premiere Pro, Final Cut Pro, Avid and live tools such as OBS, vMix and Zoom, and records to codecs including ProRes and DNxHD/HR.",
+    image: "/products/blackmagic-ultrastudio-hd-mini/main.jpg",
+    hero: "/products/blackmagic-ultrastudio-hd-mini/hero.jpg",
+    gallery: [
+      { src: "/products/blackmagic-ultrastudio-hd-mini/main.jpg", alt: "Blackmagic UltraStudio HD Mini" },
+      { src: "/products/blackmagic-ultrastudio-hd-mini/g1.jpg", alt: "UltraStudio HD Mini rear panel connections" },
+      { src: "/products/blackmagic-ultrastudio-hd-mini/g2.jpg", alt: "UltraStudio HD Mini connections diagram" },
+      { src: "/products/blackmagic-ultrastudio-hd-mini/g3.jpg", alt: "UltraStudio HD Mini on a desk" },
+    ],
+    stats: [
+      { value: "Thunderbolt 3", label: "Connection" },
+      { value: "3G-SDI", label: "Input" },
+      { value: "2 × SDI", label: "Fill and key out" },
+      { value: "Bus", label: "Powered" },
+    ],
+    highlights: [
+      {
+        title: "Capture and playback",
+        body: "Capture from 3G-SDI or analog video, and play back on SDI and HDMI at the same time.",
+        image: "/products/blackmagic-ultrastudio-hd-mini/h1.jpg",
+      },
+      {
+        title: "Built for editing",
+        body: "Works with DaVinci Resolve, Premiere Pro, Final Cut Pro and Avid, with RS-422 deck control for tape and broadcast decks.",
+        image: "/products/blackmagic-ultrastudio-hd-mini/h2.jpg",
+      },
+      {
+        title: "Fill and key graphics",
+        body: "Two SDI outputs send fill and key, so graphics software can feed a switcher's downstream keyer.",
+        image: "/products/blackmagic-ultrastudio-hd-mini/h3.jpg",
+      },
+      {
+        title: "One cable",
+        body: "Thunderbolt 3 carries video and power, so there is no separate power supply to carry.",
+        image: "/products/blackmagic-ultrastudio-hd-mini/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Editors", body: "Accurate SDI and HDMI monitoring from your timeline." },
+      { title: "Broadcast graphics", body: "Fill and key output to a switcher." },
+      { title: "Live streaming", body: "Bring an SDI feed into OBS, vMix or Zoom." },
+      { title: "Archiving", body: "Capture from decks with RS-422 control." },
+    ],
+    notFor:
+      "Computers without Thunderbolt 3, or Ultra HD work. It handles HD formats only, so look at the UltraStudio 4K Mini for Ultra HD.",
+    specs: [
+      { label: "Computer connection", value: "Thunderbolt 3, bus powered" },
+      { label: "Video inputs", value: "1 × 3G-SDI, analog component YUV or composite" },
+      { label: "Video outputs", value: "2 × 3G-SDI (fill and key), 1 × HDMI 1.4b" },
+      { label: "Audio inputs", value: "2 × ¼-inch balanced analog, plus 16 channels embedded in SDI" },
+      { label: "Reference input", value: "Yes" },
+      { label: "Deck control", value: "RS-422" },
+      { label: "Codecs", value: "ProRes, DNxHD/HR and others" },
+      { label: "Software", value: "DaVinci Resolve, Premiere Pro, Final Cut Pro, Avid, OBS, vMix, Zoom and more" },
+      { label: "Accessory", value: "Supports the Teranex Mini Smart Panel" },
+      { label: "Warranty", value: "3 years (Blackmagic Design)" },
+      { label: "Blackmagic list price", value: "US$545" },
+    ],
+    specsNote:
+      "Figures are Blackmagic Design's. Blackmagic has since replaced this model with the UltraStudio 4K Mini, so stock is limited. We confirm the box contents before you pay.",
+    faqs: [
+      {
+        q: "Does it need a power supply?",
+        a: "No. It runs on power from the Thunderbolt 3 port.",
+      },
+      {
+        q: "Will it work with USB-C?",
+        a: "Only on a Thunderbolt 3 or 4 port. A plain USB-C port is not enough.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Blackmagic UltraStudio HD Mini",
+        price: 1_300_000,
+        includes: ["UltraStudio HD Mini", "DaVinci Resolve software"],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {

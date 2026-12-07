@@ -557,7 +557,7 @@ export const priceList: PriceCategory[] = [
           ["ATEM Mini Extreme ISO", 1_500_000, "blackmagic-atem-mini-extreme-iso"],
           ["ATEM SDI Pro ISO", 1_300_000, "blackmagic-atem-sdi-pro-iso"],
           ["ATEM 1 M/E Constellation HD", 2_300_000, "blackmagic-atem-1-me-constellation-hd"],
-          ["ATEM Television Studio Pro 4K", 9_200_000],
+          ["ATEM Television Studio Pro 4K", 9_200_000, "blackmagic-atem-television-studio-pro-4k"],
         ],
       },
       {
@@ -569,8 +569,8 @@ export const priceList: PriceCategory[] = [
           ["OSEE GoStream Omni 12 ISO", 2_600_000, "osee-gostream-omni-12-iso"],
           ["FeelWorld LIVEPRO L1", 600_000, "feelworld-livepro-l1"],
           ["FeelWorld L2 Plus", 980_000, "feelworld-l2-plus"],
-          ["Blackmagic Web Presenter HD", 1_300_000],
-          ["Blackmagic Web Presenter 4K", 1_800_000],
+          ["Blackmagic Web Presenter HD", 1_300_000, "blackmagic-web-presenter-hd"],
+          ["Blackmagic Web Presenter 4K", 1_800_000, "blackmagic-web-presenter-4k"],
         ],
       },
       {
@@ -581,7 +581,7 @@ export const priceList: PriceCategory[] = [
           ["Blackmagic Mini Converter SDI to Analog", 580_000, "blackmagic-mini-converter-sdi-to-analog"],
           ["Blackmagic Mini Converter Analog to SDI", 600_000, "blackmagic-mini-converter-analog-to-sdi"],
           ["Blackmagic HyperDeck Studio Mini", 1_300_000, "blackmagic-hyperdeck-studio-hd-mini"],
-          ["Blackmagic UltraStudio HD Mini", 1_300_000],
+          ["Blackmagic UltraStudio HD Mini", 1_300_000, "blackmagic-ultrastudio-hd-mini"],
           ["Blackmagic HyperDeck Studio HD Plus", 1_600_000, "blackmagic-hyperdeck-studio-hd-plus"],
         ],
       },
