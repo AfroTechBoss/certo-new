@@ -603,9 +603,9 @@ export const priceList: PriceCategory[] = [
         name: "Teleprompters",
         items: [
           ["Bestview T2", 160_000],
-          ["Bestview T3", 180_000],
-          ["Bestview T12", 280_000],
-          ["Bestview T12S", 280_000],
+          ["Bestview T3", 180_000, "bestview-t3"],
+          ["Bestview T12", 280_000, "bestview-t12"],
+          ["Bestview T12S", 280_000, "bestview-t12s"],
         ],
       },
     ],

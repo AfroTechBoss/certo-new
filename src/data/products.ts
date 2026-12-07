@@ -33681,6 +33681,277 @@ export const products: Product[] = withCdn([
       },
     ],
   },
+  {
+    slug: "bestview-t3",
+    brand: "Bestview",
+    name: "Bestview T3",
+    category: "Live production",
+    tagline: "A compact teleprompter for phones, tablets and cameras",
+    headline: "A small teleprompter with 70/30 beamsplitter glass, a Bluetooth remote, lens adapter rings and a clamp for devices up to 11 inches.",
+    summary:
+      "The Bestview T3 lets you read your script while looking straight into the lens. It works with a smartphone, or with a DSLR or mirrorless camera using the included 52–82mm lens adapter rings. The script runs on a phone or tablet up to 11 inches in the sliding clamp, and you control it with the Bluetooth remote. Bestview is sold internationally as Desview, so the unit carries the Desview logo.",
+    image: "/products/bestview-t3/main.jpg",
+    hero: "/products/bestview-t3/hero.jpg",
+    gallery: [
+      { src: "/products/bestview-t3/main.jpg", alt: "Bestview T3 teleprompter with tablet clamp" },
+      { src: "/products/bestview-t3/g1.jpg", alt: "Bestview T3 on a camera with Bluetooth remote and lens adapter rings" },
+      { src: "/products/bestview-t3/g2.jpg", alt: "Bestview T3 set up for smartphone recording" },
+      { src: "/products/bestview-t3/g3.jpg", alt: "Bestview T3 sliding clamp holding a tablet up to 11 inches" },
+    ],
+    stats: [
+      { value: "70/30", label: "Beamsplitter glass" },
+      { value: "11\"", label: "Max prompting device" },
+      { value: "52–82mm", label: "Lens adapter rings" },
+      { value: "Bluetooth", label: "Remote control" },
+    ],
+    highlights: [
+      {
+        title: "Phone shading rings",
+        body: "Four shading rings come in the box, so you can match the opening to your phone's lens and keep stray light off the glass.",
+        image: "/products/bestview-t3/h1.jpg",
+      },
+      {
+        title: "Remote and lens rings included",
+        body: "Desview lists eight lens adapter rings from 52mm to 82mm for cameras, plus a Bluetooth remote for the free Desview app.",
+        image: "/products/bestview-t3/h2.jpg",
+      },
+      {
+        title: "Phone recording",
+        body: "A back clip holds your phone behind the glass in portrait or landscape, which suits livestreams and short videos.",
+        image: "/products/bestview-t3/h3.jpg",
+      },
+      {
+        title: "Camera recording",
+        body: "Fit the right adapter ring to your lens and snap the prompter body onto it. Two cold shoes let you add a mic or light.",
+        image: "/products/bestview-t3/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Phone creators", body: "Read scripts without looking away from the lens." },
+      { title: "Livestreamers", body: "Keep notes in view while you stay on camera." },
+      { title: "Small studios", body: "A light prompter for DSLR and mirrorless setups." },
+      { title: "Interviews", body: "Keep questions in front of the presenter." },
+    ],
+    notFor:
+      "Large tablets or cinema cameras. For a 12-inch-class glass and bigger setups, look at the Bestview T12 or T12S.",
+    specs: [
+      { label: "Glass", value: "Beamsplitter, 70% light transmission, 26 coating layers" },
+      { label: "Reading distance", value: "Up to 2m" },
+      { label: "Prompting device", value: "Smartphone or tablet up to 11 inches" },
+      { label: "Camera support", value: "Smartphones, DSLR and mirrorless cameras" },
+      { label: "Lens adapter rings", value: "8 rings, 52–82mm" },
+      { label: "Phone shading rings", value: "4" },
+      { label: "Accessory mounts", value: "2 cold shoes" },
+      { label: "Control", value: "Bluetooth remote with the Desview app (iOS and Android)" },
+      { label: "Wide-angle", value: "Supports wide-angle lens shooting" },
+    ],
+    specsNote:
+      "Specs are taken from Desview's official T3 page and product images. Message us on WhatsApp to confirm details before you buy.",
+    faqs: [
+      {
+        q: "Is this the same as the Desview T3?",
+        a: "Yes. Bestview sells this teleprompter internationally under the Desview name, so the unit and the app are branded Desview.",
+      },
+      {
+        q: "Will it fit my camera lens?",
+        a: "Desview lists adapter rings from 52mm to 82mm. Tell us your lens filter size on WhatsApp and we'll confirm the fit.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 180_000,
+        includes: ["Bestview T3 teleprompter"],
+      },
+    ],
+  },
+  {
+    slug: "bestview-t12",
+    brand: "Bestview",
+    name: "Bestview T12",
+    category: "Live production",
+    tagline: "A metal-body teleprompter for DSLRs and camcorders",
+    headline: "A teleprompter with 12.5-inch-class beamsplitter glass, a lifting mount, a Bluetooth remote and a carry bag.",
+    summary:
+      "The Bestview T12 is built for creators shooting on a DSLR or camcorder. It has 70/30 beamsplitter glass with 26 coating layers, a metal body and a lifting mount to line up the lens with the glass. It works with DSLRs recording horizontally or vertically, with camcorders recording horizontally, and with phones and tablets up to 11 inches as the script screen. Bestview is sold internationally as Desview, so the unit carries the Desview logo.",
+    image: "/products/bestview-t12/main.jpg",
+    hero: "/products/bestview-t12/hero.jpg",
+    gallery: [
+      { src: "/products/bestview-t12/main.jpg", alt: "Bestview T12 teleprompter on a camcorder and tripod" },
+      { src: "/products/bestview-t12/g1.jpg", alt: "Bestview T12 side view with camcorder" },
+      { src: "/products/bestview-t12/g2.jpg", alt: "Bestview T12 package contents" },
+      { src: "/products/bestview-t12/g3.jpg", alt: "Bestview T12 carry bag" },
+    ],
+    stats: [
+      { value: "70/30", label: "Beamsplitter glass" },
+      { value: "26", label: "Coating layers" },
+      { value: "11\"", label: "Max prompting device" },
+      { value: "Bluetooth", label: "Remote control" },
+    ],
+    highlights: [
+      {
+        title: "Clear, coated glass",
+        body: "The 70/30 beamsplitter glass has 26 coating layers and 7H hardness, and a lid protects it in transport.",
+        image: "/products/bestview-t12/h1.jpg",
+      },
+      {
+        title: "Wide lenses without vignetting",
+        body: "Desview says it supports lenses wider than 24mm for horizontal shooting and below 35mm for vertical shooting without the prompter showing in frame.",
+        image: "/products/bestview-t12/h2.jpg",
+      },
+      {
+        title: "Lifting mount",
+        body: "The lifting mount and vertical shooting bracket let you line the lens up with the glass for different cameras.",
+        image: "/products/bestview-t12/h3.jpg",
+      },
+      {
+        title: "Carry bag included",
+        body: "The kit packs into its own bag with the sun hood, remote and brackets.",
+        image: "/products/bestview-t12/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "YouTubers", body: "Deliver long scripts on a DSLR setup." },
+      { title: "Corporate video", body: "Keep presenters on message and on lens." },
+      { title: "Church media", body: "Announcements and readings on camera." },
+      { title: "Video teams", body: "A sturdy prompter for camcorder shoots." },
+    ],
+    notFor:
+      "Tablets larger than 11 inches. For iPads up to 12.9 inches, look at the Bestview T12S.",
+    specs: [
+      { label: "Glass", value: "Beamsplitter, 70/30, 26 coating layers, 7H hardness" },
+      { label: "Prompting device", value: "Smartphone or tablet up to 11 inches" },
+      { label: "Camera support", value: "DSLR (horizontal or vertical), camcorder (horizontal)" },
+      { label: "Lens range", value: "Wider than 24mm horizontal, below 35mm vertical (manufacturer figures)" },
+      { label: "Body", value: "Metal" },
+      { label: "Control", value: "Bluetooth remote with the free app (iOS and Android)" },
+      {
+        label: "In the box",
+        value: "Bag, sun hood, lifting mount, main body, user guide, remote, cleaning cloth, vertical shooting bracket, locking bolt",
+      },
+    ],
+    specsNote:
+      "Specs are taken from Desview's official T12 listing. The listing names the glass as 12.5-inch class. Message us on WhatsApp to confirm details before you buy.",
+    faqs: [
+      {
+        q: "What's the difference between the T12 and T12S?",
+        a: "The T12 takes phones and tablets up to 11 inches. The T12S has a modular rail design, a 12.9-inch glass, a tilt plate and takes iPads up to 12.9 inches.",
+      },
+      {
+        q: "Is this the same as the Desview T12?",
+        a: "Yes. Bestview sells this teleprompter internationally under the Desview name, so the unit is branded Desview.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 280_000,
+        includes: ["Bestview T12 teleprompter kit"],
+      },
+    ],
+  },
+  {
+    slug: "bestview-t12s",
+    brand: "Bestview",
+    name: "Bestview T12S",
+    category: "Live production",
+    tagline: "A 12.9-inch teleprompter with modular rails",
+    headline: "A 12.9-inch teleprompter with 70/30 glass, modular rails, a tilt plate, a Bluetooth remote and a carrying case.",
+    summary:
+      "The Bestview T12S is a larger teleprompter for tablets up to a 12.9-inch iPad. Its modular rail system adjusts at several points to fit DSLRs, mirrorless cameras and webcams, and the tilt plate raises or lowers the camera while keeping the lens the same distance from the glass. The body is sandblasted aluminium alloy, and the kit comes in a carrying case. Bestview is sold internationally as Desview, so the unit carries the Desview logo.",
+    image: "/products/bestview-t12s/main.jpg",
+    hero: "/products/bestview-t12s/hero.jpg",
+    gallery: [
+      { src: "/products/bestview-t12s/main.jpg", alt: "Bestview T12S teleprompter with camera and Bluetooth remote" },
+      { src: "/products/bestview-t12s/g1.jpg", alt: "Bestview T12S modular rail design with dimensions" },
+      { src: "/products/bestview-t12s/g2.jpg", alt: "Bestview T12S rail clamp for phones and tablets up to 12.9 inches" },
+      { src: "/products/bestview-t12s/g3.jpg", alt: "Bestview T12S packing list" },
+    ],
+    stats: [
+      { value: "12.9\"", label: "Glass and max tablet" },
+      { value: "70/30", label: "Beamsplitter glass" },
+      { value: "26", label: "Coating layers" },
+      { value: "Aluminium", label: "Body" },
+    ],
+    highlights: [
+      {
+        title: "Coated beamsplitter glass",
+        body: "26 coating layers with 70% light transmission and 30% reflectance keep the script clear and readable.",
+        image: "/products/bestview-t12s/h1.jpg",
+      },
+      {
+        title: "Phones and tablets up to 12.9 inches",
+        body: "The sliding rail clamp holds compatible smartphones and tablets, including iPad models up to 12.9 inches.",
+        image: "/products/bestview-t12s/h2.jpg",
+      },
+      {
+        title: "Tilt plate keeps the lens aligned",
+        body: "Raise or lower the camera with the tilt plate while the lens stays the same distance from the glass.",
+        image: "/products/bestview-t12s/h3.jpg",
+      },
+      {
+        title: "Sandblasted aluminium body",
+        body: "A sturdy aluminium alloy body with a matte finish, and the sunshade detaches for packing.",
+        image: "/products/bestview-t12s/h4.jpg",
+      },
+    ],
+    idealFor: [
+      { title: "Video podcasts", body: "Keep intros and notes in view on camera." },
+      { title: "YouTube tutorials", body: "Read long scripts on an iPad Pro." },
+      { title: "Product demos", body: "Stay on message while you hold eye contact." },
+      { title: "Webcam setups", body: "Supports webcams as well as cameras." },
+    ],
+    notFor:
+      "Shooting with only a phone. For a lighter phone setup, look at the Bestview T3.",
+    specs: [
+      { label: "Glass", value: "12.9-inch beamsplitter, 70% transmission / 30% reflectance, 26 coating layers" },
+      { label: "Prompting device", value: "Smartphones and tablets, including iPads up to 12.9 inches" },
+      { label: "Camera support", value: "DSLR, mirrorless cameras and webcams" },
+      { label: "Orientation", value: "Landscape; portrait with an L-bracket (not included)" },
+      { label: "Camera height adjustment", value: "34mm; extension height 70–104mm" },
+      { label: "Base maximum width", value: "268mm" },
+      { label: "Body", value: "Sandblasted aluminium alloy (8.2mm)" },
+      { label: "Control", value: "Bluetooth remote with the Desview app (iOS and Android)" },
+      {
+        label: "In the box",
+        value: "Carrying case, sunshade hood, adjustable camera plate, base with tablet clamp, beamsplitter glass, Bluetooth remote, user manual, cleaning cloth",
+      },
+    ],
+    specsNote:
+      "Specs are taken from Desview's official T12S page and product images. Message us on WhatsApp to confirm details before you buy.",
+    faqs: [
+      {
+        q: "Can I shoot vertical video?",
+        a: "Yes, with an L-bracket for your camera. Desview notes the L-bracket isn't included.",
+      },
+      {
+        q: "Is this the same as the Desview T12S?",
+        a: "Yes. Bestview sells this teleprompter internationally under the Desview name, so the unit and the app are branded Desview.",
+      },
+      {
+        q: "How do I order?",
+        a: "Tap the WhatsApp button. Your order details go straight to us, and we'll confirm availability and delivery.",
+      },
+    ],
+    variants: [
+      {
+        id: "standard",
+        name: "Standard",
+        price: 280_000,
+        includes: ["Bestview T12S teleprompter kit"],
+      },
+    ],
+  },
 ]);
 
 export function getProduct(slug: string) {
